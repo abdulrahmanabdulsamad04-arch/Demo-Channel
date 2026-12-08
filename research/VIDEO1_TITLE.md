@@ -2,6 +2,20 @@
 
 Researched 8 December 2026. The YouTube numbers are from pages read on 4 December 2026. YouTube could not be read again from this session (a request was refused after the 4 December bot check), so they are four days old.
 
+## Reconfirmed on YouTube, 8 December 2026
+
+Six YouTube searches were read on 8 December, with 10-second pauses and no bot check: the title idea in default order, "Parris Island vs San Diego" sorted by views for the last month, the exact main title in quotes, the nickname, 1960s Marine boot camp for the last week, and "which boot camp was harder" for the last month.
+
+- **The main title is unused.** The exact-title search returned only unrelated Shorts.
+- **The match-up is still unmade.** None of the six searches found a video comparing Parris Island and San Diego in the 1960s.
+- **The demand is visible.** At least five competing videos now ask viewers "Parris Island or San Diego?" in their descriptions, so the depot question is the comment prompt the whole niche uses. Nobody has made it the subject.
+- **There's a risk of being beaten to it.** Old Corps Days, the channel with the 401,886-view Parris Island video, asks "Were you at Parris Island or San Diego?" under its newest video. It could make this video any day. Upload as soon as it is ready.
+- **"Which was harder" titles are filling with copies.** Four channels uploaded the identical title "How Difficult Was Marine Boot Camp in the 1960s?" (130 to 446 views). LZ Hot's "Army Basic vs Marine Boot Camp in the 1960s - Who Had It WORSE" has 1,361 views at 3 days, even though the same operator's "How HARD Was Each 1960s U.S. Military Boot Camp" has 74,453. The main title stays distinct because it leads with the two depot names, which nobody else uses.
+- **A new wave started this week: Full Metal Jacket against the real Parris Island.** Saluting Distance went from 22,378 views (4 Dec) to 81,258 (8 Dec). Old Corps Days posted "What Full Metal Jacket Got Wrong About Private Pyle" (10,266 in 12 hours), and at least two others followed. It is filling fast, so it isn't Video 1. One line in the script noting that the film's Parris Island is 1960s boot camp could catch some of that audience.
+- **Growth since 4 December:** "What Parris Island Did to a Recruit Who Hit His Drill Instructor in 1966" 400,494 → 401,886 (it has stopped growing); "How HARD Was Each 1960s U.S. Military Boot Camp" 53,478 → 74,453.
+
+**Verdict: the recommendation stands.**
+
 ## The answer
 
 **Upload with:** Parris Island vs. San Diego in 1966: Which Marine Boot Camp Was Really Harder? (78 characters)
