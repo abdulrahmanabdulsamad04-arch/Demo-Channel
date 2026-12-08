@@ -4,11 +4,7 @@ Drafted 8 December 2026. Every fact here is in `VIDEO1_FACTS_2026-12-07.md` with
 
 ## Title
 
-**Recommended:** Parris Island vs. San Diego in 1966: Were the Hollywood Marines Really Softer? (79 characters)
-
-Backup: Parris Island vs. San Diego in 1966: Which Marines Really Had It Harder? (72 characters)
-
-Why the recommended one (judgment): six boot camp comparisons from the last month use "harder / worse / how hard", and five of them have under 1,500 views. The nickname is the argument veterans actually have. Both titles are one sentence, under 90 characters, with no "Documentary" and no vertical bar.
+**Replaced by `VIDEO1_TITLE.md` (8 December).** Upload with: Parris Island vs. San Diego in 1966: Which Marine Boot Camp Was Really Harder? Test the "Hollywood Marines" and "Real Marines" versions against it.
 
 Search the title on YouTube on upload day: once in default order, once sorted by views for the last month.
 
