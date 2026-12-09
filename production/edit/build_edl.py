@@ -125,10 +125,41 @@ while i<len(segs):
     if k[0] is None: i+=1; continue
     while j<len(segs) and kind_of(segs[j])==k: j+=1
     run=segs[i:j]; T=dur(run)
-    if k[0]=='static': assign(run,'z0','z1',min(0.035,0.004*T))
+    if k[0]=='static':
+        # restart the push at each genuinely new graphic; keep it continuous across build-ups of one chart
+        import numpy as np
+        def look(x,last=False):
+            b=x['base']; pth=b['paths'][-1 if last else 0]
+            return np.asarray(Image.open(pth).convert('L').resize((192,108))).astype(float)
+        sub=[run[0]]
+        for prv,nxt in zip(run,run[1:]):
+            if np.abs(look(nxt)-look(prv,last=True)).mean()>=6.5:
+                assign(sub,'z0','z1',min(0.035,0.005*dur(sub))); sub=[]
+            sub.append(nxt)
+        assign(sub,'z0','z1',min(0.035,0.005*dur(sub)))
     elif k[0]=='kb': assign(run,'z0','z1',max(0.03,min(0.07,0.010*T)))
     else: assign(run,'zL0','zL1',max(0.03,min(0.07,0.010*T)))
     i=j
+# film drift: when one shot runs on across a cut, its slow sideways drift continues instead of restarting
+def film_src(x,side):
+    b=x['base']
+    if side=='F' and b['kind']=='film': return (b['film'],b['t'])
+    if side in 'LR' and b['kind']=='split' and b[side][0]=='film': return (b[side][1],b[side][2])
+    return None
+for side,k0,k1 in (('F','dx0','dx1'),('L','dL0','dL1'),('R','dR0','dR1')):
+    i=0
+    while i<len(segs):
+        if film_src(segs[i],side) is None: i+=1; continue
+        j=i+1
+        while j<len(segs):
+            a=film_src(segs[j-1],side); b2=film_src(segs[j],side)
+            if not b2 or a[0]!=b2[0] or abs(a[1]+segs[j-1]['frames']/FPS*0.9-b2[1])>0.06: break
+            j+=1
+        if j-i>1: assign(segs[i:j],k0,k1,1.0)
+        i=j
+for x in segs:
+    for k in ('dx0','dx1','dL0','dL1','dR0','dR1'):
+        if k in x: x[k]=round(x[k]-1,6)
 missing=[s['beat'] for s in segs if not s['base']]
 print('segments',len(segs),'total frames',sum(s['frames'] for s in segs),'=',round(sum(s['frames'] for s in segs)/FPS,2),'s | missing base:',missing)
 json.dump(segs,open(S+'edit/edl.json','w'),indent=0)

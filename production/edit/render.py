@@ -9,16 +9,16 @@ ENC=['-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p','-r'
 def run(cmd):
     p=subprocess.run(cmd,capture_output=True,text=True)
     if p.returncode: print(' '.join(cmd)[:600]); print(p.stderr[-1500:]); raise SystemExit(1)
-def film_chain(idx,name,t,dur,tag,mode='full'):
+def film_chain(idx,name,t,dur,tag,mode='full',d0=0.0,d1=1.0):
     fn,prep=FILM[name]
     src=f'[{idx}:v]{prep},setpts=PTS/{SPEED},fps=30'
     if mode=='full':
         return (f"{src},split=2[{tag}a][{tag}b];"
                 f"[{tag}a]scale=480:270:force_original_aspect_ratio=increase,crop=480:270,gblur=sigma=10,scale=1920:1080,eq=brightness=-0.2:saturation=0.45[{tag}bg];"
-                f"[{tag}b]scale=1512:1134,crop=1440:1080:x='72*t/{dur:.3f}':y='27+0*t',{GRADE}[{tag}fg];"
+                f"[{tag}b]scale=1512:1134,crop=1440:1080:x='72*({d0}+{d1-d0}*t/{dur:.3f})':y='27+0*t',{GRADE}[{tag}fg];"
                 f"[{tag}bg][{tag}fg]overlay=(W-w)/2:0[{tag}]")
     else:  # half for split: 960x1080
-        return (f"{src},scale=1512:1134,crop=960:1080:x='276+48*t/{dur:.3f}':y='27',{GRADE}[{tag}]")
+        return (f"{src},scale=1512:1134,crop=960:1080:x='276+48*({d0}+{d1-d0}*t/{dur:.3f})':y='27',{GRADE}[{tag}]")
 def motion_clip(paths_frames,w,h,frames,z0,z1,out):
     """Sub-pixel smooth push-in rendered in Python (bicubic), written as a near-lossless clip."""
     import numpy as np
@@ -64,14 +64,14 @@ def render(s,prev_ov=()):
     def add_clip(path):
         inputs.extend(['-i',path]); return nidx()
     if b['kind']=='film':
-        i=add_film(b['film'],b['t']); fc.append(film_chain(i,b['film'],b['t'],dur,'base'))
+        i=add_film(b['film'],b['t']); fc.append(film_chain(i,b['film'],b['t'],dur,'base',d0=s.get('dx0',0.0),d1=s.get('dx1',1.0)))
     elif b['kind']=='endfilm':
         i=add_film(b['film'],b['t']); fn,prep=FILM[b['film']]
         fc.append(f"[{i}:v]{prep},setpts=PTS/{SPEED},fps=30,scale=1920:1440,crop=1920:1080,gblur=sigma=7,eq=brightness=-0.26:saturation=0.5,{GRADE}[base]")
     elif b['kind']=='split':
         for side,spec in (('L',b['L']),('R',b['R'])):
             if spec[0]=='film':
-                i=add_film(spec[1],spec[2]); fc.append(film_chain(i,spec[1],spec[2],dur,'h'+side,mode='half'))
+                i=add_film(spec[1],spec[2]); fc.append(film_chain(i,spec[1],spec[2],dur,'h'+side,mode='half',d0=s.get(f'd{side}0',0.0),d1=s.get(f'd{side}1',1.0)))
             else:
                 clip=motion_clip([(spec[1],frames)],960,1080,frames,s.get('zL0',1.0),s.get('zL1',1.07),OUT+f'M{n:03}{side}.mp4')
                 i=add_clip(clip); fc.append(f"[{i}:v]fps=30,noise=alls=4:allf=t,format=yuv420p[h{side}]")

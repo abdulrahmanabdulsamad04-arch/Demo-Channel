@@ -15,6 +15,36 @@ The same public-domain films may appear on other channels. This edit uses them i
 
 The narration, research, graphics and sequencing are what make the video original under YouTube's reused-content rule. The grade and motion make the footage look like this channel's.
 
+## Final check (9 Dec 2026)
+
+Checks run on the finished master:
+
+| Check | Result |
+|---|---|
+| Every one of the 167 shots: planned length to the frame, 1920×1080, 30 fps | Pass (23,368 frames, 12:58.9) |
+| One frame of every shot looked at by eye (contact sheets) | Pass after the fixes below |
+| Black frames | Only the intended fade at the very end |
+| Silences | Only the intended pauses between sections |
+| Frozen picture | Was about 75 stretches on still graphics; fixed with a slow push-in |
+| Cuts inside one continuous shot | Seamless (measured: the change at the cut is no bigger than normal motion) |
+| Loudness | -14.0 LUFS integrated, true peak under -1 dB |
+| Captions | 206 cues, no overlaps, every word matches the script |
+
+Fixed:
+
+1. "HOLLYWOOD MARINES" ran off both edges of the frame. Resized to fit.
+2. The opening label said "PARRIS ISLAND · JULY 1966" over early-1960s film. It now dates the film: "U.S. MARINE CORPS FILM · EARLY 1960s · PARRIS ISLAND".
+3. Split screens: the left halves had no date. Every split now dates both halves, and labels and photo credits stay inside their own half (the marsh credit used to run across the centre line).
+4. Label boxes were wider than their text. They now fit it.
+5. Pvt. Van Horn's caption let the document text show through and repeated the source line. The panel is now opaque and the duplicate line is gone.
+6. Beat 31 now shows the U.S. Capitol (Highsmith, Library of Congress) instead of a text card.
+7. End screen: the placeholder boxes and the words "next video", "best for you" and "subscribe" were baked into the picture. It is now a darkened colour-guard shot with one line of text. The on-screen line no longer claims veterans have checked this video; it asks them to help get it right.
+8. Same-picture cuts (beats 111-112, 138-139, the marsh in 68-70) used to restart their zoom, so the picture jumped at the cut. Each picture now has one continuous move.
+9. Beats 68-70: the 1973 film on the right jumped back two seconds at the cut and repeated itself. It now plays straight through. The sideways drift on film also continues across a cut (beats 1-2, 68-70) instead of snapping back.
+10. Labels that carry over a cut used to fade out and in again. They now stay put.
+11. Document pages: the push-in cropped their printed source line. That line now stays fixed while the page moves.
+12. Caption 86 split "twenty-eight" across two lines. Fixed.
+
 ## Stand-ins to swap later (optional)
 
 These beats use a stand-in until the real image is found (see `production/STILL_NEEDED.md`):
