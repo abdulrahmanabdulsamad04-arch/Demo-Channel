@@ -1,0 +1,65 @@
+# Video 1: upload package
+
+## Title
+
+Parris Island vs. San Diego in 1966: Which Marine Boot Camp Was Really Harder?
+
+If YouTube Studio offers "Test & Compare", add these as B and C:
+- Parris Island vs. San Diego in 1966: Were the Hollywood Marines Really Softer?
+- Parris Island vs. San Diego in 1966: Where Were the Real Marines Made?
+
+## Description (paste as is)
+
+In the summer of 1966, Marine recruits at Parris Island and San Diego went through the same eight weeks of boot camp, 2,100 miles apart. One depot averaged 88.5°F in July; the other, 74.4°F. This film puts the two side by side, using the Marine Corps' own histories and the weather records from that summer.
+
+Which depot did you go through, what year, and what platoon? Tell us in the comments.
+
+0:00 Parris Island vs. San Diego
+1:03 The eight weeks
+2:18 Who went where
+3:13 The ground
+4:53 The heat
+7:09 The rifle range
+9:00 The drill instructor
+11:02 The verdict
+
+SOURCES
+- A Chronology of the United States Marine Corps, Vol. III (1947-1964) and Vol. IV (1965-1969), Headquarters, U.S. Marine Corps, 1971
+- A Brief History of the Marine Corps Recruit Depot, Parris Island, South Carolina, 1891-1962, Headquarters, U.S. Marine Corps, 1962
+- A Brief History of the Marine Corps Base and Recruit Depot San Diego, California, 1914-1962, Headquarters, U.S. Marine Corps, 1962
+- NOAA National Centers for Environmental Information, daily and monthly records for 1966: MCAS Beaufort, S.C. (USW00093831) and San Diego Lindbergh Field (USW00023188)
+- National Weather Service, Wet Bulb Globe Temperature
+- DTIC ADA141132 (1984), Evaluation of Insecticides, Repellents, and Other Approaches to the Control of Coastal Sand Flies, Culicoides spp.
+
+FILM AND PHOTOGRAPHS
+- "Making of a Marine", Naval Photographic Center, early 1960s (National Archives, 428-MN-9525)
+- "The Transition", Department of Defense PIN 23418, 1965
+- "Your First Eighty Days", Department of Defense PIN 23417
+- "...A Few Good Men", Department of Defense PIN 23521, 1973 (San Diego scenes, labelled 1973 on screen)
+- Photographs by Carol M. Highsmith, Library of Congress (present day)
+- Maps: Natural Earth. Charts and graphics: made for this channel from the sources above.
+
+Narration is a synthetic voice. Every fact in this video is sourced above.
+
+## Tags
+
+Parris Island, MCRD San Diego, Marine boot camp, 1966, Vietnam era, Hollywood Marines, recruit training, drill instructor, Marine Corps history, Camp Matthews, Camp Pendleton, 1960s Marines
+
+## Upload settings
+
+- **Captions:** upload `research/VIDEO1_CAPTIONS.srt` as English captions. Don't rely on the automatic ones.
+- **Altered or synthetic content:** "No". Nothing in the video shows a realistic AI-made person, place or event; the footage and photographs are real. The narration is a synthetic voice, which the description says plainly.
+- **Category:** Education.
+- **End screen:** from 12:47 (the last 12 seconds use the end-screen template). Add the subscribe element and two video slots.
+- **Made for kids:** No.
+
+## If a copyright claim appears
+
+All the film is US government work and in the public domain, and none of it came from a commercial reseller's copy. If another party files a Content ID claim, dispute it as public domain, citing the National Archives or Defense Department number listed above for that clip. Keep this file: it lists the exact source of every clip (see `production/clips/INDEX.md`).
+
+## Before upload
+
+1. Swap in any real images found for the 19 stand-in beats (`production/STILL_NEEDED.md`), or keep the stand-ins.
+2. Optional: add music from the YouTube Audio Library (safe for monetization), about 22-25 dB under the voice. Leave the verdict and the Ribbon Creek line without music.
+3. Search the title on YouTube on upload day.
+4. Verify the channel with ID or video first, so title testing and longer uploads are available.

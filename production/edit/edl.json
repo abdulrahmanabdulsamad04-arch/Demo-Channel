@@ -1,0 +1,2565 @@
+[
+{
+"beat": 1,
+"f0": 0,
+"frames": 154,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 580.0
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B001_tag_parris_island_july_1966.png"
+],
+"fade_in": 15,
+"fade_out": 0
+},
+{
+"beat": 2,
+"f0": 154,
+"frames": 98,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 584.62
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B002_overlay_88_5.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 3,
+"f0": 252,
+"frames": 68,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B003_map_2100_miles.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 4,
+"f0": 320,
+"frames": 126,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 368.0
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B004_overlay_san_diego_74.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 5,
+"f0": 446,
+"frames": 46,
+"base": {
+"kind": "film",
+"film": "TRANS",
+"t": 75.3
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 6,
+"f0": 492,
+"frames": 40,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B006_same_8_weeks.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 7,
+"f0": 532,
+"frames": 69,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 1098.5
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 8,
+"f0": 601,
+"frames": 96,
+"base": {
+"kind": "split",
+"L": [
+"film",
+"MAKING",
+186.6
+],
+"R": [
+"film",
+"FEWGOOD",
+766.2
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 9,
+"f0": 697,
+"frames": 132,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 193.3
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 10,
+"f0": 829,
+"frames": 53,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 772.0
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B010_overlay_hollywood_marines.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 11,
+"f0": 882,
+"frames": 107,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B011_title_card.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 12,
+"f0": 989,
+"frames": 88,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B012_official_histories_covers.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 13,
+"f0": 1077,
+"frames": 143,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B013_weather_log_july_1966.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 14,
+"f0": 1220,
+"frames": 200,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 480.6
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 15,
+"f0": 1420,
+"frames": 79,
+"base": {
+"kind": "film",
+"film": "EIGHTY",
+"t": 378.4
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_mid_1960s.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 16,
+"f0": 1499,
+"frames": 195,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 1014.3
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 17,
+"f0": 1694,
+"frames": 83,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B017_scorecard_empty.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 18,
+"f0": 1777,
+"frames": 115,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 206.6
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 19,
+"f0": 1892,
+"frames": 167,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B019_chapter_eight_weeks.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 20,
+"f0": 2059,
+"frames": 210,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B020_chron_1sep1965_12_to_8_weeks_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 21,
+"f0": 2269,
+"frames": 154,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 234.3
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 22,
+"f0": 2423,
+"frames": 96,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 217.9
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 23,
+"f0": 2519,
+"frames": 135,
+"base": {
+"kind": "film",
+"film": "TRANS",
+"t": 174.4
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 24,
+"f0": 2654,
+"frames": 222,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B024_12_vs_8_weeks.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 25,
+"f0": 2876,
+"frames": 82,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 600.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 26,
+"f0": 2958,
+"frames": 221,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B026_strength_281709.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 27,
+"f0": 3179,
+"frames": 172,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B027_standin_vietnam_map.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 28,
+"f0": 3351,
+"frames": 77,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B028_standin_the_draft.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 29,
+"f0": 3428,
+"frames": 204,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B029_draftees_14980.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 30,
+"f0": 3632,
+"frames": 168,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/DOC_chron_7feb1966_greene_first_rate_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B030_lower_third_greene.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 31,
+"f0": 3800,
+"frames": 48,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B031_standin_closed_session.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 32,
+"f0": 3848,
+"frames": 156,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B032_quote_greene.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 33,
+"f0": 4004,
+"frames": 147,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 200.6
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B033_bookmark_overlay.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 34,
+"f0": 4151,
+"frames": 83,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B034_chapter_who_went_where.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 35,
+"f0": 4234,
+"frames": 85,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 175.4
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 36,
+"f0": 4319,
+"frames": 123,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B036_map_east_parris_island.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 37,
+"f0": 4442,
+"frames": 89,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B037_map_west_san_diego.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 38,
+"f0": 4531,
+"frames": 36,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 135.5
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 39,
+"f0": 4567,
+"frames": 124,
+"base": {
+"kind": "film",
+"film": "EIGHTY",
+"t": 813.8
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_mid_1960s.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 40,
+"f0": 4691,
+"frames": 126,
+"base": {
+"kind": "split",
+"L": [
+"film",
+"MAKING",
+188.0
+],
+"R": [
+"film",
+"FEWGOOD",
+778.0
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B040_split_real_marines.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 41,
+"f0": 4817,
+"frames": 167,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B077_map_san_diego_airport_weather_station.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 42,
+"f0": 4984,
+"frames": 142,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 453.2
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 43,
+"f0": 5126,
+"frames": 103,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 626.3
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 44,
+"f0": 5229,
+"frames": 230,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B044_fmj_card.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 45,
+"f0": 5459,
+"frames": 71,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B045_fmj_set_on_parris_island.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 46,
+"f0": 5530,
+"frames": 139,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B046_scorecard_rows.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 47,
+"f0": 5669,
+"frames": 142,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B047_chapter_the_ground.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 48,
+"f0": 5811,
+"frames": 138,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B048_aerial_parris_island_today.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_parris_island_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 49,
+"f0": 5949,
+"frames": 117,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B049_briefpi_3000_acres_marsh_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 50,
+"f0": 6066,
+"frames": 251,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B050_acres_half_marsh.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 51,
+"f0": 6317,
+"frames": 66,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B051_marsh_harbor_river_beaufort_today.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 52,
+"f0": 6383,
+"frames": 64,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B052_tidal_creek_marsh_near_parris_island_today.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 53,
+"f0": 6447,
+"frames": 159,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 585.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 54,
+"f0": 6606,
+"frames": 119,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 375.4
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 55,
+"f0": 6725,
+"frames": 60,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B055_standin_sand_fleas.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 56,
+"f0": 6785,
+"frames": 133,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B055_standin_sand_fleas.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 57,
+"f0": 6918,
+"frames": 113,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B057_dtic_midge_study_cover.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 58,
+"f0": 7031,
+"frames": 160,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B058_three_species.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 59,
+"f0": 7191,
+"frames": 159,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B059_season_late_spring_early_fall.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 60,
+"f0": 7350,
+"frames": 71,
+"base": {
+"kind": "film",
+"film": "TRANS",
+"t": 198.6
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 61,
+"f0": 7421,
+"frames": 73,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 952.2
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 62,
+"f0": 7494,
+"frames": 79,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B063_map_dutch_flat.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 63,
+"f0": 7573,
+"frames": 98,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B063_map_dutch_flat.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 64,
+"f0": 7671,
+"frames": 250,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/DOC_briefsd_dutch_flat_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 65,
+"f0": 7921,
+"frames": 129,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 950.9
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B065_label_too_salty.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 66,
+"f0": 8050,
+"frames": 75,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 948.7
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 67,
+"f0": 8125,
+"frames": 176,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B077_map_san_diego_airport_weather_station.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 68,
+"f0": 8301,
+"frames": 136,
+"base": {
+"kind": "split",
+"L": [
+"image",
+"/home/user/Demo-Channel/production/stills/B146_B151_marsh_for_split.jpg"
+],
+"R": [
+"film",
+"FEWGOOD",
+766.5
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B068_split_ground.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 69,
+"f0": 8437,
+"frames": 51,
+"base": {
+"kind": "split",
+"L": [
+"image",
+"/home/user/Demo-Channel/production/stills/B146_B151_marsh_for_split.jpg"
+],
+"R": [
+"film",
+"FEWGOOD",
+768.5
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B069_split_half_marsh.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 70,
+"f0": 8488,
+"frames": 73,
+"base": {
+"kind": "split",
+"L": [
+"image",
+"/home/user/Demo-Channel/production/stills/B146_B151_marsh_for_split.jpg"
+],
+"R": [
+"film",
+"FEWGOOD",
+770.5
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B070_split_lifted_from_bay.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 71,
+"f0": 8561,
+"frames": 140,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 489.6
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 72,
+"f0": 8701,
+"frames": 99,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 886.2
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 73,
+"f0": 8800,
+"frames": 142,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B073_chapter_the_heat.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 74,
+"f0": 8942,
+"frames": 119,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B074_map_parris_island_weather_station.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 75,
+"f0": 9061,
+"frames": 133,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B075_temps_july_pi_avg.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 76,
+"f0": 9194,
+"frames": 106,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B076_temps_july_pi_peak.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 77,
+"f0": 9300,
+"frames": 107,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B077_map_san_diego_airport_weather_station.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 78,
+"f0": 9407,
+"frames": 90,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B078_temps_july_sd_avg.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 79,
+"f0": 9497,
+"frames": 63,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B079_temps_july_sd_peak.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 80,
+"f0": 9560,
+"frames": 226,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B080_calendar_pi_28_days.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 81,
+"f0": 9786,
+"frames": 47,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B081_calendar_both_28_vs_2.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 82,
+"f0": 9833,
+"frames": 98,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B082_28_to_2.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 83,
+"f0": 9931,
+"frames": 209,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B083_august_pi_95.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 84,
+"f0": 10140,
+"frames": 86,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B084_august_sd_83.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 85,
+"f0": 10226,
+"frames": 65,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B079_temps_july_sd_peak.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 86,
+"f0": 10291,
+"frames": 263,
+"base": {
+"kind": "film",
+"film": "TRANS",
+"t": 226.9
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 87,
+"f0": 10554,
+"frames": 144,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B087_new_way_to_measure_heat.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 88,
+"f0": 10698,
+"frames": 227,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 524.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 89,
+"f0": 10925,
+"frames": 91,
+"base": {
+"kind": "film",
+"film": "EIGHTY",
+"t": 381.0
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_mid_1960s.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 90,
+"f0": 11016,
+"frames": 156,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B090_nws_wbgt_origin.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 91,
+"f0": 11172,
+"frames": 141,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B092_wbgt_diagram.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 92,
+"f0": 11313,
+"frames": 167,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B092_wbgt_diagram.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 93,
+"f0": 11480,
+"frames": 123,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B093_wbgt_formula.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 94,
+"f0": 11603,
+"frames": 207,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B094_wbgt_pie_air_10.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 95,
+"f0": 11810,
+"frames": 69,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B095_wbgt_pie_sun_20.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 96,
+"f0": 11879,
+"frames": 148,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B096_wbgt_pie_humidity_70.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 97,
+"f0": 12027,
+"frames": 201,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 610.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 98,
+"f0": 12228,
+"frames": 140,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B098_thermometer_vs_humidity.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 99,
+"f0": 12368,
+"frames": 182,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B099_standin_still_in_use.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 100,
+"f0": 12550,
+"frames": 223,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B048_aerial_parris_island_today.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_parris_island_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 101,
+"f0": 12773,
+"frames": 109,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B101_scorecard_heat.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 102,
+"f0": 12882,
+"frames": 115,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B102_chapter_rifle_range.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 103,
+"f0": 12997,
+"frames": 80,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 377.3
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 104,
+"f0": 13077,
+"frames": 173,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B104_map_camp_matthews.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 105,
+"f0": 13250,
+"frames": 148,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 862.9
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 106,
+"f0": 13398,
+"frames": 78,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B106_no_room_to_shoot.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 107,
+"f0": 13476,
+"frames": 195,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B107_briefsd_rifle_range_off_base_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 108,
+"f0": 13671,
+"frames": 90,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B104_map_camp_matthews.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 109,
+"f0": 13761,
+"frames": 162,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B109_map_depot_to_camp_matthews.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 110,
+"f0": 13923,
+"frames": 141,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B109_map_depot_to_camp_matthews.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 111,
+"f0": 14064,
+"frames": 177,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B111_chron_21aug1964_last_round_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 112,
+"f0": 14241,
+"frames": 82,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B111_chron_21aug1964_last_round_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B112_lower_third_van_horn.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 113,
+"f0": 14323,
+"frames": 118,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B111_chron_21aug1964_last_round_page.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 114,
+"f0": 14441,
+"frames": 105,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B114_standin_land_to_university.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 115,
+"f0": 14546,
+"frames": 129,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B115_standin_uc_san_diego_today.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 116,
+"f0": 14675,
+"frames": 225,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B116_map_camp_pendleton_new_range.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 117,
+"f0": 14900,
+"frames": 196,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B117_map_route_to_pendleton.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 118,
+"f0": 15096,
+"frames": 83,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 791.4
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 119,
+"f0": 15179,
+"frames": 170,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 995.4
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 120,
+"f0": 15349,
+"frames": 148,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 683.2
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 121,
+"f0": 15497,
+"frames": 105,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 694.5
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 122,
+"f0": 15602,
+"frames": 269,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B122_scorecard_rifle_range.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 123,
+"f0": 15871,
+"frames": 89,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B123_map_two_places.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 124,
+"f0": 15960,
+"frames": 242,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 384.8
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 125,
+"f0": 16202,
+"frames": 171,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B125_chapter_drill_instructor.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 126,
+"f0": 16373,
+"frames": 57,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 335.2
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 127,
+"f0": 16430,
+"frames": 64,
+"base": {
+"kind": "film",
+"film": "TRANS",
+"t": 90.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 128,
+"f0": 16494,
+"frames": 255,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 374.4
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B128_overlay_three_drill_instructors.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 129,
+"f0": 16749,
+"frames": 63,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 635.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 130,
+"f0": 16812,
+"frames": 231,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B130_four_in_ten_accepted.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 131,
+"f0": 17043,
+"frames": 120,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B131_psychiatrist_screening.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 132,
+"f0": 17163,
+"frames": 213,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B132_five_weeks_forty_percent.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 133,
+"f0": 17376,
+"frames": 120,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 785.6
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 134,
+"f0": 17496,
+"frames": 132,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 590.0
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 135,
+"f0": 17628,
+"frames": 356,
+"base": {
+"kind": "imgseq",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_1of7.png",
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_2of7.png",
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_3of7.png",
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_4of7.png",
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_5of7.png",
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_6of7.png",
+"/home/user/Demo-Channel/production/graphics/B135_di_duties_full.png"
+],
+"frames": [
+128,
+31,
+41,
+30,
+37,
+41,
+48
+]
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 136,
+"f0": 17984,
+"frames": 142,
+"base": {
+"kind": "film",
+"film": "MAKING",
+"t": 518.4
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 137,
+"f0": 18126,
+"frames": 213,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B137_marsh_dusk_grade.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 138,
+"f0": 18339,
+"frames": 231,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B138_B139_marsh_still_dusk_grade.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 139,
+"f0": 18570,
+"frames": 86,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B138_B139_marsh_still_dusk_grade.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 36
+},
+{
+"beat": 140,
+"f0": 18656,
+"frames": 133,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B140_chron_1may1956_training_commands_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 12,
+"fade_out": 0
+},
+{
+"beat": 141,
+"f0": 18789,
+"frames": 197,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B141_org_chart.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 142,
+"f0": 18986,
+"frames": 202,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B142_org_chart_inspector_general.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 143,
+"f0": 19188,
+"frames": 275,
+"base": {
+"kind": "split",
+"L": [
+"film",
+"TRANS",
+82.5
+],
+"R": [
+"film",
+"FEWGOOD",
+427.4
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 144,
+"f0": 19463,
+"frames": 67,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/documents/B144_briefpi_hqmc_washington_letterhead_zoom.png"
+],
+"motion": "kb"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 145,
+"f0": 19530,
+"frames": 215,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B145_scorecard_drill_instructors.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 146,
+"f0": 19745,
+"frames": 122,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/stills/B146_B151_marsh_for_split.jpg"
+],
+"motion": "kb"
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 147,
+"f0": 19867,
+"frames": 93,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B147_chapter_verdict.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 9,
+"fade_out": 0
+},
+{
+"beat": 148,
+"f0": 19960,
+"frames": 108,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B148_verdict_length.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 149,
+"f0": 20068,
+"frames": 244,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B149_verdict_drill_instructors.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 150,
+"f0": 20312,
+"frames": 83,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B150_verdict_ground.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 151,
+"f0": 20395,
+"frames": 216,
+"base": {
+"kind": "split",
+"L": [
+"image",
+"/home/user/Demo-Channel/production/stills/B146_B151_marsh_for_split.jpg"
+],
+"R": [
+"film",
+"FEWGOOD",
+932.5
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B068_split_ground.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_lowcountry_marsh_today.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 152,
+"f0": 20611,
+"frames": 100,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B152_verdict_heat.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 153,
+"f0": 20711,
+"frames": 76,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B153_callback_88_vs_74.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 154,
+"f0": 20787,
+"frames": 117,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B154_callback_28_vs_2.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 155,
+"f0": 20904,
+"frames": 166,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B155_wbgt_diagram_callback.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 156,
+"f0": 21070,
+"frames": 230,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B156_verdict_rifle_range.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 157,
+"f0": 21300,
+"frames": 212,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B157_verdict_total.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 158,
+"f0": 21512,
+"frames": 137,
+"base": {
+"kind": "film",
+"film": "TRANS",
+"t": 248.5
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 159,
+"f0": 21649,
+"frames": 255,
+"base": {
+"kind": "split",
+"L": [
+"film",
+"MAKING",
+1198.0
+],
+"R": [
+"film",
+"FEWGOOD",
+1336.0
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B148_split_graduates.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 160,
+"f0": 21904,
+"frames": 184,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B160_same_weeks_rules_title.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 161,
+"f0": 22088,
+"frames": 102,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B162_quote_greene_return.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 162,
+"f0": 22190,
+"frames": 162,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B162_quote_greene_return.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 163,
+"f0": 22352,
+"frames": 136,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B163_quote_greene_which_depot.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 164,
+"f0": 22488,
+"frames": 60,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B164_question_card.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 165,
+"f0": 22548,
+"frames": 260,
+"base": {
+"kind": "split",
+"L": [
+"film",
+"MAKING",
+1110.0
+],
+"R": [
+"film",
+"FEWGOOD",
+1340.0
+]
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B165_overlay_tell_us.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_split_right_1973.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 166,
+"f0": 22808,
+"frames": 214,
+"base": {
+"kind": "film",
+"film": "FEWGOOD",
+"t": 770.0
+},
+"ov": [
+"/home/user/Demo-Channel/production/graphics/B166_overlay_hollywood_question.png",
+"/home/user/Demo-Channel/production/graphics/LABEL_film_1973_san_diego.png"
+],
+"fade_in": 0,
+"fade_out": 0
+},
+{
+"beat": 167,
+"f0": 23022,
+"frames": 346,
+"base": {
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/graphics/B167_end_screen_template.png"
+],
+"motion": "static"
+},
+"ov": [],
+"fade_in": 0,
+"fade_out": 45
+}
+]
