@@ -56,7 +56,7 @@ seg(62)['base']=img(g('B063_map_dutch_flat'))
 seg(64)['base']=img(DOC('DOC_briefsd_dutch_flat_zoom.png'),'kb')
 seg(65)['base']=film('FEWGOOD',ts('15:50.9'))
 for n,ov in [(68,'B068_split_ground'),(69,'B069_split_half_marsh'),(70,'B070_split_lifted_from_bay'),(151,'B068_split_ground')]:
-    seg(n)['base']=dict(kind='split',L=('image',P+'stills/B146_B151_marsh_for_split.jpg'),R=('film','FEWGOOD',ts('12:46.5')+(n-68)*2.0))
+    seg(n)['base']=dict(kind='split',L=('image',P+'stills/B146_B151_marsh_for_split.jpg'),R=('film','FEWGOOD',ts('12:46.5')+((n-68)*2.0 if n<100 else 0.6)))
     seg(n)['ov']=[g(ov)]
 seg(85)['base']=img(g('B079_temps_july_sd_peak'))
 seg(67)['base']=img(g('B077_map_san_diego_airport_weather_station'))

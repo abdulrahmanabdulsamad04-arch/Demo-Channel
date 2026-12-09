@@ -1,0 +1,49 @@
+# Video 1: edit notes
+
+**Result:** `VIDEO1_FINAL_1080p.mp4`, 12:58.9, 1920×1080, 30 fps, H.264 with AAC 320 kbps. The audio is mastered to -14.0 LUFS with peaks at -1.6 dB. There's also a 9 Mbps upload copy and a 720p review copy. The video files are too large for the repository, so they were delivered directly.
+
+## The treatment (what makes this edit ours)
+
+The same public-domain films may appear on other channels. This edit uses them in its own way:
+
+- **Framing:** 4:3 archival film sits in a 16:9 frame over a soft, darkened, blurred copy of itself. Nothing is cropped away, and the frame always reads as archival.
+- **Grade:** one warm archival grade on every film shot (a gentle colour curve, slightly lower saturation, a touch more contrast), plus fine film grain.
+- **Motion:** every film shot runs at 90% speed with a slow lateral drift. Photos and documents get a slow push-in, and graphics fade in.
+- **Sequencing:** about 4.7 seconds a shot on average, every shot chosen for its line of narration, with split screens comparing the two depots and a running scorecard.
+- **Our material:** 100+ original graphics, highlighted pages from the official histories, our own maps and charts from NOAA records, and the narration.
+- **Labels:** every shot that is not 1960s carries a label ("1973 film", "today").
+
+The narration, research, graphics and sequencing are what make the video original under YouTube's reused-content rule. The grade and motion make the footage look like this channel's.
+
+## Stand-ins to swap later (optional)
+
+These beats use a stand-in until the real image is found (see `production/STILL_NEEDED.md`):
+
+| Beat | Stand-in now | Swap for |
+|---|---|---|
+| 27 | Map of Vietnam | Marines arriving in Vietnam, 1966 |
+| 28 | "The Draft" card | Selective Service induction order |
+| 30 | Chronology entry with a lower third | Greene portrait |
+| 31 | "House Armed Services" card | US Capitol, 1960s |
+| 35 | Film: paperwork close-up | Recruiting station photo |
+| 41, 67 | Airport map | 1960s aerial of the depot and Lindbergh Field |
+| 55, 56 | "Sand fleas" card | Biting midge photo |
+| 62 | Dutch Flat map | Early depot construction |
+| 64 | 1962 history page | Dredging photo |
+| 85 | July temperature chart | Period thermometer |
+| 91 | Heat-index diagram | Heat-index instrument |
+| 99 | "Still in use" card | Heat flag board today |
+| 100 | Parris Island aerial | Football practice in the heat |
+| 108, 110 | Camp Matthews maps | Camp Matthews photos (UC San Diego, permission) |
+| 113 | Chronology page | Camp Matthews range, 1964 |
+| 114, 115 | Cards | Land transfer photo; UC San Diego today |
+| 161 | Greene quote card | Greene portrait |
+
+## Re-rendering
+
+`build_edl.py` writes `edl.json`, one entry per beat: frame-exact start and length, the base picture, overlays and fades. `render.py` renders one beat or all of them, and `assemble.sh` (in the session scratchpad) joins them with the voiceover. To swap a stand-in, put the new image or clip at that beat in `build_edl.py`, re-render that one beat, and reassemble. Nothing else moves.
+
+## Not included
+
+- **Music:** add a track from the YouTube Audio Library about 22-25 dB under the voice. Leave the Ribbon Creek line and the final verdict without music.
+- **Burned-in captions:** captions go up as the separate file `research/VIDEO1_CAPTIONS.srt`.
