@@ -26,6 +26,30 @@ Reviewed 9 December 2026. File: `In_July_of_1966__the.mp3` (ElevenLabs export).
 
 **Fallback (if you must keep this take):** cut **1:16.4-1:20.3** in the editor, which removes the invented sentence on silence at both ends. Then add the pauses above. The pace stays fast and the video lands around 11:40.
 
+## Second take, in 9 sections: approved (9 December 2026)
+
+| Section | Length | Words a minute | Matches the script | Loudness as delivered |
+|---|---|---|---|---|
+| 1. Opening | 1:01 | 154 | Yes | -14.0 LUFS |
+| 2. The eight weeks | 1:14 | 150 | Yes; the invented line is gone | -14.2 |
+| 3. Who went where | 0:54 | 163 | Yes | -14.2 |
+| 4. The ground | 1:38 | 150 | Yes | -12.9 |
+| 5. The heat | 2:14 | 153 | Yes | -14.0 |
+| 6. The rifle range | 1:49 | 157 | Yes; "La Hoya" was heard as "La Jolla" | -14.5 |
+| 7. The drill instructors | 1:59 | 146 | Yes | -14.6 |
+| 8. The verdict | 1:25 | 154 | Yes | -13.8 |
+| 9. Call to action | 0:29 | 167 | Yes | -15.0 |
+
+Checked with a word-by-word transcription by the larger model. The only differences are the transcriber writing numbers as digits and spelling sound-alikes ("witch", "everyone").
+
+**Master voiceover built from the nine sections** (`VIDEO1_VO_MASTER.wav` / `.mp3`; the timeline is in `VIDEO1_VO_MASTER_TIMELINE.json`):
+
+- Total length **12:59**.
+- Each section is set to the same loudness. The master measures **-16 LUFS** with a **-1.8 dBTP** true peak, which leaves room for music; master the finished video to -14 LUFS and -1 dBTP.
+- **1.5 s** between sections, and **2.0 s** before the call to action, so "He didn't say which depot." lands.
+- Extra pauses at the beats: "Same title at the end." +0.4 s; "Sand fleas." +0.3; "San Diego logged two." +0.4; "Twenty-eight to two." +0.6; "It never had room to shoot." +0.3; "One man did." +0.3; "The drill instructor." +0.3; "Six recruits drowned." +0.8. Each sits in silence (-70 dBFS or quieter at the edges), so there are no clicks.
+- Still needs a person: one listen for accent and stress on Parris Island, Dutch Flat, Wallace Greene, Wet Bulb Globe, La Jolla, Van Horn and esprit de corps.
+
 ## Visuals: what to make, and what not to
 
 ### The one rule that protects quality and accuracy
