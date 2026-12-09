@@ -1,6 +1,6 @@
 # Video 1: edit notes
 
-**Result:** `VIDEO1_FINAL_1080p.mp4`, 12:58.9, 1920×1080, 30 fps, H.264 with AAC 320 kbps. The audio is mastered to -14.0 LUFS with peaks at -1.6 dB. There's also a 9 Mbps upload copy and a 720p review copy. The video files are too large for the repository, so they were delivered directly.
+**Result:** `VIDEO1_FINAL_1080p.mp4`, 12:58.9, 1920×1080, 30 fps, H.264 (about 20 Mbps) with AAC 320 kbps: the master to upload. The audio is mastered to -14.0 LUFS with peaks at -1.6 dB. A 1080p copy at about 3.7 Mbps (under 400 MB) and a 720p review copy were also made for sending. The video files are too large for the repository, so they were delivered directly.
 
 ## The treatment (what makes this edit ours)
 
@@ -25,9 +25,9 @@ Checks run on the finished master:
 | One frame of every shot looked at by eye (contact sheets) | Pass after the fixes below |
 | Black frames | Only the intended fade at the very end |
 | Silences | Only the intended pauses between sections |
-| Frozen picture | Was about 75 stretches on still graphics; fixed with a slow push-in |
+| Frozen picture | None of 2 seconds or longer (was about 75 stretches on still graphics; fixed with a slow push-in) |
 | Cuts inside one continuous shot | Seamless (measured: the change at the cut is no bigger than normal motion) |
-| Loudness | -14.0 LUFS integrated, true peak under -1 dB |
+| Loudness | -14.0 LUFS integrated, peak -1.6 dB |
 | Captions | 206 cues, no overlaps, every word matches the script |
 
 Fixed:
