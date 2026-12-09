@@ -35,7 +35,7 @@ def lower(code,title,sub=None,src=None):
     if src: T(ax,80,40,'Source: '+src,size=22,font=MONO,color='#D8D2C4',halo=True)
     save(fig,code,True)
 lower('B030_lower_third_greene','Gen. Wallace M. Greene Jr.','Commandant of the Marine Corps')
-lower('B112_lower_third_van_horn','Pvt. P. Van Horn, of San Jose','fired the last round at Camp Matthews · 21 Aug 1964, 2:15 p.m.','A Chronology of the U.S. Marine Corps, 1947-1964')
+# B112 lower third: see final_fixes.py
 lower('B056_label_midge','A biting midge (Culicoides)','about 1/16 inch long · the insect recruits call a “sand flea”','USDA Agricultural Research Service photo')
 lower('B065_label_too_salty','Too salty for grass','dirt had to be hauled in to plant a lawn','A Brief History of the Marine Corps Base and Recruit Depot San Diego, 1914-1962')
 def bigover(code,big,sub,color=PAPER,src=None,pos='left'):
@@ -47,13 +47,13 @@ def bigover(code,big,sub,color=PAPER,src=None,pos='left'):
     save(fig,code,True)
 bigover('B002_overlay_88_5','88.5°F','average July high, 1966 · near Parris Island',color=PI,src='NOAA NCEI, MCAS station near Parris Island')
 bigover('B004_overlay_san_diego_74','74.4°F','average July high, 1966 · San Diego',color=SD,src='NOAA NCEI, San Diego Lindbergh Field')
-bigover('B010_overlay_hollywood_marines','“HOLLYWOOD MARINES”','what Parris Island Marines call the men from San Diego',pos='center')
+# B010 title: see final_fixes.py (sized to fit the frame)
 def tag(code,text,color):
     fig,ax=canvas(True)
     ax.add_patch(FancyBboxPatch((80,950),len(text)*25+60,72,boxstyle='round,pad=0,rounding_size=8',fc='#000000',ec=color,lw=3,alpha=0.7))
     T(ax,110,973,text,size=36,font=HEAD,weight='bold',color=color)
     save(fig,code,True)
-tag('B001_tag_parris_island_july_1966','PARRIS ISLAND · JULY 1966',PI)
+# B001 tag and all LABEL_* film/still labels: see final_fixes.py (footage-accurate dates, boxes sized to text)
 tag('LABEL_parris_island','PARRIS ISLAND',PI); tag('LABEL_san_diego','SAN DIEGO',SD); tag('LABEL_today','TODAY',PAPER)
 tag('LABEL_film_1965','U.S. MARINE CORPS FILM · 1965',PAPER); tag('LABEL_film_1967','U.S. MARINE CORPS FILM · 1967',PAPER); tag('LABEL_film_1970','U.S. MARINE CORPS FILM · 1970',PAPER); tag('LABEL_1950s','1950s',PAPER)
 # split-screen overlays

@@ -1,6 +1,10 @@
 # Video 1: what still has to come from outside
 
-148 of the 167 beats have a file (see column M of the shot list). These 19 are still open.
+149 of the 167 beats have a file (see column M of the shot list). These 18 are still open; each one has a sourced graphic standing in, so the video is complete without them.
+
+## Filled at the final check (9 Dec 2026)
+
+- Beat 31 (House Armed Services Committee): U.S. Capitol dome, Carol M. Highsmith, 2010, Library of Congress, no known restrictions (`production/stills/B031_us_capitol_dome_today.jpg`), labelled "today".
 
 ## Open beats
 
@@ -8,10 +12,9 @@
 |---|---|---|---|
 | 27 | 1:46.0 | For a lot of the young men learning to march that summer, Vi… | Marines arriving in Vietnam, 1966 (non-combat): National Archives, Record Group 127 |
 | 28 | 1:51.7 | Some of them hadn't chosen the Marine Corps at all.… | Selective Service induction order, 1960s: National Archives |
-| 31 | 2:06.7 | House Armed Services Committee… | US Capitol exterior, 1960s: Library of Congress |
 | 35 | 2:21.1 | depended mostly on where he signed up.… | Marine recruiting station, 1960s: National Archives, Record Group 127 |
 | 41 | 2:40.6 | Parris Island Marines still like to point out that San Diego… | Aerial of Lindbergh Field beside the depot: City of San Diego archives / SDSU (check rights) |
-| 55 | 3:44.2 | Sand fleas.… | Biting midge macro photo: Wikimedia Commons, USDA (public domain). Commons was rate-limiting my requests; download it in a browser |
+| 55 | 3:44.2 | Sand fleas.… | Biting midge photo: Wikimedia Commons "File:Culicoides sonorensis.jpg" (Scott Bauer, USDA ARS, image K8488-1, public domain). Commons refuses downloads from my server (rate limit), so download it in a browser. Caption it as a biting midge of the same genus: the species in the photo is not one of the three found on Parris Island |
 | 62 | 4:09.8 | The depot there was built on tideland,… | Early San Diego depot construction, about 1919-1920s: City of San Diego archives |
 | 64 | 4:15.7 | Before anyone could build on it, crews dredged sand from the… | Dredging San Diego Bay, early 1900s: City of San Diego archives / Library of Congress |
 | 67 | 4:30.8 | And right along the depot's eastern edge sat the city's airp… | Aerial of the depot and Lindbergh Field side by side: City of San Diego archives / SDSU (check rights) |

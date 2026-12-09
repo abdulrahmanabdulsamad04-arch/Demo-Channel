@@ -46,7 +46,7 @@ seg(10)['base']=film('FEWGOOD',ts('12:52.0'))
 seg(27)['base']=img(g('B027_standin_vietnam_map'))
 seg(28)['base']=img(g('B028_standin_the_draft'))
 seg(30)['base']=img(DOC('DOC_chron_7feb1966_greene_first_rate_zoom.png'),'kb')
-seg(31)['base']=img(g('B031_standin_closed_session'))
+seg(31)['base']=img(P+'stills/B031_us_capitol_dome_today.jpg','kb')
 seg(33)['base']=film('MAKING',ts('3:20.6'))
 seg(35)['base']=film('MAKING',ts('2:55.4'))
 seg(40)['base']=dict(kind='split',L=('film','MAKING',ts('3:08.0')),R=('film','FEWGOOD',ts('12:58.0')))
@@ -55,9 +55,11 @@ seg(55)['base']=img(g('B055_standin_sand_fleas')); seg(56)['base']=img(g('B055_s
 seg(62)['base']=img(g('B063_map_dutch_flat'))
 seg(64)['base']=img(DOC('DOC_briefsd_dutch_flat_zoom.png'),'kb')
 seg(65)['base']=film('FEWGOOD',ts('15:50.9'))
+t_r=ts('12:46.5')  # B068-B070 play as one continuous shot on the right (no jump back at the cuts)
 for n,ov in [(68,'B068_split_ground'),(69,'B069_split_half_marsh'),(70,'B070_split_lifted_from_bay'),(151,'B068_split_ground')]:
-    seg(n)['base']=dict(kind='split',L=('image',P+'stills/B146_B151_marsh_for_split.jpg'),R=('film','FEWGOOD',ts('12:46.5')+((n-68)*2.0 if n<100 else 0.6)))
+    seg(n)['base']=dict(kind='split',L=('image',P+'stills/B146_B151_marsh_for_split.jpg'),R=('film','FEWGOOD',t_r if n<100 else ts('12:47.1')))
     seg(n)['ov']=[g(ov)]
+    if n<100: t_r+=seg(n)['frames']/FPS*0.9
 seg(85)['base']=img(g('B079_temps_july_sd_peak'))
 seg(67)['base']=img(g('B077_map_san_diego_airport_weather_station'))
 seg(91)['base']=img(g('B092_wbgt_diagram'))
@@ -75,6 +77,7 @@ seg(148)['base']=img(g('B148_verdict_length'))
 seg(159)['ov']=[g('B148_split_graduates')]
 seg(161)['base']=img(g('B162_quote_greene_return'))
 seg(165)['base']=dict(kind='split',L=('film','MAKING',ts('18:30.0')),R=('film','FEWGOOD',ts('22:20.0')))
+seg(167)['base']=dict(kind='endfilm',film='MAKING',t=ts('20:09.0'))  # colour guard, blurred and darkened under the end-screen elements
 # B135: word-timed build
 words=['pride','loyalty','self-confidence','discipline','initiative','adaptability','esprit']
 s135=seg(135); t0=s135['f0']/FPS; seq=[]
@@ -95,10 +98,37 @@ for s in segs:
     if b['kind']=='split' and any(side[0]=='film' and side[1]=='FEWGOOD' for side in (b['L'],b['R'])): s['ov'].append(g('LABEL_split_right_1973'))
     if b['kind']=='image' and any('B048_aerial' in p for p in b['paths']): s['ov'].append(g('LABEL_parris_island_today'))
     if b['kind']=='image' and any(('marsh' in p and 'stills' in p) for p in b['paths']): s['ov'].append(g('LABEL_lowcountry_marsh_today'))
-    if b['kind']=='split' and any(side[0]=='image' and 'marsh' in side[1] for side in (b['L'],b['R'])): s['ov'].append(g('LABEL_lowcountry_marsh_today'))
+    if b['kind']=='split' and any(side[0]=='image' and 'marsh' in side[1] for side in (b['L'],b['R'])): s['ov'].append(g('LABEL_split_left_marsh_today'))
+    if b['kind']=='split' and b['L'][0]=='film' and b['L'][1]=='MAKING': s['ov'].append(g('LABEL_split_left_early_1960s'))
+    if b['kind']=='split' and b['L'][0]=='film' and b['L'][1]=='TRANS': s['ov'].append(g('LABEL_split_left_1965'))
+    if b['kind']=='image' and any('capitol' in p for p in b['paths']): s['ov'].append(g('LABEL_us_capitol_today'))
 # fades
 for n in (11,19,34,47,73,102,125,147): seg(n)['fade_in']=9
 seg(1)['fade_in']=15; seg(139)['fade_out']=36; seg(167)['fade_out']=45; seg(140)['fade_in']=12
+# motion: one continuous move per run, so nothing jumps at a cut
+#  - photos/documents ('kb'): consecutive beats on the same picture share one push-in
+#  - graphics ('static', imgseq): each run of consecutive graphics gets one slow push-in
+def dur(ss): return sum(x['frames'] for x in ss)/FPS
+def assign(run,key0,key1,total):
+    T=sum(x['frames'] for x in run); acc=0
+    for x in run:
+        x[key0]=round(1+total*acc/T,6); acc+=x['frames']; x[key1]=round(1+total*acc/T,6)
+def kind_of(x):
+    b=x['base']
+    if b['kind']=='image' and b['motion']=='kb': return ('kb',b['paths'][0])
+    if b['kind']=='split' and b['L'][0]=='image': return ('kbL',b['L'][1])
+    if b['kind']=='imgseq' or (b['kind']=='image' and b['motion']=='static'): return ('static',None)
+    return (None,None)
+i=0
+while i<len(segs):
+    k=kind_of(segs[i]); j=i+1
+    if k[0] is None: i+=1; continue
+    while j<len(segs) and kind_of(segs[j])==k: j+=1
+    run=segs[i:j]; T=dur(run)
+    if k[0]=='static': assign(run,'z0','z1',min(0.035,0.004*T))
+    elif k[0]=='kb': assign(run,'z0','z1',max(0.03,min(0.07,0.010*T)))
+    else: assign(run,'zL0','zL1',max(0.03,min(0.07,0.010*T)))
+    i=j
 missing=[s['beat'] for s in segs if not s['base']]
 print('segments',len(segs),'total frames',sum(s['frames'] for s in segs),'=',round(sum(s['frames'] for s in segs)/FPS,2),'s | missing base:',missing)
 json.dump(segs,open(S+'edit/edl.json','w'),indent=0)

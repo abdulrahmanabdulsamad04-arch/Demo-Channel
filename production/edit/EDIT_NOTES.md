@@ -8,10 +8,10 @@ The same public-domain films may appear on other channels. This edit uses them i
 
 - **Framing:** 4:3 archival film sits in a 16:9 frame over a soft, darkened, blurred copy of itself. Nothing is cropped away, and the frame always reads as archival.
 - **Grade:** one warm archival grade on every film shot (a gentle colour curve, slightly lower saturation, a touch more contrast), plus fine film grain.
-- **Motion:** every film shot runs at 90% speed with a slow lateral drift. Photos and documents get a slow push-in, and graphics fade in.
+- **Motion:** every film shot runs at 90% speed with a slow lateral drift. Photos and documents get a slow push-in, and graphics a very slow one, so no shot is ever a frozen frame. Consecutive shots of the same picture share one continuous move, so nothing jumps at a cut, and a document's printed source line stays fixed while the page moves.
 - **Sequencing:** about 4.7 seconds a shot on average, every shot chosen for its line of narration, with split screens comparing the two depots and a running scorecard.
 - **Our material:** 100+ original graphics, highlighted pages from the official histories, our own maps and charts from NOAA records, and the narration.
-- **Labels:** every shot that is not 1960s carries a label ("1973 film", "today").
+- **Labels:** archival film is dated on screen where a viewer could take it for 1966 (the opening shot, every 1973 San Diego shot, both halves of every split screen), and every present-day photo is labelled "today" with its credit. A label that carries over a cut stays put instead of fading in again.
 
 The narration, research, graphics and sequencing are what make the video original under YouTube's reused-content rule. The grade and motion make the footage look like this channel's.
 
@@ -24,7 +24,6 @@ These beats use a stand-in until the real image is found (see `production/STILL_
 | 27 | Map of Vietnam | Marines arriving in Vietnam, 1966 |
 | 28 | "The Draft" card | Selective Service induction order |
 | 30 | Chronology entry with a lower third | Greene portrait |
-| 31 | "House Armed Services" card | US Capitol, 1960s |
 | 35 | Film: paperwork close-up | Recruiting station photo |
 | 41, 67 | Airport map | 1960s aerial of the depot and Lindbergh Field |
 | 55, 56 | "Sand fleas" card | Biting midge photo |

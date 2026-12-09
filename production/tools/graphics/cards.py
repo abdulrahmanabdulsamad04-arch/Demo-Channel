@@ -68,12 +68,5 @@ T(ax,W/2+40,580,'SAN DIEGO?',size=100,font=HEAD,weight='bold',ha='left',color=SD
 T(ax,W/2,420,'What year?   What platoon?',size=64,font=HEAD,weight='bold',ha='center')
 T(ax,W/2,300,'Tell us in the comments',size=44,ha='center',color=MUTED)
 made.append(save(fig,'B164_question_card'))
-# end screen template (leave space for YouTube elements)
-fig,ax=canvas()
-T(ax,W/2,930,'From the record. Checked by the men who lived it.',size=40,ha='center',color=MUTED)
-for x in (230,1010):
-    ax.add_patch(FancyBboxPatch((x,330),680,382,boxstyle='round,pad=0,rounding_size=14',fill=False,ec=DIM,lw=3,ls=(0,(8,8))))
-T(ax,570,290,'next video',size=28,font=MONO,ha='center',color=DIM); T(ax,1350,290,'best for you',size=28,font=MONO,ha='center',color=DIM)
-ax.add_patch(Circle((W/2,170),70,fill=False,ec=DIM,lw=3,ls=(0,(8,8)))); T(ax,W/2,60,'subscribe',size=26,font=MONO,ha='center',color=DIM)
-made.append(save(fig,'B167_end_screen_template'))
+# end screen: see final_fixes.py (B167_end_overlay over a darkened film background)
 print('\n'.join(made))

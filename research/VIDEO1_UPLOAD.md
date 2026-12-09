@@ -50,7 +50,7 @@ Parris Island, MCRD San Diego, Marine boot camp, 1966, Vietnam era, Hollywood Ma
 - **Captions:** upload `research/VIDEO1_CAPTIONS.srt` as English captions. Don't rely on the automatic ones.
 - **Altered or synthetic content:** "No". Nothing in the video shows a realistic AI-made person, place or event; the footage and photographs are real. The narration is a synthetic voice, which the description says plainly.
 - **Category:** Education.
-- **End screen:** from 12:47 (the last 12 seconds use the end-screen template). Add the subscribe element and two video slots.
+- **End screen:** from 12:47 to the end (about 11.5 seconds). The picture there is a darkened colour-guard shot with one line of text at the top, and nothing is drawn where the elements go, so place them anywhere below the text: the subscribe element and two video slots ("Best for viewer" until Video 2 exists).
 - **Made for kids:** No.
 
 ## If a copyright claim appears
