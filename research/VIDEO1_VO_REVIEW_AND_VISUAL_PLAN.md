@@ -6,7 +6,7 @@ Reviewed 9 December 2026. File: `In_July_of_1966__the.mp3` (ElevenLabs export).
 
 | Check | Result | Status |
 |---|---|---|
-| Script accuracy | Every script sentence is present, but the voice **added a sentence that is not in the script** at **1:17-1:20**: "It's truly an honor to be here with you tonight." Two separate speech-recognition models heard it. | **Blocker** |
+| Script accuracy | A full word-by-word pass with the larger model matched the script at 96%. The only real difference is a **sentence the voice added that is not in the script**, at **1:17-1:20**: "It's truly an honor to be here with you tonight." Both models heard it. Everything else is the transcriber spelling numbers as digits or names differently ("Green", "Mathews"). No words are missing. | **Blocker** |
 | Pace | 11:18 for 1,947 words = **172 words a minute** (160-186 in most minutes). The plan was about 145-150 for an audience in its 70s and 80s, and a 13-15 minute video. | Refine |
 | Dramatic pauses | Every pause in the file is 0.25-0.67 s. The beats the script is built on ("Sand fleas." / "Twenty-eight to two." / "One man did." / "He didn't say which depot.") get the same half-second as every other sentence. | Refine |
 | Loudness | -13.7 LUFS integrated, loudness range 2.7 LU. Fine for YouTube, which normalizes to about -14 LUFS. | OK |
