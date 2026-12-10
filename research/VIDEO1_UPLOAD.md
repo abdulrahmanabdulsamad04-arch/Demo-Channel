@@ -47,7 +47,9 @@ Narration is a synthetic voice. Every fact in this video is sourced above.
 
 ## Tags
 
-Parris Island, MCRD San Diego, Marine boot camp, 1966, Vietnam era, Hollywood Marines, recruit training, drill instructor, Marine Corps history, Camp Matthews, Camp Pendleton, 1960s Marines
+Parris Island, MCRD San Diego, Marine boot camp, Marine Corps boot camp, 1960s Marine boot camp, Parris Island vs San Diego, Hollywood Marines, USMC boot camp, USMC history, Marine Corps history, Vietnam era, Vietnam War Marines, 1966, recruit training, Marine drill instructor, drill instructor, Camp Matthews, Camp Pendleton, 1960s Marines, Vietnam veteran, boot camp 1960s, sand fleas, Full Metal Jacket, wet bulb globe temperature, military history
+
+(25 tags, 476 of YouTube's 500 characters. Every tag names something the video covers.)
 
 ## Upload settings
 
