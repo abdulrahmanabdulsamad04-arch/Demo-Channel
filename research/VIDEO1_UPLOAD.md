@@ -8,6 +8,10 @@ If YouTube Studio offers "Test & Compare", add these as B and C:
 - Parris Island vs. San Diego in 1966: Were the Hollywood Marines Really Softer?
 - Parris Island vs. San Diego in 1966: Where Were the Real Marines Made?
 
+## Thumbnail
+
+`production/VIDEO1_THUMBNAIL_FINAL.jpg` (1280×720 JPG): the two real drill-instructor frames, cleaned and graded, with "88°" and "74°". For Test & Compare, a second version with "HOLLYWOOD MARINES?" (see `production/thumbnail/PROMPT.md`).
+
 ## Description (paste as is)
 
 In the summer of 1966, Marine recruits at Parris Island and San Diego went through the same eight weeks of boot camp, 2,100 miles apart. One depot averaged 88.5°F in July; the other, 74.4°F. This film puts the two side by side, using the Marine Corps' own histories and the weather records from that summer.
