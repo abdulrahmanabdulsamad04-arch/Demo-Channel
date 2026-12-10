@@ -14,14 +14,14 @@ If YouTube Studio offers "Test & Compare", add these as B and C:
 
 ## Description (paste as is)
 
-In the summer of 1966, Marine recruits at Parris Island and San Diego went through the same eight weeks of boot camp, 2,100 miles apart. One depot averaged 88.5°F in July; the other, 74.4°F. This film puts the two side by side, using the Marine Corps' own histories and the weather records from that summer.
+In the summer of 1966, Marine recruits at Parris Island and San Diego went through the same eight weeks of boot camp, 2,100 miles apart. That July, afternoons near Parris Island averaged 88.5°F; in San Diego, 74.4°F. This video puts the two depots side by side, using the Marine Corps' own histories and the weather records from that summer.
 
 Which depot did you go through, what year, and what platoon? Tell us in the comments.
 
 0:00 Parris Island vs. San Diego
 1:03 The eight weeks
 2:18 Who went where
-3:13 The ground
+3:09 The ground
 4:53 The heat
 7:09 The rifle range
 9:00 The drill instructor
@@ -63,7 +63,7 @@ All the film is US government work and in the public domain, and none of it came
 
 ## Before upload
 
-1. Swap in any real images found for the 19 stand-in beats (`production/STILL_NEEDED.md`), or keep the stand-ins.
+1. Swap in any real images found for the 18 stand-in beats (`production/STILL_NEEDED.md`), or keep the stand-ins.
 2. Optional: add music from the YouTube Audio Library (safe for monetization), about 22-25 dB under the voice. Leave the verdict and the Ribbon Creek line without music.
 3. Search the title on YouTube on upload day.
 4. Verify the channel with ID or video first, so title testing and longer uploads are available.
