@@ -30,7 +30,7 @@ Narration is a synthetic voice. The research, writing and editing are done for t
 ## Keywords (Settings > Channel > Basic info > Keywords)
 
 ```
-1960s military, Vietnam era, Vietnam veteran, Marine boot camp, Parris Island, MCRD San Diego, Navy boot camp, Air Force basic training, Army basic training, drill instructor, 1960s draft, military history, Cold War military, veterans
+Olive Drab Years, 1960s military, Vietnam era, Vietnam veteran, Vietnam War, Marine Corps history, Marine boot camp, Parris Island, MCRD San Diego, boot camp 1960s, basic training, Navy boot camp, Air Force basic training, Army basic training, drill instructor, 1960s draft, military history, veterans
 ```
 
 ## Pictures (in `production/channel/`)
