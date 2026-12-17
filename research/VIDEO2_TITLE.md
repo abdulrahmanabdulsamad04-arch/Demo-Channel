@@ -25,3 +25,49 @@
 ## Limits
 
 These are reasons, not measurements of this title. Test & Compare, once unlocked, is the real test.
+
+## Reconfirmed, 17 December 2026
+
+Four more YouTube searches, one every 9 seconds, no bot check.
+
+**Still open.** Searching "every air force base in Thailand ranked" finds no ranking of the Thai bases. The only recent Thailand-bases video (Flight Line Years, "…Officially Weren't American") had 225 views after 4 days.
+
+**The format is still winning, and it is filling fast:**
+
+| Video | Views | Age |
+|---|---|---|
+| AWM Vietnam, "America's Most Elite Vietnam Units Ranked" | 256,297 | 1 month |
+| AWM Vietnam, "Top 10 American Divisions of the Vietnam War Ranked" | 127,933 | 2 weeks |
+| Walt Mercer, Army basic training posts ranked | 89,480 | grew from 73,254 the day before |
+| "The BEST (and Worst) Place to Be Stationed During Vietnam 1968" | 58,089 | 1 month |
+| NAMTRACE, "7 Marine Bases Near Da Nang, Ranked From Safest to Deadliest" | 32,684 | 11 days |
+| Firebase Journal, "Every Place the Army Sent Grunts in Vietnam, Ranked…" | 23,280 | 3 weeks |
+| NAMTRACE, air bases in Vietnam ranked | 13,732 | 3 weeks |
+
+Rankings posted in the last week mostly have 3 to 40 views: DutyBrief, History Bite Stories, Reveille Years, GI Stories. Even Walt Mercer's next ranking, the Army's overseas posts, had only 684 after 12 hours.
+
+**What that means:** "Ranked" alone no longer carries a video. The winners rank something a specific group of men served at or in. That is our case: men who served at these six bases.
+
+**These veterans look for their bases by name, and old videos prove it:**
+- "U-Tapao 1969": 129,267
+- "B-52 At Utapao Air Base Thailand": 99,945
+- "Nakhon Phanom Air Base, Thailand During The Vietnam War": 99,343
+- "Life on Korat AFB": 85,409
+- "Ubon RTAFB Flightline": 57,673
+
+## Decision
+
+**Keep the title:** Every Air Force Combat Base in Thailand in the Vietnam War, Ranked Easiest to Hardest.
+
+1. **It is the only title of its kind.** No one has ranked the Thai bases.
+2. **It uses the format that is winning,** for a group of men who can find themselves in it.
+3. **Every word is accurate.** "Combat base" matches the six bases the Air Force report covers; "easiest to hardest" matches what we measure. It avoids "deadliest", which is grim, inaccurate for a ranking that includes heat and rain, and a word advertisers avoid.
+4. **One sentence, 86 characters,** with the key words before the point where phones cut titles off.
+
+**The base names do their work elsewhere:**
+- **In the first line of the description,** for search: "Udorn, Ubon, Korat, Takhli, Nakhon Phanom (NKP) and U-Tapao".
+- **In the tags.**
+- **On the thumbnail:** a map of Thailand with the six names. That brings in the recognition of title B without giving up the ranking promise.
+- **Title B** (the six names, then the question) **stays the first title to test** once Test & Compare is unlocked.
+
+These are reasons from the evidence, not a measurement of this title.
