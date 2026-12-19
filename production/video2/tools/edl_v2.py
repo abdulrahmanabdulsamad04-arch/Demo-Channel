@@ -23,7 +23,7 @@ A = {
  49: G('V2_q_perimeters'), 50: DOCZ('V2DOC_occupation'), 51: G('V2_q_occupation'), 52: G('V2_card_utapao'), 53: G('V2_card_utapao'),
  54: G('V2_map_utapao'), 55: F('ST', 435), 56: F('ST', 1095), 57: F('ST', 945), 58: G('V2_heat_utapao'), 59: G('V2_heat_utapao'), 60: F('ST', 1245),
  61: G('V2_utapao_dry'), 62: DOCZ('V2DOC_utapao_largest'), 63: G('V2_q_largest'), 64: F('ST', 885), 65: G('V2_n_utapao_1972'), 66: F('ST', 1425),
- 67: DOCZ('V2DOC_utapao_lowest'), 68: G('V2_q_utapao_lowest'), 69: G('V2_attacks_utapao'), 70: MAP('utapao'), 71: MAP('utapao'), 72: F('ST', 875),
+ 67: DOCZ('V2DOC_utapao_lowest'), 68: G('V2_q_utapao_lowest'), 69: G('V2_attacks_utapao'), 70: MAP('utapao'), 71: MAP('utapao'), 72: MAP('utapao'),
  73: DOCZ('V2DOC_utapao_illusion'), 74: G('V2_q_illusion'), 75: F('ST', 465), 76: F('ST', 735), 77: G('V2_table_1'), 78: G('V2_table_1'), 79: G('V2_table_1'),
  80: G('V2_card_korat'), 81: G('V2_map_korat'), 82: G('V2_rain_korat'), 83: G('V2_map_korat'), 84: F('KR', 1176.0), 85: G('V2_heat_korat'), 86: F('KR', 1182.0),
  87: MAP('korat'), 88: MAP('korat'), 89: DOCZ('V2DOC_korat'), 90: G('V2_q_korat_ratio'), 91: G('V2_n_tsg_1966'), 92: DOCZ('V2DOC_tsg_agreement'),
@@ -49,7 +49,7 @@ A = {
  210: MAP('nkp'), 211: MAP('nkp'), 212: G('V2_q_radio'), 213: MAP('nkp'), 214: G('V2_nkp_guards'), 215: G('V2_nkp_guards'), 216: G('V2_nkp_guards'),
  217: MAP('nkp'), 218: MAP('nkp'), 219: G('V2_attacks_all'), 220: G('V2_attacks_all'), 221: G('V2_attacks_all'), 222: G('V2_map_nkp'), 223: F('TK', 4500),
  224: F('TK', 4460), 225: G('V2_table_6'), 226: G('V2_table_final'), 227: G('V2_final_list'), 228: G('V2_final_list'), 229: G('V2_final_list'), 230: G('V2_final_list'),
- 231: F('KR', 1262.0), 232: G('V2_question'), 233: G('V2_question'), 234: ('endfilm', 'TK', 2940), 235: ('endfilm', 'TK', 2940),
+ 231: F('TK', 4020), 232: G('V2_question'), 233: G('V2_question'), 234: ('endfilm', 'TK', 2940), 235: ('endfilm', 'TK', 2940),
 }
 assert sorted(A) == list(range(1, len(beats) + 1)), 'every beat needs a picture'
 for v in A.values():

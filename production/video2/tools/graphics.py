@@ -154,7 +154,11 @@ quote('V2_q_largest', 'the largest USAF facility in Thailand, both geographicall
 
 def numcard(name, big, line, top, s, color=PAPER, sub=None):
     fig, ax = canvas(); T(ax, W / 2, 860, top, size=34, font=MONO, color=GOLD, ha='center')
-    T(ax, W / 2, 520, big, size=200, font=HEAD, weight='bold', ha='center', color=color)
+    size = 200
+    while True:   # shrink long numbers or words until they fit the frame
+        t = T(ax, W / 2, 520, big, size=size, font=HEAD, weight='bold', ha='center', color=color); fig.canvas.draw()
+        if t.get_window_extent(fig.canvas.get_renderer()).width <= 1640 or size <= 80: break
+        t.remove(); size -= 10
     rule(ax, W / 2 - 100, 440, 200); T(ax, W / 2, 360, line, size=48, ha='center')
     if sub: T(ax, W / 2, 270, sub, size=36, ha='center', color=MUTED)
     src(ax, s); save2(fig, name)

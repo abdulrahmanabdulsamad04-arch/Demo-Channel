@@ -1151,7 +1151,7 @@
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
-"z1": 1.035581
+"z1": 1.019402
 },
 {
 "beat": 71,
@@ -1169,23 +1169,27 @@
 ],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.035581,
-"z1": 1.07
+"z0": 1.019402,
+"z1": 1.03817
 },
 {
 "beat": 72,
 "f0": 10835,
 "frames": 251,
 "base": {
-"kind": "film",
-"film": "ST",
-"t": 871.788
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/video2/documents/V2MAP_utapao.png"
+],
+"motion": "kb"
 },
 "ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_utapao_1970.png"
+"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
 ],
 "fade_in": 0,
-"fade_out": 0
+"fade_out": 0,
+"z0": 1.03817,
+"z1": 1.07
 },
 {
 "beat": 73,
@@ -3863,11 +3867,11 @@
 "frames": 164,
 "base": {
 "kind": "film",
-"film": "KR",
-"t": 1262.0
+"film": "TK",
+"t": 4014.89
 },
 "ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_korat_1968.png"
+"/home/user/Demo-Channel/production/video2/graphics/LABEL_takhli_1967.png"
 ],
 "fade_in": 0,
 "fade_out": 0
