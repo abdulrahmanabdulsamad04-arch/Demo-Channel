@@ -34,4 +34,4 @@ Section 11 (0:10) says the name as "Nakhon Fah-num". Choose one way of saying Na
 - Pauses between sections are 1.3 s, with 1.6 s before the countdown starts (section 4) and 1.8 s before the close (section 11).
 - Word-by-word timings for the shot list and captions: `research/data/video2_vo_word_times.json`.
 
-**Still to decide:** section 11 says the name as "Nakhon Fah-num", while section 10 now says "Nakhon Pah-nom". To make them match, regenerate section 11 (39 seconds) with "Nakhon Pah-nom".
+**Section 11 redone** (19 December): "Nakhon Panom", the same as section 10. Every word is present. The master was rebuilt with it.
