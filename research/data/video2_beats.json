@@ -1,0 +1,2822 @@
+[
+{
+"beat": 1,
+"sec": 1,
+"start": 0.0,
+"text": "At the end of 1966,",
+"words": [
+0,
+4
+],
+"end": 2.365,
+"length": 2.37
+},
+{
+"beat": 2,
+"sec": 1,
+"start": 2.365,
+"text": "more than twenty-five thousand American airmen were part of the air war against North Vietnam and Laos.",
+"words": [
+5,
+21
+],
+"end": 8.725,
+"length": 6.36
+},
+{
+"beat": 3,
+"sec": 1,
+"start": 8.725,
+"text": "Not one of them was stationed in Vietnam.",
+"words": [
+22,
+29
+],
+"end": 11.785,
+"length": 3.06
+},
+{
+"beat": 4,
+"sec": 1,
+"start": 11.785,
+"text": "They were in Thailand, on bases that didn't belong to them.",
+"words": [
+30,
+40
+],
+"end": 15.985,
+"length": 4.2
+},
+{
+"beat": 5,
+"sec": 1,
+"start": 15.985,
+"text": "Thai guards manned most of the gates.",
+"words": [
+41,
+47
+],
+"end": 18.705,
+"length": 2.72
+},
+{
+"beat": 6,
+"sec": 1,
+"start": 18.705,
+"text": "A Thai commander controlled each base.",
+"words": [
+48,
+53
+],
+"end": 21.165,
+"length": 2.46
+},
+{
+"beat": 7,
+"sec": 1,
+"start": 21.165,
+"text": "And out on the perimeter at night, the first to know an intruder was coming was usually a German Shepherd.",
+"words": [
+54,
+73
+],
+"end": 27.665,
+"length": 6.5
+},
+{
+"beat": 8,
+"sec": 1,
+"start": 27.665,
+"text": "Six of those bases carried the combat war.",
+"words": [
+74,
+81
+],
+"end": 31.945,
+"length": 4.28
+},
+{
+"beat": 9,
+"sec": 1,
+"start": 31.945,
+"text": "Today we rank all six, from the easiest tour to the hardest.",
+"words": [
+82,
+93
+],
+"end": 36.805,
+"length": 4.86
+},
+{
+"beat": 10,
+"sec": 1,
+"start": 36.805,
+"text": "Not by opinion. By the record: the weather logs, the Air Force's own reports, and the map.",
+"words": [
+94,
+110
+],
+"end": 43.865,
+"length": 7.06
+},
+{
+"beat": 11,
+"sec": 1,
+"start": 43.865,
+"text": "And keep one thing in mind as we count down.",
+"words": [
+111,
+120
+],
+"end": 47.865,
+"length": 4.0
+},
+{
+"beat": 12,
+"sec": 1,
+"start": 47.865,
+"text": "The base at the top of this list, the hardest tour of all, has no attack against it in the record.",
+"words": [
+121,
+141
+],
+"end": 54.625,
+"length": 6.76
+},
+{
+"beat": 13,
+"sec": 1,
+"start": 54.625,
+"text": "Not one. By the end, you'll see why it still comes out on top.",
+"words": [
+142,
+155
+],
+"end": 60.875,
+"length": 6.25
+},
+{
+"beat": 14,
+"sec": 2,
+"start": 60.875,
+"text": "First, the rules, so you can check our work.",
+"words": [
+156,
+164
+],
+"end": 64.995,
+"length": 4.12
+},
+{
+"beat": 15,
+"sec": 2,
+"start": 64.995,
+"text": "The Thai government had agreed to let American jets fly from its bases against North Vietnam and Laos,",
+"words": [
+165,
+182
+],
+"end": 71.315,
+"length": 6.32
+},
+{
+"beat": 16,
+"sec": 2,
+"start": 71.315,
+"text": "but not against South Vietnam.",
+"words": [
+183,
+187
+],
+"end": 73.995,
+"length": 2.68
+},
+{
+"beat": 17,
+"sec": 2,
+"start": 73.995,
+"text": "By the end of 1966, the Air Force had more than four hundred aircraft at seven Thai bases.",
+"words": [
+188,
+205
+],
+"end": 80.975,
+"length": 6.98
+},
+{
+"beat": 18,
+"sec": 2,
+"start": 80.975,
+"text": "Most of the Americans in Thailand were Air Force.",
+"words": [
+206,
+214
+],
+"end": 84.335,
+"length": 3.36
+},
+{
+"beat": 19,
+"sec": 2,
+"start": 84.335,
+"text": "It had started small. A few Air Force units were in Thailand as early as 1961.",
+"words": [
+215,
+230
+],
+"end": 91.315,
+"length": 6.98
+},
+{
+"beat": 20,
+"sec": 2,
+"start": 91.315,
+"text": "The first tactical aircraft arrived in June of 1964, and after the Gulf of Tonkin that August,",
+"words": [
+231,
+247
+],
+"end": 98.775,
+"length": 7.46
+},
+{
+"beat": 21,
+"sec": 2,
+"start": 98.775,
+"text": "the numbers climbed fast: more than six thousand airmen by the end of 1964,",
+"words": [
+248,
+261
+],
+"end": 105.075,
+"length": 6.3
+},
+{
+"beat": 22,
+"sec": 2,
+"start": 105.075,
+"text": "nearly twenty-six thousand by the end of 1966,",
+"words": [
+262,
+269
+],
+"end": 108.135,
+"length": 3.06
+},
+{
+"beat": 23,
+"sec": 2,
+"start": 108.135,
+"text": "and five hundred and five aircraft flying from Thailand by December of 1967.",
+"words": [
+270,
+282
+],
+"end": 114.075,
+"length": 5.94
+},
+{
+"beat": 24,
+"sec": 2,
+"start": 114.075,
+"text": "Six of those seven were the combat bases.",
+"words": [
+283,
+290
+],
+"end": 118.215,
+"length": 4.14
+},
+{
+"beat": 25,
+"sec": 2,
+"start": 118.215,
+"text": "Each one gets scored on four things.",
+"words": [
+291,
+297
+],
+"end": 121.355,
+"length": 3.14
+},
+{
+"beat": 26,
+"sec": 2,
+"start": 121.355,
+"text": "The heat: the average high in its hottest month of 1967, from the weather station at the base.",
+"words": [
+298,
+315
+],
+"end": 128.595,
+"length": 7.24
+},
+{
+"beat": 27,
+"sec": 2,
+"start": 128.595,
+"text": "The rain: how much fell in all of 1967, from the same station.",
+"words": [
+316,
+328
+],
+"end": 134.595,
+"length": 6.0
+},
+{
+"beat": 28,
+"sec": 2,
+"start": 134.595,
+"text": "The distance: how far the base sat from Bangkok, in a straight line.",
+"words": [
+329,
+341
+],
+"end": 139.655,
+"length": 5.06
+},
+{
+"beat": 29,
+"sec": 2,
+"start": 139.655,
+"text": "And the danger: how many times enemy raiders, called sappers,",
+"words": [
+342,
+351
+],
+"end": 145.395,
+"length": 5.74
+},
+{
+"beat": 30,
+"sec": 2,
+"start": 145.395,
+"text": "attacked the base between 1968 and the middle of 1972.",
+"words": [
+352,
+361
+],
+"end": 150.375,
+"length": 4.98
+},
+{
+"beat": 31,
+"sec": 2,
+"start": 150.375,
+"text": "That comes from the Air Force's own report on base defense in Thailand.",
+"words": [
+362,
+374
+],
+"end": 155.555,
+"length": 5.18
+},
+{
+"beat": 32,
+"sec": 2,
+"start": 155.555,
+"text": "On each of the four, the easiest base gets one point and the hardest gets six.",
+"words": [
+375,
+390
+],
+"end": 162.015,
+"length": 6.46
+},
+{
+"beat": 33,
+"sec": 2,
+"start": 162.015,
+"text": "Ties split the points. Add them up, and the lowest score is the easiest tour.",
+"words": [
+391,
+405
+],
+"end": 167.275,
+"length": 5.26
+},
+{
+"beat": 34,
+"sec": 2,
+"start": 167.275,
+"text": "It's a rule, not a verdict on anybody's service.",
+"words": [
+406,
+414
+],
+"end": 172.175,
+"length": 4.9
+},
+{
+"beat": 35,
+"sec": 2,
+"start": 172.175,
+"text": "A man who spent a year on the \"easiest\" base still spent a year a long way from home.",
+"words": [
+415,
+433
+],
+"end": 178.735,
+"length": 6.56
+},
+{
+"beat": 36,
+"sec": 2,
+"start": 178.735,
+"text": "The seventh base was Don Muang, at Bangkok's airport.",
+"words": [
+434,
+442
+],
+"end": 183.235,
+"length": 4.5
+},
+{
+"beat": 37,
+"sec": 2,
+"start": 183.235,
+"text": "It isn't ranked here, because the Air Force's base-defense report covered the six combat bases.",
+"words": [
+443,
+457
+],
+"end": 190.516,
+"length": 7.28
+},
+{
+"beat": 38,
+"sec": 3,
+"start": 190.516,
+"text": "One more thing before the countdown.",
+"words": [
+458,
+463
+],
+"end": 193.376,
+"length": 2.86
+},
+{
+"beat": 39,
+"sec": 3,
+"start": 193.376,
+"text": "On every one of these bases, the Americans were guests.",
+"words": [
+464,
+473
+],
+"end": 197.216,
+"length": 3.84
+},
+{
+"beat": 40,
+"sec": 3,
+"start": 197.216,
+"text": "The Air Force's report says the Thai government and the American embassy insisted that each base be controlled by its Thai base commander.",
+"words": [
+474,
+496
+],
+"end": 206.456,
+"length": 9.24
+},
+{
+"beat": 41,
+"sec": 3,
+"start": 206.456,
+"text": "At every base but one, Thai guards manned the gates.",
+"words": [
+497,
+506
+],
+"end": 210.996,
+"length": 4.54
+},
+{
+"beat": 42,
+"sec": 3,
+"start": 210.996,
+"text": "Thailand's supreme military commander put it in writing to his base commanders:",
+"words": [
+507,
+518
+],
+"end": 215.496,
+"length": 4.5
+},
+{
+"beat": 43,
+"sec": 3,
+"start": 215.496,
+"text": "\"The security guarding in the allies' base is the duty of the Thai Security Guard Regiment.\"",
+"words": [
+519,
+534
+],
+"end": 222.176,
+"length": 6.68
+},
+{
+"beat": 44,
+"sec": 3,
+"start": 222.176,
+"text": "By the middle of 1971, the United States had paid more than fifteen million dollars for that guard force.",
+"words": [
+535,
+553
+],
+"end": 230.076,
+"length": 7.9
+},
+{
+"beat": 45,
+"sec": 3,
+"start": 230.076,
+"text": "The rules for the Americans went further than that.",
+"words": [
+554,
+562
+],
+"end": 233.396,
+"length": 3.32
+},
+{
+"beat": 46,
+"sec": 3,
+"start": 233.396,
+"text": "For a time before 1968, American security policemen in Thailand were not allowed to carry firearms at all.",
+"words": [
+563,
+580
+],
+"end": 241.696,
+"length": 8.3
+},
+{
+"beat": 47,
+"sec": 3,
+"start": 241.696,
+"text": "That was the Thai guards' job.",
+"words": [
+581,
+586
+],
+"end": 243.576,
+"length": 1.88
+},
+{
+"beat": 48,
+"sec": 3,
+"start": 243.576,
+"text": "When weapons were allowed, they had to be carried out of sight wherever possible.",
+"words": [
+587,
+600
+],
+"end": 249.116,
+"length": 5.54
+},
+{
+"beat": 49,
+"sec": 3,
+"start": 249.116,
+"text": "Later, a set of rules approved by the American ambassador said that American personnel and weapons \"must not be used outside the base perimeters.\"",
+"words": [
+601,
+624
+],
+"end": 259.696,
+"length": 10.58
+},
+{
+"beat": 50,
+"sec": 3,
+"start": 259.696,
+"text": "The reason, in the report's own words,",
+"words": [
+625,
+631
+],
+"end": 262.576,
+"length": 2.88
+},
+{
+"beat": 51,
+"sec": 3,
+"start": 262.576,
+"text": "was to avoid \"any appearance of military domination or occupation of Thailand.\"",
+"words": [
+632,
+643
+],
+"end": 269.116,
+"length": 6.54
+},
+{
+"beat": 52,
+"sec": 3,
+"start": 269.116,
+"text": "So. Number six.",
+"words": [
+644,
+646
+],
+"end": 272.621,
+"length": 3.5
+},
+{
+"beat": 53,
+"sec": 4,
+"start": 272.621,
+"text": "The easiest tour on this list: U-Tapao.",
+"words": [
+647,
+653
+],
+"end": 276.961,
+"length": 4.34
+},
+{
+"beat": 54,
+"sec": 4,
+"start": 276.961,
+"text": "U-Tapao sat on the Gulf of Thailand, eighty-two miles from Bangkok, the closest of the six.",
+"words": [
+654,
+669
+],
+"end": 283.461,
+"length": 6.5
+},
+{
+"beat": 55,
+"sec": 4,
+"start": 283.461,
+"text": "And it wasn't a Thai Air Force base at all.",
+"words": [
+670,
+679
+],
+"end": 286.921,
+"length": 3.46
+},
+{
+"beat": 56,
+"sec": 4,
+"start": 286.921,
+"text": "It was a Royal Thai Navy airfield.",
+"words": [
+680,
+686
+],
+"end": 289.861,
+"length": 2.94
+},
+{
+"beat": 57,
+"sec": 4,
+"start": 289.861,
+"text": "It had the mildest weather on the list.",
+"words": [
+687,
+694
+],
+"end": 292.941,
+"length": 3.08
+},
+{
+"beat": 58,
+"sec": 4,
+"start": 292.941,
+"text": "Its hottest month in 1967 was April, with an average high of ninety point eight degrees.",
+"words": [
+695,
+710
+],
+"end": 299.221,
+"length": 6.28
+},
+{
+"beat": 59,
+"sec": 4,
+"start": 299.221,
+"text": "That was the coolest \"hottest month\" of any of the six.",
+"words": [
+711,
+721
+],
+"end": 303.621,
+"length": 4.4
+},
+{
+"beat": 60,
+"sec": 4,
+"start": 303.621,
+"text": "The catch was the dry season.",
+"words": [
+722,
+727
+],
+"end": 305.801,
+"length": 2.18
+},
+{
+"beat": 61,
+"sec": 4,
+"start": 305.801,
+"text": "In eight of the twelve months of 1967, U-Tapao got less than an inch of rain.",
+"words": [
+728,
+743
+],
+"end": 312.021,
+"length": 6.22
+},
+{
+"beat": 62,
+"sec": 4,
+"start": 312.021,
+"text": "It was also the biggest. The Air Force's report calls U-Tapao \"the largest USAF facility in Thailand,",
+"words": [
+744,
+760
+],
+"end": 321.261,
+"length": 9.24
+},
+{
+"beat": 63,
+"sec": 4,
+"start": 321.261,
+"text": "both geographically and operationally.\"",
+"words": [
+761,
+764
+],
+"end": 324.181,
+"length": 2.92
+},
+{
+"beat": 64,
+"sec": 4,
+"start": 324.181,
+"text": "By the first of April, 1972,",
+"words": [
+765,
+770
+],
+"end": 327.581,
+"length": 3.4
+},
+{
+"beat": 65,
+"sec": 4,
+"start": 327.581,
+"text": "U-Tapao held forty-two B-52 bombers and thirty KC-135 tankers.",
+"words": [
+771,
+779
+],
+"end": 334.721,
+"length": 7.14
+},
+{
+"beat": 66,
+"sec": 4,
+"start": 334.721,
+"text": "For years, it was the safe one.",
+"words": [
+780,
+786
+],
+"end": 337.481,
+"length": 2.76
+},
+{
+"beat": 67,
+"sec": 4,
+"start": 337.481,
+"text": "Through 1970 and 1971,",
+"words": [
+787,
+790
+],
+"end": 340.861,
+"length": 3.38
+},
+{
+"beat": 68,
+"sec": 4,
+"start": 340.861,
+"text": "U-Tapao was \"listed as having the lowest threat potential of any air base in Thailand.\"",
+"words": [
+791,
+805
+],
+"end": 346.221,
+"length": 5.36
+},
+{
+"beat": 69,
+"sec": 4,
+"start": 346.221,
+"text": "Then, at two twenty-two in the morning on the tenth of January,",
+"words": [
+806,
+817
+],
+"end": 351.141,
+"length": 4.92
+},
+{
+"beat": 70,
+"sec": 4,
+"start": 351.141,
+"text": "1972, a K-9 patrol was out on the base.",
+"words": [
+818,
+826
+],
+"end": 356.241,
+"length": 5.1
+},
+{
+"beat": 71,
+"sec": 4,
+"start": 356.241,
+"text": "The dog alerted. Fifteen feet ahead were three enemy sappers.",
+"words": [
+827,
+836
+],
+"end": 361.161,
+"length": 4.92
+},
+{
+"beat": 72,
+"sec": 4,
+"start": 361.161,
+"text": "They had come through the perimeter without being seen, and they had gotten within a few hundred yards of the parked B-52s.",
+"words": [
+837,
+858
+],
+"end": 369.541,
+"length": 8.38
+},
+{
+"beat": 73,
+"sec": 4,
+"start": 369.541,
+"text": "The report's verdict on that night:",
+"words": [
+859,
+864
+],
+"end": 371.761,
+"length": 2.22
+},
+{
+"beat": 74,
+"sec": 4,
+"start": 371.761,
+"text": "the attack \"did more damage to the illusion of safety than to the strike capability\" of the base.",
+"words": [
+865,
+882
+],
+"end": 379.441,
+"length": 7.68
+},
+{
+"beat": 75,
+"sec": 4,
+"start": 379.441,
+"text": "Through 1972, Royal Thai Navy Marines patrolled outside its fence in twenty-man units,",
+"words": [
+883,
+895
+],
+"end": 385.721,
+"length": 6.28
+},
+{
+"beat": 76,
+"sec": 4,
+"start": 385.721,
+"text": "around the clock, and Thai Navy patrol boats swept the water on the sea side every evening.",
+"words": [
+896,
+912
+],
+"end": 392.141,
+"length": 6.42
+},
+{
+"beat": 77,
+"sec": 4,
+"start": 392.141,
+"text": "U-Tapao: one point for heat, two for rain, one for distance, and four and a half for its one attack.",
+"words": [
+913,
+932
+],
+"end": 400.001,
+"length": 7.86
+},
+{
+"beat": 78,
+"sec": 4,
+"start": 400.001,
+"text": "Total: eight and a half.",
+"words": [
+933,
+937
+],
+"end": 401.661,
+"length": 1.66
+},
+{
+"beat": 79,
+"sec": 4,
+"start": 401.661,
+"text": "The easiest tour on the list, by the record.",
+"words": [
+938,
+946
+],
+"end": 406.147,
+"length": 4.49
+},
+{
+"beat": 80,
+"sec": 5,
+"start": 406.147,
+"text": "Number five: Korat.",
+"words": [
+947,
+949
+],
+"end": 408.407,
+"length": 2.26
+},
+{
+"beat": 81,
+"sec": 5,
+"start": 408.407,
+"text": "Korat was the driest of the six.",
+"words": [
+950,
+956
+],
+"end": 412.107,
+"length": 3.7
+},
+{
+"beat": 82,
+"sec": 5,
+"start": 412.107,
+"text": "In all of 1967, thirty-one inches of rain fell there, the least of any base.",
+"words": [
+957,
+971
+],
+"end": 419.267,
+"length": 7.16
+},
+{
+"beat": 83,
+"sec": 5,
+"start": 419.267,
+"text": "It sat a hundred and thirty-four miles northeast of Bangkok.",
+"words": [
+972,
+981
+],
+"end": 423.807,
+"length": 4.54
+},
+{
+"beat": 84,
+"sec": 5,
+"start": 423.807,
+"text": "The heat was another story.",
+"words": [
+982,
+986
+],
+"end": 426.167,
+"length": 2.36
+},
+{
+"beat": 85,
+"sec": 5,
+"start": 426.167,
+"text": "Korat's March averaged ninety-four degrees, the third-hottest on the list.",
+"words": [
+987,
+996
+],
+"end": 431.407,
+"length": 5.24
+},
+{
+"beat": 86,
+"sec": 5,
+"start": 431.407,
+"text": "What set Korat apart was its neighbors.",
+"words": [
+997,
+1003
+],
+"end": 433.627,
+"length": 2.22
+},
+{
+"beat": 87,
+"sec": 5,
+"start": 433.627,
+"text": "On one side of the base was Fort Suranari, the headquarters of the Royal Thai Army's Second Army.",
+"words": [
+1004,
+1021
+],
+"end": 441.007,
+"length": 7.38
+},
+{
+"beat": 88,
+"sec": 5,
+"start": 441.007,
+"text": "On another side was Camp Friendship, a Thai Army fort and training center for several hundred Thai security guards.",
+"words": [
+1022,
+1040
+],
+"end": 449.047,
+"length": 8.04
+},
+{
+"beat": 89,
+"sec": 5,
+"start": 449.047,
+"text": "Korat leaned on Thai guards more than any other base.",
+"words": [
+1041,
+1050
+],
+"end": 452.587,
+"length": 3.54
+},
+{
+"beat": 90,
+"sec": 5,
+"start": 452.587,
+"text": "The Air Force's report says it \"had the highest ratio\" of Thai security guards to American security police \"of any base in Thailand.\"",
+"words": [
+1051,
+1073
+],
+"end": 460.627,
+"length": 8.04
+},
+{
+"beat": 91,
+"sec": 5,
+"start": 460.627,
+"text": "Those guards came out of an agreement signed on the first of February, 1966.",
+"words": [
+1074,
+1087
+],
+"end": 467.387,
+"length": 6.76
+},
+{
+"beat": 92,
+"sec": 5,
+"start": 467.387,
+"text": "The Thai government raised a force of Thai military reservists, led by regular Thai officers and sergeants,",
+"words": [
+1088,
+1104
+],
+"end": 474.227,
+"length": 6.84
+},
+{
+"beat": 93,
+"sec": 5,
+"start": 474.227,
+"text": "and assigned a company of them to every base the Air Force used.",
+"words": [
+1105,
+1117
+],
+"end": 478.847,
+"length": 4.62
+},
+{
+"beat": 94,
+"sec": 5,
+"start": 478.847,
+"text": "They worked under the American base commander.",
+"words": [
+1118,
+1124
+],
+"end": 481.767,
+"length": 2.92
+},
+{
+"beat": 95,
+"sec": 5,
+"start": 481.767,
+"text": "The report admits the first few years were rough: problems with training, problems with communication,",
+"words": [
+1125,
+1139
+],
+"end": 488.027,
+"length": 6.26
+},
+{
+"beat": 96,
+"sec": 5,
+"start": 488.027,
+"text": "and American commanders who were slow to trust what the report calls \"foreign\" forces.",
+"words": [
+1140,
+1153
+],
+"end": 494.307,
+"length": 6.28
+},
+{
+"beat": 97,
+"sec": 5,
+"start": 494.307,
+"text": "By the late 1960s, it says,",
+"words": [
+1154,
+1159
+],
+"end": 497.347,
+"length": 3.04
+},
+{
+"beat": 98,
+"sec": 5,
+"start": 497.347,
+"text": "the Thai guards had become \"a highly respected, functional unit\" of base defense.",
+"words": [
+1160,
+1172
+],
+"end": 503.027,
+"length": 5.68
+},
+{
+"beat": 99,
+"sec": 5,
+"start": 503.027,
+"text": "By May of 1972,",
+"words": [
+1173,
+1176
+],
+"end": 505.787,
+"length": 2.76
+},
+{
+"beat": 100,
+"sec": 5,
+"start": 505.787,
+"text": "Korat had four hundred and eighty-four Thai guards alongside two hundred and seventy-seven American security police,",
+"words": [
+1177,
+1192
+],
+"end": 512.647,
+"length": 6.86
+},
+{
+"beat": 101,
+"sec": 5,
+"start": 512.647,
+"text": "and a K-9 section of sixty-three dogs.",
+"words": [
+1193,
+1199
+],
+"end": 516.087,
+"length": 3.44
+},
+{
+"beat": 102,
+"sec": 5,
+"start": 516.087,
+"text": "And Korat sat in what the report called a \"low threat\" area.",
+"words": [
+1200,
+1211
+],
+"end": 521.967,
+"length": 5.88
+},
+{
+"beat": 103,
+"sec": 5,
+"start": 521.967,
+"text": "As of June 1972, it had never been attacked.",
+"words": [
+1212,
+1220
+],
+"end": 526.307,
+"length": 4.34
+},
+{
+"beat": 104,
+"sec": 5,
+"start": 526.307,
+"text": "Korat: four points for heat, one for rain, three for distance, and two for attacks.",
+"words": [
+1221,
+1235
+],
+"end": 532.647,
+"length": 6.34
+},
+{
+"beat": 105,
+"sec": 5,
+"start": 532.647,
+"text": "Total: ten.",
+"words": [
+1236,
+1237
+],
+"end": 535.076,
+"length": 2.43
+},
+{
+"beat": 106,
+"sec": 6,
+"start": 535.076,
+"text": "Number four: Takhli.",
+"words": [
+1238,
+1240
+],
+"end": 537.516,
+"length": 2.44
+},
+{
+"beat": 107,
+"sec": 6,
+"start": 537.516,
+"text": "If you served there, you already know why it's on this list.",
+"words": [
+1241,
+1252
+],
+"end": 541.076,
+"length": 3.56
+},
+{
+"beat": 108,
+"sec": 6,
+"start": 541.076,
+"text": "The heat. Takhli was the hottest of the six.",
+"words": [
+1253,
+1261
+],
+"end": 544.996,
+"length": 3.92
+},
+{
+"beat": 109,
+"sec": 6,
+"start": 544.996,
+"text": "In March of 1967, the average high was ninety-eight point eight degrees.",
+"words": [
+1262,
+1273
+],
+"end": 551.056,
+"length": 6.06
+},
+{
+"beat": 110,
+"sec": 6,
+"start": 551.056,
+"text": "That's the average. Four months that year averaged ninety-five or more.",
+"words": [
+1274,
+1284
+],
+"end": 556.916,
+"length": 5.86
+},
+{
+"beat": 111,
+"sec": 6,
+"start": 556.916,
+"text": "In our first video, we looked at the July afternoons around Parris Island, South Carolina, in 1966.",
+"words": [
+1285,
+1301
+],
+"end": 565.116,
+"length": 8.2
+},
+{
+"beat": 112,
+"sec": 6,
+"start": 565.116,
+"text": "They averaged eighty-eight and a half.",
+"words": [
+1302,
+1307
+],
+"end": 568.296,
+"length": 3.18
+},
+{
+"beat": 113,
+"sec": 6,
+"start": 568.296,
+"text": "Takhli's March was ten degrees hotter.",
+"words": [
+1308,
+1313
+],
+"end": 571.596,
+"length": 3.3
+},
+{
+"beat": 114,
+"sec": 6,
+"start": 571.596,
+"text": "That's Takhli you're looking at now, in the Air Force's own film from the spring of 1967:",
+"words": [
+1314,
+1330
+],
+"end": 578.196,
+"length": 6.6
+},
+{
+"beat": 115,
+"sec": 6,
+"start": 578.196,
+"text": "F-105 Thunderchiefs on the flight line, and the men who loaded and launched them in that heat.",
+"words": [
+1331,
+1347
+],
+"end": 585.336,
+"length": 7.14
+},
+{
+"beat": 116,
+"sec": 6,
+"start": 585.336,
+"text": "Takhli sat a hundred and six miles north of Bangkok, the second-closest base.",
+"words": [
+1348,
+1360
+],
+"end": 591.116,
+"length": 5.78
+},
+{
+"beat": 117,
+"sec": 6,
+"start": 591.116,
+"text": "It got forty-four inches of rain in 1967, about the middle of the six.",
+"words": [
+1361,
+1374
+],
+"end": 595.936,
+"length": 4.82
+},
+{
+"beat": 118,
+"sec": 6,
+"start": 595.936,
+"text": "And there's no attack against Takhli in the record through the middle of 1972.",
+"words": [
+1375,
+1388
+],
+"end": 602.096,
+"length": 6.16
+},
+{
+"beat": 119,
+"sec": 6,
+"start": 602.096,
+"text": "For part of that time, the Air Force wasn't flying from it at all.",
+"words": [
+1389,
+1402
+],
+"end": 606.416,
+"length": 4.32
+},
+{
+"beat": 120,
+"sec": 6,
+"start": 606.416,
+"text": "It closed Takhli to its own operations on the eighth of April, 1971.",
+"words": [
+1403,
+1415
+],
+"end": 611.496,
+"length": 5.08
+},
+{
+"beat": 121,
+"sec": 6,
+"start": 611.496,
+"text": "Then, in the spring of 1972, North Vietnam invaded the South,",
+"words": [
+1416,
+1426
+],
+"end": 616.976,
+"length": 5.48
+},
+{
+"beat": 122,
+"sec": 6,
+"start": 616.976,
+"text": "and the Air Force poured back into Thailand.",
+"words": [
+1427,
+1434
+],
+"end": 620.736,
+"length": 3.76
+},
+{
+"beat": 123,
+"sec": 6,
+"start": 620.736,
+"text": "The report calls Takhli \"probably the most spectacular example.\"",
+"words": [
+1435,
+1443
+],
+"end": 625.736,
+"length": 5.0
+},
+{
+"beat": 124,
+"sec": 6,
+"start": 625.736,
+"text": "By the twenty-fourth of May, 1972, the base had been reopened,",
+"words": [
+1444,
+1454
+],
+"end": 630.276,
+"length": 4.54
+},
+{
+"beat": 125,
+"sec": 6,
+"start": 630.276,
+"text": "and it held seventy-four F-4D fighters and sixteen KC-135 tankers.",
+"words": [
+1455,
+1464
+],
+"end": 638.076,
+"length": 7.8
+},
+{
+"beat": 126,
+"sec": 6,
+"start": 638.076,
+"text": "When it reopened, Takhli was the odd one out.",
+"words": [
+1465,
+1473
+],
+"end": 641.156,
+"length": 3.08
+},
+{
+"beat": 127,
+"sec": 6,
+"start": 641.156,
+"text": "It had no Thai security guards at all, and only twenty-two sentry dogs.",
+"words": [
+1474,
+1486
+],
+"end": 646.956,
+"length": 5.8
+},
+{
+"beat": 128,
+"sec": 6,
+"start": 646.956,
+"text": "A Thai Air Force infantry unit in training, a thousand men, provided the only security on the perimeter.",
+"words": [
+1487,
+1504
+],
+"end": 654.736,
+"length": 7.78
+},
+{
+"beat": 129,
+"sec": 6,
+"start": 654.736,
+"text": "Takhli: six points for heat, three for rain, two for distance, and two for attacks.",
+"words": [
+1505,
+1519
+],
+"end": 661.636,
+"length": 6.9
+},
+{
+"beat": 130,
+"sec": 6,
+"start": 661.636,
+"text": "Total: thirteen.",
+"words": [
+1520,
+1521
+],
+"end": 664.36,
+"length": 2.72
+},
+{
+"beat": 131,
+"sec": 7,
+"start": 664.36,
+"text": "Number three: Udorn.",
+"words": [
+1522,
+1524
+],
+"end": 666.82,
+"length": 2.46
+},
+{
+"beat": 132,
+"sec": 7,
+"start": 666.82,
+"text": "Udorn was home to an Air Force reconnaissance wing.",
+"words": [
+1525,
+1533
+],
+"end": 671.34,
+"length": 4.52
+},
+{
+"beat": 133,
+"sec": 7,
+"start": 671.34,
+"text": "This is the Air Force's 1967 film about the reconnaissance crews at Udorn and at Tan Son Nhut in Vietnam,",
+"words": [
+1534,
+1553
+],
+"end": 679.58,
+"length": 8.24
+},
+{
+"beat": 134,
+"sec": 7,
+"start": 679.58,
+"text": "called \"Alone, Unarmed, and Unafraid\": the jets, and the men who kept them flying through the night.",
+"words": [
+1554,
+1570
+],
+"end": 688.0,
+"length": 8.42
+},
+{
+"beat": 135,
+"sec": 7,
+"start": 688.0,
+"text": "For Thailand, Udorn's heat was mild.",
+"words": [
+1571,
+1576
+],
+"end": 690.94,
+"length": 2.94
+},
+{
+"beat": 136,
+"sec": 7,
+"start": 690.94,
+"text": "Its hottest month, March of 1967, averaged ninety-two and a half, the second-coolest on the list.",
+"words": [
+1577,
+1592
+],
+"end": 698.72,
+"length": 7.78
+},
+{
+"beat": 137,
+"sec": 7,
+"start": 698.72,
+"text": "But when the monsoon came, it came hard.",
+"words": [
+1593,
+1600
+],
+"end": 702.32,
+"length": 3.6
+},
+{
+"beat": 138,
+"sec": 7,
+"start": 702.32,
+"text": "In September of 1967 alone, nineteen point two inches of rain fell on Udorn.",
+"words": [
+1601,
+1614
+],
+"end": 709.44,
+"length": 7.12
+},
+{
+"beat": 139,
+"sec": 7,
+"start": 709.44,
+"text": "No base had a wetter month that year.",
+"words": [
+1615,
+1622
+],
+"end": 712.32,
+"length": 2.88
+},
+{
+"beat": 140,
+"sec": 7,
+"start": 712.32,
+"text": "Udorn sat two hundred and ninety-four miles from Bangkok, far up in the north.",
+"words": [
+1623,
+1636
+],
+"end": 717.38,
+"length": 5.06
+},
+{
+"beat": 141,
+"sec": 7,
+"start": 717.38,
+"text": "And in the Air Force's own judgment, it was exposed.",
+"words": [
+1637,
+1646
+],
+"end": 721.54,
+"length": 4.16
+},
+{
+"beat": 142,
+"sec": 7,
+"start": 721.54,
+"text": "The report says that \"in many respects,",
+"words": [
+1647,
+1653
+],
+"end": 724.36,
+"length": 2.82
+},
+{
+"beat": 143,
+"sec": 7,
+"start": 724.36,
+"text": "Udorn in 1968 and in 1972 was the base most vulnerable to attack.\"",
+"words": [
+1654,
+1666
+],
+"end": 731.3,
+"length": 6.94
+},
+{
+"beat": 144,
+"sec": 7,
+"start": 731.3,
+"text": "It was crowded with F-4s, it sat in an area with a high concentration of insurgents,",
+"words": [
+1667,
+1682
+],
+"end": 736.94,
+"length": 5.64
+},
+{
+"beat": 145,
+"sec": 7,
+"start": 736.94,
+"text": "and it had \"the worst geographic constraints of any base.\"",
+"words": [
+1683,
+1692
+],
+"end": 741.74,
+"length": 4.8
+},
+{
+"beat": 146,
+"sec": 7,
+"start": 741.74,
+"text": "On the night of the twenty-sixth of July, 1968, at ten-thirty, that judgment came true.",
+"words": [
+1693,
+1707
+],
+"end": 748.94,
+"length": 7.2
+},
+{
+"beat": 147,
+"sec": 7,
+"start": 748.94,
+"text": "A team of sappers got through the perimeter at Udorn and reached the aircraft.",
+"words": [
+1708,
+1721
+],
+"end": 753.62,
+"length": 4.68
+},
+{
+"beat": 148,
+"sec": 7,
+"start": 753.62,
+"text": "A C-141 transport and an F-4D were heavily damaged.",
+"words": [
+1722,
+1730
+],
+"end": 758.56,
+"length": 4.94
+},
+{
+"beat": 149,
+"sec": 7,
+"start": 758.56,
+"text": "A Thai security guard was killed, and an American crew chief was fatally wounded.",
+"words": [
+1731,
+1744
+],
+"end": 764.16,
+"length": 5.6
+},
+{
+"beat": 150,
+"sec": 7,
+"start": 764.16,
+"text": "After that night, the rules on what American security police could carry, and what they could put up around a base, were changed.",
+"words": [
+1745,
+1767
+],
+"end": 771.94,
+"length": 7.78
+},
+{
+"beat": 151,
+"sec": 7,
+"start": 771.94,
+"text": "It was the first attack ever made on the United States Air Force in Thailand.",
+"words": [
+1768,
+1782
+],
+"end": 777.34,
+"length": 5.4
+},
+{
+"beat": 152,
+"sec": 7,
+"start": 777.34,
+"text": "And Udorn's troubles weren't over.",
+"words": [
+1783,
+1787
+],
+"end": 780.42,
+"length": 3.08
+},
+{
+"beat": 153,
+"sec": 7,
+"start": 780.42,
+"text": "In October of 1971, a senior Air Force commander called the base's defense \"inadequate.\"",
+"words": [
+1788,
+1801
+],
+"end": 787.66,
+"length": 7.24
+},
+{
+"beat": 154,
+"sec": 7,
+"start": 787.66,
+"text": "At the time, intelligence reports warned of enemy plans to attack Udorn with mortars and rockets.",
+"words": [
+1802,
+1817
+],
+"end": 794.84,
+"length": 7.18
+},
+{
+"beat": 155,
+"sec": 7,
+"start": 794.84,
+"text": "Udorn: two points for heat, five for rain, four for distance, and four and a half for its one attack.",
+"words": [
+1818,
+1837
+],
+"end": 803.2,
+"length": 8.36
+},
+{
+"beat": 156,
+"sec": 7,
+"start": 803.2,
+"text": "Total: fifteen and a half.",
+"words": [
+1838,
+1842
+],
+"end": 806.644,
+"length": 3.44
+},
+{
+"beat": 157,
+"sec": 8,
+"start": 806.644,
+"text": "Number two: Ubon.",
+"words": [
+1843,
+1845
+],
+"end": 808.404,
+"length": 1.76
+},
+{
+"beat": 158,
+"sec": 8,
+"start": 808.404,
+"text": "If one base in Thailand was a target, it was this one.",
+"words": [
+1846,
+1857
+],
+"end": 813.024,
+"length": 4.62
+},
+{
+"beat": 159,
+"sec": 8,
+"start": 813.024,
+"text": "Ubon sat three hundred and ten miles east-northeast of Bangkok, close to the border with Laos.",
+"words": [
+1858,
+1873
+],
+"end": 819.724,
+"length": 6.7
+},
+{
+"beat": 160,
+"sec": 8,
+"start": 819.724,
+"text": "Its weather was the middle of the pack: March of 1967 averaged ninety-three point seven,",
+"words": [
+1874,
+1888
+],
+"end": 826.024,
+"length": 6.3
+},
+{
+"beat": 161,
+"sec": 8,
+"start": 826.024,
+"text": "and forty-nine inches of rain fell that year.",
+"words": [
+1889,
+1896
+],
+"end": 829.824,
+"length": 3.8
+},
+{
+"beat": 162,
+"sec": 8,
+"start": 829.824,
+"text": "But no base was attacked more.",
+"words": [
+1897,
+1902
+],
+"end": 832.224,
+"length": 2.4
+},
+{
+"beat": 163,
+"sec": 8,
+"start": 832.224,
+"text": "The Air Force's report puts it plainly:",
+"words": [
+1903,
+1909
+],
+"end": 834.384,
+"length": 2.16
+},
+{
+"beat": 164,
+"sec": 8,
+"start": 834.384,
+"text": "\"The danger to Ubon was best illustrated by the three attacks between 1969 and 1972.\"",
+"words": [
+1910,
+1924
+],
+"end": 842.064,
+"length": 7.68
+},
+{
+"beat": 165,
+"sec": 8,
+"start": 842.064,
+"text": "The first came at one-thirty in the morning on the twenty-eighth of July, 1969.",
+"words": [
+1925,
+1938
+],
+"end": 847.684,
+"length": 5.62
+},
+{
+"beat": 166,
+"sec": 8,
+"start": 847.684,
+"text": "A security policeman and his dog caught the raiders on their way out, and both were wounded.",
+"words": [
+1939,
+1955
+],
+"end": 853.744,
+"length": 6.06
+},
+{
+"beat": 167,
+"sec": 8,
+"start": 853.744,
+"text": "Half an hour later, five explosions damaged two C-47s and a power van.",
+"words": [
+1956,
+1968
+],
+"end": 859.244,
+"length": 5.5
+},
+{
+"beat": 168,
+"sec": 8,
+"start": 859.244,
+"text": "That attack showed the danger in the rule against American weapons taking effect outside the fence,",
+"words": [
+1969,
+1984
+],
+"end": 865.224,
+"length": 5.98
+},
+{
+"beat": 169,
+"sec": 8,
+"start": 865.224,
+"text": "and in November of 1969, the rules were rewritten in much more detail.",
+"words": [
+1985,
+1997
+],
+"end": 871.584,
+"length": 6.36
+},
+{
+"beat": 170,
+"sec": 8,
+"start": 871.584,
+"text": "The second came at two in the morning on the twelfth of January, 1970.",
+"words": [
+1998,
+2011
+],
+"end": 876.944,
+"length": 5.36
+},
+{
+"beat": 171,
+"sec": 8,
+"start": 876.944,
+"text": "This time, the base was ready.",
+"words": [
+2012,
+2017
+],
+"end": 879.224,
+"length": 2.28
+},
+{
+"beat": 172,
+"sec": 8,
+"start": 879.224,
+"text": "A villager had reported armed men three kilometers away, and the base had gone to a yellow alert.",
+"words": [
+2018,
+2035
+],
+"end": 885.564,
+"length": 6.34
+},
+{
+"beat": 173,
+"sec": 8,
+"start": 885.564,
+"text": "A K-9 sentry found the first raider just ten yards inside the fence.",
+"words": [
+2036,
+2048
+],
+"end": 891.224,
+"length": 5.66
+},
+{
+"beat": 174,
+"sec": 8,
+"start": 891.224,
+"text": "The fight lasted twenty-three minutes.",
+"words": [
+2049,
+2053
+],
+"end": 893.664,
+"length": 2.44
+},
+{
+"beat": 175,
+"sec": 8,
+"start": 893.664,
+"text": "Not one American aircraft was damaged, and thirty-five explosive charges were found afterward.",
+"words": [
+2054,
+2066
+],
+"end": 899.984,
+"length": 6.32
+},
+{
+"beat": 176,
+"sec": 8,
+"start": 899.984,
+"text": "One sentry dog was killed.",
+"words": [
+2067,
+2071
+],
+"end": 902.264,
+"length": 2.28
+},
+{
+"beat": 177,
+"sec": 8,
+"start": 902.264,
+"text": "The third came just after midnight on the fourth of June, 1972,",
+"words": [
+2072,
+2083
+],
+"end": 906.944,
+"length": 4.68
+},
+{
+"beat": 178,
+"sec": 8,
+"start": 906.944,
+"text": "after a warning that a dozen trained sappers were in the area.",
+"words": [
+2084,
+2095
+],
+"end": 910.604,
+"length": 3.66
+},
+{
+"beat": 179,
+"sec": 8,
+"start": 910.604,
+"text": "Thai police on patrol saw a man running inside the fence.",
+"words": [
+2096,
+2106
+],
+"end": 915.864,
+"length": 5.26
+},
+{
+"beat": 180,
+"sec": 8,
+"start": 915.864,
+"text": "Afterward, the base commander credited a series of dog alerts along the perimeter with heading off a bigger attack from another direction.",
+"words": [
+2107,
+2128
+],
+"end": 924.844,
+"length": 8.98
+},
+{
+"beat": 181,
+"sec": 8,
+"start": 924.844,
+"text": "Ubon: three points for heat, four for rain, five for distance, and the full six for attacks.",
+"words": [
+2129,
+2145
+],
+"end": 931.984,
+"length": 7.14
+},
+{
+"beat": 182,
+"sec": 8,
+"start": 931.984,
+"text": "Total: eighteen.",
+"words": [
+2146,
+2147
+],
+"end": 934.706,
+"length": 2.72
+},
+{
+"beat": 183,
+"sec": 9,
+"start": 934.706,
+"text": "Before number one, look at who keeps turning up in these stories.",
+"words": [
+2148,
+2159
+],
+"end": 939.506,
+"length": 4.8
+},
+{
+"beat": 184,
+"sec": 9,
+"start": 939.506,
+"text": "At U-Tapao, a dog.",
+"words": [
+2160,
+2163
+],
+"end": 941.906,
+"length": 2.4
+},
+{
+"beat": 185,
+"sec": 9,
+"start": 941.906,
+"text": "At Ubon, more than once.",
+"words": [
+2164,
+2168
+],
+"end": 944.246,
+"length": 2.34
+},
+{
+"beat": 186,
+"sec": 9,
+"start": 944.246,
+"text": "The Air Force's report says that in every attack on these bases except one,",
+"words": [
+2169,
+2182
+],
+"end": 949.586,
+"length": 5.34
+},
+{
+"beat": 187,
+"sec": 9,
+"start": 949.586,
+"text": "\"a sentry dog first alerted defense personnel of an enemy presence.\"",
+"words": [
+2183,
+2193
+],
+"end": 953.866,
+"length": 4.28
+},
+{
+"beat": 188,
+"sec": 9,
+"start": 953.866,
+"text": "And even in that one, at Ubon in 1972,",
+"words": [
+2194,
+2202
+],
+"end": 958.446,
+"length": 4.58
+},
+{
+"beat": 189,
+"sec": 9,
+"start": 958.446,
+"text": "the base commander credited the dogs' alerts with stopping something bigger.",
+"words": [
+2203,
+2213
+],
+"end": 962.466,
+"length": 4.02
+},
+{
+"beat": 190,
+"sec": 9,
+"start": 962.466,
+"text": "Most bases kept fifty to sixty dogs.",
+"words": [
+2214,
+2220
+],
+"end": 966.306,
+"length": 3.84
+},
+{
+"beat": 191,
+"sec": 9,
+"start": 966.306,
+"text": "Most were German Shepherds, trained at Lackland, in Texas, or on Okinawa, and then trained again in Thailand.",
+"words": [
+2221,
+2238
+],
+"end": 974.306,
+"length": 8.0
+},
+{
+"beat": 192,
+"sec": 9,
+"start": 974.306,
+"text": "About six in ten of their handlers were American security policemen.",
+"words": [
+2239,
+2249
+],
+"end": 978.986,
+"length": 4.68
+},
+{
+"beat": 193,
+"sec": 9,
+"start": 978.986,
+"text": "The other four in ten were Thai security guards.",
+"words": [
+2250,
+2258
+],
+"end": 982.766,
+"length": 3.78
+},
+{
+"beat": 194,
+"sec": 9,
+"start": 982.766,
+"text": "The report is honest about their limits.",
+"words": [
+2259,
+2265
+],
+"end": 985.546,
+"length": 2.78
+},
+{
+"beat": 195,
+"sec": 9,
+"start": 985.546,
+"text": "A dog's attention dulled after several hours on duty, especially in bad weather.",
+"words": [
+2266,
+2278
+],
+"end": 990.846,
+"length": 5.3
+},
+{
+"beat": 196,
+"sec": 9,
+"start": 990.846,
+"text": "And dogs couldn't work close to the flight line.",
+"words": [
+2279,
+2287
+],
+"end": 994.506,
+"length": 3.66
+},
+{
+"beat": 197,
+"sec": 9,
+"start": 994.506,
+"text": "The noise of the jets and the constant movement of the maintenance crews drowned out exactly what the dogs were listening for.",
+"words": [
+2288,
+2309
+],
+"end": 1001.966,
+"length": 7.46
+},
+{
+"beat": 198,
+"sec": 9,
+"start": 1001.966,
+"text": "Thailand was hard on them, too.",
+"words": [
+2310,
+2315
+],
+"end": 1004.306,
+"length": 2.34
+},
+{
+"beat": 199,
+"sec": 9,
+"start": 1004.306,
+"text": "Parasites and a deadly liver disease called leptospirosis were common there.",
+"words": [
+2316,
+2326
+],
+"end": 1009.846,
+"length": 5.54
+},
+{
+"beat": 200,
+"sec": 9,
+"start": 1009.846,
+"text": "In early 1972, five dogs died of it at a single base.",
+"words": [
+2327,
+2338
+],
+"end": 1015.446,
+"length": 5.6
+},
+{
+"beat": 201,
+"sec": 9,
+"start": 1015.446,
+"text": "That base is number one.",
+"words": [
+2339,
+2343
+],
+"end": 1018.572,
+"length": 3.13
+},
+{
+"beat": 202,
+"sec": 10,
+"start": 1018.572,
+"text": "The hardest tour on this list: Nakhon Phanom.",
+"words": [
+2344,
+2351
+],
+"end": 1023.152,
+"length": 4.58
+},
+{
+"beat": 203,
+"sec": 10,
+"start": 1023.152,
+"text": "N-K-P. Start with the map.",
+"words": [
+2352,
+2356
+],
+"end": 1026.312,
+"length": 3.16
+},
+{
+"beat": 204,
+"sec": 10,
+"start": 1026.312,
+"text": "N-K-P was three hundred and seventy-three miles from Bangkok, the farthest of the six.",
+"words": [
+2357,
+2370
+],
+"end": 1031.872,
+"length": 5.56
+},
+{
+"beat": 205,
+"sec": 10,
+"start": 1031.872,
+"text": "And it sat just fourteen kilometers from Laos.",
+"words": [
+2371,
+2378
+],
+"end": 1035.592,
+"length": 3.72
+},
+{
+"beat": 206,
+"sec": 10,
+"start": 1035.592,
+"text": "That's under nine miles. Then the weather.",
+"words": [
+2379,
+2385
+],
+"end": 1038.992,
+"length": 3.4
+},
+{
+"beat": 207,
+"sec": 10,
+"start": 1038.992,
+"text": "N-K-P was the wettest base in Thailand: sixty-one inches of rain in 1967.",
+"words": [
+2386,
+2398
+],
+"end": 1045.032,
+"length": 6.04
+},
+{
+"beat": 208,
+"sec": 10,
+"start": 1045.032,
+"text": "And its hottest month, April, averaged ninety-four point four, second only to Takhli.",
+"words": [
+2399,
+2411
+],
+"end": 1052.912,
+"length": 7.88
+},
+{
+"beat": 209,
+"sec": 10,
+"start": 1052.912,
+"text": "The Air Force rated it \"a 'high threat' area,\" because of how close it was to Laos and because of the insurgent activity in the villages around it.",
+"words": [
+2412,
+2439
+],
+"end": 1062.932,
+"length": 10.02
+},
+{
+"beat": 210,
+"sec": 10,
+"start": 1062.932,
+"text": "That insurgency wasn't separate from the bases.",
+"words": [
+2440,
+2446
+],
+"end": 1066.292,
+"length": 3.36
+},
+{
+"beat": 211,
+"sec": 10,
+"start": 1066.292,
+"text": "One Air Force report found it was at least partly tied to the growing American air operations in Thailand.",
+"words": [
+2447,
+2465
+],
+"end": 1072.272,
+"length": 5.98
+},
+{
+"beat": 212,
+"sec": 10,
+"start": 1072.272,
+"text": "In 1968, a clandestine communist radio station calling itself the Voice of the People of Thailand told its listeners that the Americans had \"invaded and occupied Thailand\" and were using it \"as their base for aggression.\"",
+"words": [
+2466,
+2501
+],
+"end": 1089.172,
+"length": 16.9
+},
+{
+"beat": 213,
+"sec": 10,
+"start": 1089.172,
+"text": "By April of 1972,",
+"words": [
+2502,
+2505
+],
+"end": 1092.052,
+"length": 2.88
+},
+{
+"beat": 214,
+"sec": 10,
+"start": 1092.052,
+"text": "three hundred and fifty-four American security policemen and three hundred and seventy-nine Thai guards were on duty there.",
+"words": [
+2506,
+2523
+],
+"end": 1099.932,
+"length": 7.88
+},
+{
+"beat": 215,
+"sec": 10,
+"start": 1099.932,
+"text": "A Thai Air Force infantry battalion was committed to the defense of the base area,",
+"words": [
+2524,
+2538
+],
+"end": 1105.412,
+"length": 5.48
+},
+{
+"beat": 216,
+"sec": 10,
+"start": 1105.412,
+"text": "and Thai provincial police walked three six-man patrols around it every night.",
+"words": [
+2539,
+2550
+],
+"end": 1110.812,
+"length": 5.4
+},
+{
+"beat": 217,
+"sec": 10,
+"start": 1110.812,
+"text": "And twice every night,",
+"words": [
+2551,
+2554
+],
+"end": 1113.252,
+"length": 2.44
+},
+{
+"beat": 218,
+"sec": 10,
+"start": 1113.252,
+"text": "HH-53 rescue helicopters flew three-hour patrols around the base, out to sixteen kilometers.",
+"words": [
+2555,
+2567
+],
+"end": 1121.172,
+"length": 7.92
+},
+{
+"beat": 219,
+"sec": 10,
+"start": 1121.172,
+"text": "Now, the thing we asked you to keep in mind.",
+"words": [
+2568,
+2577
+],
+"end": 1124.032,
+"length": 2.86
+},
+{
+"beat": 220,
+"sec": 10,
+"start": 1124.032,
+"text": "In the record we used, there is no attack on Nakhon Phanom.",
+"words": [
+2578,
+2589
+],
+"end": 1127.992,
+"length": 3.96
+},
+{
+"beat": 221,
+"sec": 10,
+"start": 1127.992,
+"text": "Not one, through the middle of 1972.",
+"words": [
+2590,
+2596
+],
+"end": 1132.392,
+"length": 4.4
+},
+{
+"beat": 222,
+"sec": 10,
+"start": 1132.392,
+"text": "It still comes out as the hardest tour.",
+"words": [
+2597,
+2604
+],
+"end": 1135.172,
+"length": 2.78
+},
+{
+"beat": 223,
+"sec": 10,
+"start": 1135.172,
+"text": "Because the war didn't have to come through the fence to make a place hard.",
+"words": [
+2605,
+2619
+],
+"end": 1139.532,
+"length": 4.36
+},
+{
+"beat": 224,
+"sec": 10,
+"start": 1139.532,
+"text": "The heat, the rain, the distance and the border did that every single day.",
+"words": [
+2620,
+2633
+],
+"end": 1145.812,
+"length": 6.28
+},
+{
+"beat": 225,
+"sec": 10,
+"start": 1145.812,
+"text": "N-K-P: five points for heat, six for rain, six for distance, and two for attacks.",
+"words": [
+2634,
+2648
+],
+"end": 1152.912,
+"length": 7.1
+},
+{
+"beat": 226,
+"sec": 10,
+"start": 1152.912,
+"text": "Total: nineteen. The hardest tour on the list, by the record.",
+"words": [
+2649,
+2659
+],
+"end": 1159.299,
+"length": 6.39
+},
+{
+"beat": 227,
+"sec": 11,
+"start": 1159.299,
+"text": "So here's the final list, from the easiest tour to the hardest.",
+"words": [
+2660,
+2671
+],
+"end": 1163.999,
+"length": 4.7
+},
+{
+"beat": 228,
+"sec": 11,
+"start": 1163.999,
+"text": "U-Tapao. Korat.",
+"words": [
+2672,
+2673
+],
+"end": 1166.259,
+"length": 2.26
+},
+{
+"beat": 229,
+"sec": 11,
+"start": 1166.259,
+"text": "Takhli. Udorn. Ubon.",
+"words": [
+2674,
+2676
+],
+"end": 1168.659,
+"length": 2.4
+},
+{
+"beat": 230,
+"sec": 11,
+"start": 1168.659,
+"text": "And Nakhon Phanom.",
+"words": [
+2677,
+2679
+],
+"end": 1171.199,
+"length": 2.54
+},
+{
+"beat": 231,
+"sec": 11,
+"start": 1171.199,
+"text": "If you served at one of them, you know things no weather log and no report can tell.",
+"words": [
+2680,
+2697
+],
+"end": 1176.679,
+"length": 5.48
+},
+{
+"beat": 232,
+"sec": 11,
+"start": 1176.679,
+"text": "So tell us in the comments: which base, what years, and what was your job?",
+"words": [
+2698,
+2712
+],
+"end": 1182.279,
+"length": 5.6
+},
+{
+"beat": 233,
+"sec": 11,
+"start": 1182.279,
+"text": "Did we rank yours right? And if you were a dog handler, we'd like to know your dog's name.",
+"words": [
+2713,
+2731
+],
+"end": 1187.839,
+"length": 5.56
+},
+{
+"beat": 234,
+"sec": 11,
+"start": 1187.839,
+"text": "This channel tells what service in the 1960s and the Vietnam years was really like, from the record.",
+"words": [
+2732,
+2749
+],
+"end": 1195.559,
+"length": 7.72
+},
+{
+"beat": 235,
+"sec": 11,
+"start": 1195.559,
+"text": "If that was your era, subscribe, and help us get it right.",
+"words": [
+2750,
+2761
+],
+"end": 1199.584,
+"length": 4.03
+}
+]
