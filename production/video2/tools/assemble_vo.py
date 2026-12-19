@@ -22,6 +22,10 @@ for i, y in enumerate(secs, 1):
 m = np.concatenate(parts)
 g = -14 - lufs(m)   # whole master to -14 LUFS, limiter as a safety net
 subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af',f'volume={g:.2f}dB,alimiter=limit=0.84:level=false','-ac','2',D+'VIDEO2_VO_MASTER.wav'], input=m.tobytes())
+# the stereo file measures differently from the mono mix: measure it and correct to exactly -14 LUFS
+st = subprocess.run(['ffmpeg','-v','info','-i',D+'VIDEO2_VO_MASTER.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
+corr = -14 - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', st)[-1])
+subprocess.run(['ffmpeg','-v','error','-y','-i',D+'VIDEO2_VO_MASTER.wav','-af',f'volume={corr:.2f}dB',D+'_m.wav']); subprocess.run(['mv',D+'_m.wav',D+'VIDEO2_VO_MASTER.wav'])
 subprocess.run(['ffmpeg','-v','error','-y','-i',D+'VIDEO2_VO_MASTER.wav','-c:a','libmp3lame','-b:a','192k',D+'VIDEO2_VO_MASTER.mp3'])
 json.dump(offs, open(D+'offsets.json','w'), indent=1)
 # word times
