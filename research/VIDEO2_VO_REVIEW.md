@@ -20,3 +20,18 @@
 | 10, Nakhon Phanom | 1:47 | "Nakhon **Phantom**" (heard the same way twice; the same name at 0:02 came out right) | Sounds like the F-4 "Phantom" | "Nakhon Pah-nom", all through the section |
 
 Section 11 (0:10) says the name as "Nakhon Fah-num". Choose one way of saying Nakhon Phanom and keep it the same in sections 9, 10 and 11.
+
+## Sections 7 and 10, redone (19 December 2026)
+
+- **Section 7:** the transcriber now hears "Tan Son Nhut", which means the name is said right. Every word is present.
+- **Section 10:** "Nakhon Panom" both times (0:03 and 1:49). Every word is present.
+
+## Master
+
+`VIDEO2_VO_MASTER.wav` and `.mp3` are in the session scratchpad:
+- 19 min 58 s, -14.0 LUFS, peak -3.5 dB.
+- Each section was trimmed to its speech and brought to the same loudness before joining, so there are no jumps in level between sections.
+- Pauses between sections are 1.3 s, with 1.6 s before the countdown starts (section 4) and 1.8 s before the close (section 11).
+- Word-by-word timings for the shot list and captions: `research/data/video2_vo_word_times.json`.
+
+**Still to decide:** section 11 says the name as "Nakhon Fah-num", while section 10 now says "Nakhon Pah-nom". To make them match, regenerate section 11 (39 seconds) with "Nakhon Pah-nom".
