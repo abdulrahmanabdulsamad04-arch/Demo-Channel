@@ -265,7 +265,7 @@ card('V2_card_guests', 'BEFORE THE COUNTDOWN', 'GUESTS', 'on someone else\'s bas
 card('V2_card_dogs', 'BEFORE NUMBER ONE', 'THE DOGS')
 for b in ORDER:
     card(f'V2_card_{KEY[b]}', f'NUMBER {PLACE[b]}' + ('  ·  THE EASIEST TOUR' if PLACE[b] == 6 else ('  ·  THE HARDEST TOUR' if PLACE[b] == 1 else '')), b.upper(),
-         f'score: {fmt(sum(SCORE[b]))}', color=GOLD if PLACE[b] == 1 else PAPER)
+         None, color=GOLD if PLACE[b] == 1 else PAPER)
 fig, ax = canvas(); T(ax, W / 2, 900, 'EASIEST TO HARDEST', size=34, font=MONO, color=GOLD, ha='center')
 for i, b in enumerate(ORDER):
     y = 780 - i * 110; T(ax, W / 2 - 40, y, f'{i + 1}.', size=56, font=HEAD, weight='bold', ha='right', color=MUTED)
