@@ -85,7 +85,7 @@ Thailand air bases Vietnam War, Udorn, Udorn RTAFB, Ubon, Ubon RTAFB, Korat, Kor
 
 (33 tags, 487 of YouTube's 500 characters. Every tag names something the video covers; the last seven are the other spellings veterans type: Thai town names, the official base names and the common misspelling "Takli".)
 
-## Pinned comment
+## Channel comment (post it; pinning is not available on this channel because it needs ID verification)
 
 ```
 Which base were you at, what years, and what was your job? If you were a K-9 handler, tell us your dog's name. And if the record got your base wrong, reply with what you know (and a source if you have one). We pin corrections.
