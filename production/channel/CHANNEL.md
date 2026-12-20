@@ -22,7 +22,7 @@ What serving in the US military was really like in the 1960s and the Vietnam yea
 
 Every video is built from the record: the services' own histories and films, weather and government records, with the sources listed in each description. The film and photographs are real and from the period, and anything not from the 1960s is labelled on screen.
 
-If you served then, you know things no archive does. Tell us in the comments what we got right and what we got wrong. We pin corrections.
+If you served then, you know things no archive does. Tell us in the comments what we got right and what we got wrong. We post corrections.
 
 Narration is a synthetic voice. The research, writing and editing are done for this channel.
 ```
