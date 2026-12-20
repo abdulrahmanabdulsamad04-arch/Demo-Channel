@@ -81,9 +81,9 @@ Narration is a synthetic voice. Every fact in this video is sourced above.
 
 ## Tags
 
-Thailand air bases Vietnam War, Udorn, Udorn RTAFB, Ubon, Ubon RTAFB, Korat, Korat RTAFB, Takhli, Takhli RTAFB, Nakhon Phanom, NKP, U-Tapao, Utapao, Royal Thai Air Force base, USAF Thailand, Air Force Vietnam War, Vietnam War, Vietnam veteran, Vietnam era, sentry dogs, K-9 Vietnam, Air Force Security Police, Project CHECO, F-105 Thunderchief, B-52, military history
+Thailand air bases Vietnam War, Udorn, Udorn RTAFB, Ubon, Ubon RTAFB, Korat, Korat RTAFB, Takhli, Takhli RTAFB, Nakhon Phanom, NKP, U-Tapao, Utapao, Royal Thai Air Force base, USAF Thailand, Air Force Vietnam War, Vietnam War, Vietnam veteran, Vietnam era, sentry dogs, K-9 Vietnam, Air Force Security Police, Project CHECO, F-105 Thunderchief, B-52, military history, Udon Thani, Ubon Ratchathani, Nakhon Phanom RTAFB, Takli, U-Tapao RTNAF, Korat Thailand, Thailand 1967
 
-(26 tags, 378 of YouTube's 500 characters. The video covers every one: each base, the dogs, the security police, the report, and the F-105s and B-52s on screen.)
+(33 tags, 487 of YouTube's 500 characters. Every tag names something the video covers; the last seven are the other spellings veterans type: Thai town names, the official base names and the common misspelling "Takli".)
 
 ## Pinned comment
 
