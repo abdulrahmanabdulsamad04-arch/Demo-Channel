@@ -9,6 +9,7 @@ Upload `VIDEO2_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:59, 375 MiB, voice a
 - **Words:** an independent transcription of the upload file matches the script, all 2,864 words, nothing missing or added. Three spots that the long transcription blurred were re-checked on their own and are clear: "the first to know", "Number three: Udorn", "Tan Son Nhut".
 - **Facts on screen:** every chart value agrees with the 1967 NOAA data; every quote, date and time agrees word for word with the Air Force report.
 - **Picture:** 1920×1080, 30 fps, all 35,988 frames; voice at −14.0 LUFS, peak −3.4 dB. No frozen picture of 2 seconds or more, no black gaps, and no silence longer than 2.2 seconds.
+- **Upload file:** `VIDEO2_SEND_1080p_HEVC.mp4`, 375 MiB, 19:59.6, −14.0 LUFS. The black-frame scan flags five dark countdown title cards (Number 6 to Number 2); they are intended and identical to the master.
 - **Labels:** every film clip and every aerial photo carries its label. Each base's section uses only film from that base.
 - **Fixed in the first pass:** 3 shots (a forklift, a card whose text was cut off, a washed-out frame).
 - **Fixed in the second pass:**
