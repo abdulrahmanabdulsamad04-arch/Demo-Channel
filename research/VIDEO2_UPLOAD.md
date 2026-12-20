@@ -4,22 +4,30 @@
 
 Upload `VIDEO2_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:59, 375 MiB, voice at −14 LUFS. It is the copy sent in chat. YouTube re-encodes everything, and side by side the frames match the 2.6 GB master.
 
-## Final checks (20 December 2026)
+## Final checks (20 December 2026, second full pass on the upload file)
 
-- **Picture:** 1920×1080, 30 fps, all 35,988 frames. The last frame of the fade to black is trimmed to the voice's length, 19:59.58.
-- **Sound:** voice at −14.0 LUFS, peak −3.4 dB. No silence longer than 2.2 seconds.
-- **Automatic scans:** no frozen picture of 2 seconds or more, and no black gaps. The fade to black at the very end lasts 0.27 seconds.
-- **By eye:** I looked at every one of the 235 shots and fixed three:
-  - shot 72: a forklift, replaced with the U-Tapao aerial photo page
-  - shot 196: card text cut off at the edge, now sized to fit
-  - shot 231: a washed-out frame, replaced with a Takhli airman
-- **Send copy:** HEVC, 375 MiB, same length and loudness. Side by side with the master, the frames look the same.
+- **Words:** an independent transcription of the upload file matches the script, all 2,864 words, nothing missing or added. Three spots that the long transcription blurred were re-checked on their own and are clear: "the first to know", "Number three: Udorn", "Tan Son Nhut".
+- **Facts on screen:** every chart value agrees with the 1967 NOAA data; every quote, date and time agrees word for word with the Air Force report.
+- **Picture:** 1920×1080, 30 fps, all 35,988 frames; voice at −14.0 LUFS, peak −3.4 dB. No frozen picture of 2 seconds or more, no black gaps, and no silence longer than 2.2 seconds.
+- **Labels:** every film clip and every aerial photo carries its label. Each base's section uses only film from that base.
+- **Fixed in the first pass:** 3 shots (a forklift, a card whose text was cut off, a washed-out frame).
+- **Fixed in the second pass:**
+  - **Wrong sentence highlighted on a report page (3 places):** the Thai guards' rough first years; the dogs' limits; the start of the Thai guard section. Each now highlights the sentence being read.
+  - **Picture didn't match the words (2 places):**
+    - "They worked under the American base commander" played over a cartoon of Bob Hope; it now shows the report's sentence saying exactly that.
+    - "A Thai Air Force infantry unit… provided the only security" played over an American airman; it now shows the report's sentence.
+  - **Ubon repeated two images for about 90 seconds:**
+    - Each of the three attacks now gets a date card (28 July 1969, 1:30 a.m.; 12 January 1970, 2:01 a.m.; 4 June 1972, 12:03 a.m.).
+    - Each also gets the report's own account, highlighted.
+  - **Nakhon Phanom repeated one aerial page:** now shows the report's lines on the insurgency, the April 1972 guard numbers and the HH-53 night patrols.
+  - **Captions:** 57 captions came up as much as a second before the words, during the pause before them. Each now starts with the speech.
+  - **Chapters:** "Number 6" and "Number 1" now start when the base's title card appears.
 
 ## Title
 
 Every Air Force Combat Base in Thailand in the Vietnam War, Ranked Easiest to Hardest
 
-(86 characters. Reasons in `research/VIDEO2_TITLE.md`.)
+(85 characters. Reasons in `research/VIDEO2_TITLE.md`.)
 
 When Test & Compare is unlocked, add title B:
 - Udorn, Ubon, Korat, Takhli, NKP or U-Tapao: Which Thai Air Base Was the Hardest Tour?
@@ -43,13 +51,13 @@ Which base were you at, what years, and what was your job? If you were a dog han
 0:00 Six bases, one ranking
 1:01 The rules
 3:10 Guests on someone else's base
-4:32 Number 6
+4:29 Number 6
 6:46 Number 5
 8:55 Number 4
 11:04 Number 3
 13:26 Number 2
 15:34 The dogs
-16:58 Number 1: the hardest tour
+16:55 Number 1: the hardest tour
 19:19 The final list
 
 SOURCES

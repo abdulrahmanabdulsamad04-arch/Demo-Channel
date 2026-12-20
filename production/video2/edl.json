@@ -1549,15 +1549,17 @@
 "f0": 14365,
 "frames": 88,
 "base": {
-"kind": "film",
-"film": "KR",
-"t": 1204.5
-},
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_korat_1968.png"
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_tsg_control_zoom.png"
 ],
+"motion": "kb"
+},
+"ov": [],
 "fade_in": 0,
-"fade_out": 0
+"fade_out": 0,
+"z0": 1.0,
+"z1": 1.03
 },
 {
 "beat": 95,
@@ -1566,7 +1568,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2DOC_dawee_zoom.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_tsg_rough_zoom.png"
 ],
 "motion": "kb"
 },
@@ -1583,7 +1585,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2DOC_dawee_zoom.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_tsg_rough_zoom.png"
 ],
 "motion": "kb"
 },
@@ -2109,15 +2111,17 @@
 "f0": 19409,
 "frames": 233,
 "base": {
-"kind": "film",
-"film": "TK",
-"t": 2056.355
-},
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_takhli_1967.png"
+"kind": "image",
+"paths": [
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_takhli_infantry_zoom.png"
 ],
+"motion": "kb"
+},
+"ov": [],
 "fade_in": 0,
-"fade_out": 0
+"fade_out": 0,
+"z0": 1.0,
+"z1": 1.07
 },
 {
 "beat": 129,
@@ -2732,7 +2736,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/graphics/V2_n_ubon_1969.png"
 ],
 "motion": "static"
 },
@@ -2749,17 +2753,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1969_page.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
-"z1": 1.036618
+"z1": 1.060333
 },
 {
 "beat": 167,
@@ -2768,17 +2770,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1969_zoom.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.036618,
-"z1": 1.07
+"z0": 1.0,
+"z1": 1.055
 },
 {
 "beat": 168,
@@ -2821,7 +2821,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/graphics/V2_n_ubon_1970.png"
 ],
 "motion": "static"
 },
@@ -2838,17 +2838,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1970_alert_page.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
-"z1": 1.018649
+"z1": 1.03
 },
 {
 "beat": 172,
@@ -2857,17 +2855,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1970_alert_zoom.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.018649,
-"z1": 1.07
+"z0": 1.0,
+"z1": 1.063333
 },
 {
 "beat": 173,
@@ -2876,15 +2872,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1970_fight_zoom.png"
 ],
-"motion": "static"
+"motion": "kb"
 },
 "ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
-"z1": 1.013741
+"z1": 1.027483
 },
 {
 "beat": 174,
@@ -2893,15 +2889,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1970_fight_zoom.png"
 ],
-"motion": "static"
+"motion": "kb"
 },
 "ov": [],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.013741,
-"z1": 1.019642
+"z0": 1.027483,
+"z1": 1.039284
 },
 {
 "beat": 175,
@@ -2910,15 +2906,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1970_fight_zoom.png"
 ],
-"motion": "static"
+"motion": "kb"
 },
 "ov": [],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.019642,
-"z1": 1.035
+"z0": 1.039284,
+"z1": 1.07
 },
 {
 "beat": 176,
@@ -2946,7 +2942,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/graphics/V2_n_ubon_1972.png"
 ],
 "motion": "static"
 },
@@ -2954,7 +2950,7 @@
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
-"z1": 1.0196
+"z1": 1.023333
 },
 {
 "beat": 178,
@@ -2963,15 +2959,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/graphics/V2_attacks_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1972_zoom.png"
 ],
-"motion": "static"
+"motion": "kb"
 },
 "ov": [],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.0196,
-"z1": 1.035
+"z0": 1.0,
+"z1": 1.036667
 },
 {
 "beat": 179,
@@ -2980,13 +2976,11 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_ubon.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_ubon1972_page.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
@@ -3237,7 +3231,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2DOC_dogs_first_page.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_dogs_limits_page.png"
 ],
 "motion": "kb"
 },
@@ -3254,7 +3248,7 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2DOC_dogs_first_zoom.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_dogs_limits_zoom.png"
 ],
 "motion": "kb"
 },
@@ -3515,7 +3509,7 @@
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
-"z1": 1.02525
+"z1": 1.033667
 },
 {
 "beat": 211,
@@ -3524,17 +3518,15 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_nkp.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_insurgency_zoom.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
-"z0": 1.02525,
-"z1": 1.07
+"z0": 1.0,
+"z1": 1.059667
 },
 {
 "beat": 212,
@@ -3560,13 +3552,11 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_nkp.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_nkp_april_zoom.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
@@ -3630,13 +3620,11 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_nkp.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_nkp_hh53_zoom.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.0,
@@ -3649,13 +3637,11 @@
 "base": {
 "kind": "image",
 "paths": [
-"/home/user/Demo-Channel/production/video2/documents/V2MAP_nkp.png"
+"/home/user/Demo-Channel/production/video2/documents/V2DOC_nkp_hh53_zoom.png"
 ],
 "motion": "kb"
 },
-"ov": [
-"/home/user/Demo-Channel/production/video2/graphics/LABEL_report_map.png"
-],
+"ov": [],
 "fade_in": 0,
 "fade_out": 0,
 "z0": 1.016656,

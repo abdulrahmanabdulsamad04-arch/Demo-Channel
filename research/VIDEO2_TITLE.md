@@ -4,7 +4,7 @@
 
 **Every Air Force Combat Base in Thailand in the Vietnam War, Ranked Easiest to Hardest**
 
-86 characters, one sentence, no "Documentary" and no "|".
+85 characters, one sentence, no "Documentary" and no "|".
 
 **For Test & Compare,** once advanced features are approved:
 - **B:** Udorn, Ubon, Korat, Takhli, NKP or U-Tapao: Which Thai Air Base Was the Hardest Tour? (85)
@@ -62,7 +62,7 @@ Rankings posted in the last week mostly have 3 to 40 views: DutyBrief, History B
 1. **It is the only title of its kind.** No one has ranked the Thai bases.
 2. **It uses the format that is winning,** for a group of men who can find themselves in it.
 3. **Every word is accurate.** "Combat base" matches the six bases the Air Force report covers; "easiest to hardest" matches what we measure. It avoids "deadliest", which is grim, inaccurate for a ranking that includes heat and rain, and a word advertisers avoid.
-4. **One sentence, 86 characters,** with the key words before the point where phones cut titles off.
+4. **One sentence, 85 characters,** with the key words before the point where phones cut titles off.
 
 **The base names do their work elsewhere:**
 - **In the first line of the description,** for search: "Udorn, Ubon, Korat, Takhli, Nakhon Phanom (NKP) and U-Tapao".

@@ -37,11 +37,12 @@ def page_canvas(im, src, hl=None):
     sh = sh.filter(ImageFilter.GaussianBlur(14)); can.paste(sh, (ox - 20, 20), sh); can.paste(page.convert('RGB'), (ox, 40))
     ImageDraw.Draw(can).text((40, H - 40), 'Source: ' + src, font=FM, fill=(142, 145, 138))
     return can
+WIDE = {'V2DOC_ubon1970_alert': 0.975, 'V2DOC_ubon1972': 0.975}   # pages where the typed lines run further right
 def compose(code, c, start, end, src):
     pi, b, dw, dh = box_for(c, start, end)
     im = render(c, pi); sx = im.width / dw; sy = im.height / dh
     x0, y0, x1, y1 = b[0] * sx, b[1] * sy, b[2] * sx, b[3] * sy
-    x0 = min(x0, im.width * 0.12); x1 = max(x1, im.width * 0.88)
+    x0 = min(x0, im.width * 0.12); x1 = max(x1, im.width * WIDE.get(code, 0.88))
     pad = 16; x0 -= pad; y0 -= pad; x1 += pad; y1 += pad + 30
     page_canvas(im, src, (x0, y0, x1, y1)).save(OUT + f'{code}_page.png')
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; bw = (x1 - x0) * 1.18; bh = max((y1 - y0) * 2.2, bw * 9 / 16)
@@ -80,6 +81,18 @@ jobs = [
     ('V2DOC_growth', 'CHECOBD', 'By the end of 1964, there were over 6,000', 'based in Thailand', BD),
     ('V2DOC_25000', 'CHECO66', 'By the end of 1966, there were more than 25,000', 'Don Muang, and U-Tapao', S66),
     ('V2DOC_strikes', 'CHECO66', 'The Thai Government had agreed to the position', 'strikes in South Vietnam', S66),
+    # added at the final re-check (20 Dec): each one matches the words spoken over it
+    ('V2DOC_tsg_control', 'CHECOBD', 'The TSGs were under the operational control', 'through his CSP', BD),
+    ('V2DOC_tsg_rough', 'CHECOBD', 'During the first few years of the TSG program', 'into their base defense units', BD),
+    ('V2DOC_takhli_infantry', 'CHECOBD', 'The RTAF had a 1000-man infantry unit', 'only perimeter security for the base', BD),
+    ('V2DOC_ubon1969', 'CHECOBD', 'The next attack on USAF facilities came at Ubon', 'and a power van', BD),
+    ('V2DOC_ubon1970_alert', 'CHECOBD', 'Ubon was again attacked by enemy sappers', 'were observed only three kilometers', BD),
+    ('V2DOC_ubon1970_fight', 'CHECOBD', 'A K-9 sentry detected the first of six', '35 satchel charges were found', BD),
+    ('V2DOC_ubon1972', 'CHECOBD', 'On 1 June 1972, the local OSI', 'inside the base perimeter fence', BD),
+    ('V2DOC_dogs_limits', 'CHECOBD', 'after several hours on duty, especially during inclement weather', 'installations', BD),
+    ('V2DOC_insurgency', 'CHECOBD', 'One CHECO report noted that', 'in support of the war in South', BD),
+    ('V2DOC_nkp_april', 'CHECOBD', 'In April 1972, USAF SPs numbered 354', 'around the external base perimeter', BD),
+    ('V2DOC_nkp_hh53', 'CHECOBD', 'HH-53 helicopters from the local Rescue Squadron', '16km from the perimeter', BD),
 ]
 ok, failed = [], []
 for code, c, a, b, s in jobs:
