@@ -2,7 +2,7 @@
 
 ## File
 
-`VIDEO2_FINAL_1080p.mp4` (1920×1080, 30 fps, 19:59, voice at -14 LUFS). Upload the full-quality master if you can; the smaller HEVC copy sent in chat looks the same on a phone but has less detail for YouTube to work from.
+Upload `VIDEO2_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:59, 375 MiB, voice at −14 LUFS. It is the copy sent in chat. YouTube re-encodes everything, and side by side the frames match the 2.6 GB master.
 
 ## Final checks (20 December 2026)
 
