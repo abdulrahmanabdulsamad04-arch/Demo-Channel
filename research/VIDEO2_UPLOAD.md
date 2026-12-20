@@ -4,6 +4,17 @@
 
 `VIDEO2_FINAL_1080p.mp4` (1920×1080, 30 fps, 19:59, voice at -14 LUFS). Upload the full-quality master if you can; the smaller HEVC copy sent in chat looks the same on a phone but has less detail for YouTube to work from.
 
+## Final checks (20 December 2026)
+
+- **Picture:** 1920×1080, 30 fps, all 35,988 frames. The last frame of the fade to black is trimmed to the voice's length, 19:59.58.
+- **Sound:** voice at −14.0 LUFS, peak −3.4 dB. No silence longer than 2.2 seconds.
+- **Automatic scans:** no frozen picture of 2 seconds or more, and no black gaps. The fade to black at the very end lasts 0.27 seconds.
+- **By eye:** I looked at every one of the 235 shots and fixed three:
+  - shot 72: a forklift, replaced with the U-Tapao aerial photo page
+  - shot 196: card text cut off at the edge, now sized to fit
+  - shot 231: a washed-out frame, replaced with a Takhli airman
+- **Send copy:** HEVC, 375 MiB, same length and loudness. Side by side with the master, the frames look the same.
+
 ## Title
 
 Every Air Force Combat Base in Thailand in the Vietnam War, Ranked Easiest to Hardest
