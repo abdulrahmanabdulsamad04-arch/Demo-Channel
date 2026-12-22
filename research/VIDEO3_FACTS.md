@@ -170,3 +170,22 @@ Every number below was read from the page image, not the OCR text. "PDF p." is t
 - **No slur** anywhere in the title, thumbnail, narration, captions or tags. The reports say "New Standards men"; say that, or "the men of Project 100,000".
 - **Race:** the reports use the language of the time ("Negro", "non-Caucasian"). In narration say "Black" and "non-white"; on screen, the page shows the original.
 - **Don't pick a side.** The record supports both critics and defenders. Let the numbers do it.
+
+## Added while writing the script (DoD-68, "Description of Project One Hundred Thousand", April 1968, pages 1–2; ERIC PDF p. 54–55, read from the page image)
+
+- **The problem:** "more than one-third of the men reaching military age each year were declared unfit for service under the mental and physical standards established by the Department of Defense. Of the 600,000 rejected each year, half could not meet the mental standards composed of written tests and educational requirements."
+- **Three principal reasons,** the first two being:
+  1. "To broaden the opportunities for enlistment and equalize the obligations for military service."
+  2. "To use the training establishment of the Armed Forces to help these men become productive citizens when they return to civilian life."
+- **The I-Y class:** "Among those being rejected for the draft, a high percentage were being classified as I-Y's and were, therefore, men whom the Services would accept during times of war or national emergency declared by Congress."
+- **President Johnson, message to Congress on Selective Service, 6 March 1967** (as quoted in the report): "In the past, many thousands of men were rejected -- and put into deferred categories -- who could have performed satisfactorily, sharing the burdens as well as the benefits of service. Most of these were disadvantaged youths with limited educational backgrounds or in some cases, curable physical defects. . . . This will be a continuing program. The Nation can never again afford to deny to men who can effectively serve their Country the obligation -- and the right -- to share in a basic responsibility of citizenship."
+- **Draft numbers** (DoD-68, Table A-4, first 22 months, October 1966 to July 1968):
+  - The Army took 87,757 New Standards men: 22,154 enlisted and 65,603 inducted. Of the inducted, 38,975 were regular inductees and 26,628 were former Class I-Y's.
+  - The Navy's 13,970 and the Air Force's 11,696 all enlisted.
+  - The Marine Corps took 463 through induction.
+  - The footnote defines the former I-Y's as men "who scored at the 10th percentile or above on the AFQT but were deferred because of failure to meet supplementary educational or aptitude test score requirements."
+  - **Note:** across DoD in these 22 months, inductions were 52.8% and enlistments 47.2%. By September 1969, the three-year share had become 53% volunteers [DoD-69].
+- **The Medically Remedial men** [DoD-69, p. xxviii]:
+  - "The characteristics and performance of the Medically Remedial men are very comparable to those of a cross section of servicemen. These men are all volunteers."
+  - "They are becoming effective soldiers and have a brighter future as a result of the rigorous physical conditioning and controlled diet they receive in service."
+- **The less tangible benefits** [DoD-69, p. xxvii]: "Perhaps even more important are the less tangible benefits of improved work habits and a new sense of confidence in their ability to be effective in the adult world of work."
