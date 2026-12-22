@@ -1,0 +1,42 @@
+# query|filter (M = this month, W = this week, A = any date); one request every 9 s, no bot check
+things every vietnam veteran|M
+what vietnam was really like|M
+coming home from vietnam|M
+vietnam veteran|W
+1960s marine boot camp|M
+1960s air force basic training|M
+1960s army basic training|M
+vietnam war ranked|M
+full metal jacket real|M
+platoon movie real|M
+apocalypse now real story|M
+good morning vietnam real|M
+we were soldiers real|M
+hamburger hill real|M
+vietnam war movie vs reality|M
+r&r vietnam|M
+last days in vietnam|M
+freedom bird vietnam|M
+draft lottery 1969|M
+vietnam war soldier daily life|M
+vietnam helicopter crew|M
+air force vietnam war|M
+1960s navy sailor life|M
+1960s military|W
+platoon movie vs reality|A
+good morning vietnam real story|A
+coming home from vietnam 1968|A
+vietnam war ranked|A
+tigerland fort polk|M
+tigerland fort polk vietnam|A
+army advanced infantry training 1960s|M
+fort polk 1968|A
+first night parris island|A
+parris island 1960s real footage|M
+yemassee parris island|A
+ribbon creek|A
+ribbon creek 1956|M
+project 100000 mcnamara|A
+project 100000|M
+drafted 1968 odds vietnam|A
+draftees vietnam statistics|A
