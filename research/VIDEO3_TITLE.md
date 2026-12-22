@@ -45,3 +45,11 @@ The JodywithaWhy video turned up in the search for "project 100000 vietnam". I h
 ## Limits
 
 These are reasons, not a measurement. Experiments at launch is the real test, run in the first days, when YouTube shows a new video most.
+
+## Thumbnail (made before the script)
+
+`production/VIDEO3_THUMBNAIL_A.jpg`: a recruit's face from the 1967 Army film "It's Up to You: Basic Combat Training" (DoD PIN 30201), with **"REJECTED. THEN TAKEN."**
+- **The words are the record's.** The 1969 report sums up the program as accepting men "who would have been previously rejected for service". The title says what the video is (the Pentagon's own report); the thumbnail says what the program was.
+- **One face, two lines, readable at phone size.** That fixes what failed on Video 2's first thumbnail.
+- **Honest about the man.** He is a recruit in a 1967 Army film. The film doesn't say whether he was a New Standards man, so the frame carries "U.S. ARMY FILM, 1967". The crop leaves out his name tape.
+- **Not used:** a second version with a shaved recruit in a T-shirt ("Section 14"). It reads well, but the face is smaller.
