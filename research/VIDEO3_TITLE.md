@@ -6,8 +6,10 @@
 
 68 characters, one sentence, no "Documentary" and no "|".
 
-**Title B,** for Experiments (Test & Compare) at launch:
-**The Men the Army Turned Away, Then Took: Project 100,000 by the Record**
+**Title B,** for Experiments (Test & Compare) at launch (changed 23 December, see below):
+**Why the Pentagon Took Men It Had Rejected, and What Happened to Them**
+
+(The earlier title B, "The Men the Army Turned Away, Then Took: Project 100,000 by the Record", is retired.)
 
 ## Reconfirmation (22 December, later the same day)
 
@@ -53,3 +55,20 @@ These are reasons, not a measurement. Experiments at launch is the real test, ru
 - **One face, two lines, readable at phone size.** That fixes what failed on Video 2's first thumbnail.
 - **Honest about the man.** He is a recruit in a 1967 Army film. The film doesn't say whether he was a New Standards man, so the frame carries "U.S. ARMY FILM, 1967". The crop leaves out his name tape.
 - **Not used:** a second version with a shaved recruit in a T-shirt ("Section 14"). It reads well, but the face is smaller.
+
+## 23 December: what YouTube Studio's research showed, and the change to title B
+
+The owner's Studio research looked at 100 outlier videos (at least 2× their channel's usual views) in the niche over 90 days, 55 million views in all. It found three winning title patterns:
+1. "Why" and "how" explanations: "The Real Reason…", "How… Won…"
+2. Single high-stakes events: one night, one mission.
+3. "Inside" and untold-reality hooks: what it was really like.
+
+**What it means for Video 3:**
+- **The main title already fits pattern 3.** "What the Pentagon's Own Report Found" promises the untold record.
+- **Title B now uses patterns 1 and 3 together:** a "why" plus "what happened to them". The program's name is left out for viewers who don't know it. That makes it a genuinely different test from the main title, not a reword.
+- **The new title B is accurate.** The 1969 report says the men "would have been previously rejected for service". "What happened to them" is the record's six legends and the 1989 follow-up.
+
+**Limits:**
+- Most of the 55 million views are World War II and modern special forces, which is broader than our 1960s niche.
+- Outliers show what can break out, not what usually works.
+- The research shows titles, not click-through rates.
