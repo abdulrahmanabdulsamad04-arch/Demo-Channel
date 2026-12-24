@@ -1,0 +1,2714 @@
+[
+{
+"beat": 1,
+"sec": 1,
+"start": 0.0,
+"text": "In October of 1966, the Pentagon lowered the bar.",
+"words": [
+0,
+8
+],
+"end": 4.909,
+"length": 4.91
+},
+{
+"beat": 2,
+"sec": 1,
+"start": 4.909,
+"text": "It began taking men it had been turning away.",
+"words": [
+9,
+17
+],
+"end": 8.269,
+"length": 3.36
+},
+{
+"beat": 3,
+"sec": 1,
+"start": 8.269,
+"text": "Men who had scored too low on the military's entrance test.",
+"words": [
+18,
+28
+],
+"end": 12.349,
+"length": 4.08
+},
+{
+"beat": 4,
+"sec": 1,
+"start": 12.349,
+"text": "Men too heavy, or too thin, to pass the physical.",
+"words": [
+29,
+38
+],
+"end": 16.209,
+"length": 3.86
+},
+{
+"beat": 5,
+"sec": 1,
+"start": 16.209,
+"text": "In the first three years alone, it took two hundred and forty-six thousand of them.",
+"words": [
+39,
+53
+],
+"end": 21.889,
+"length": 5.68
+},
+{
+"beat": 6,
+"sec": 1,
+"start": 21.889,
+"text": "They were given a cruel nickname, one we won't repeat here.",
+"words": [
+54,
+64
+],
+"end": 25.409,
+"length": 3.52
+},
+{
+"beat": 7,
+"sec": 1,
+"start": 25.409,
+"text": "And over the years, legends grew up around them.",
+"words": [
+65,
+73
+],
+"end": 28.689,
+"length": 3.28
+},
+{
+"beat": 8,
+"sec": 1,
+"start": 28.689,
+"text": "That they couldn't read. That they were all drafted.",
+"words": [
+74,
+82
+],
+"end": 32.289,
+"length": 3.6
+},
+{
+"beat": 9,
+"sec": 1,
+"start": 32.289,
+"text": "That they were all sent to the infantry.",
+"words": [
+83,
+90
+],
+"end": 34.549,
+"length": 2.26
+},
+{
+"beat": 10,
+"sec": 1,
+"start": 34.549,
+"text": "That they failed as soldiers, and died at far higher rates.",
+"words": [
+91,
+101
+],
+"end": 39.089,
+"length": 4.54
+},
+{
+"beat": 11,
+"sec": 1,
+"start": 39.089,
+"text": "But the Pentagon kept a file on these men.",
+"words": [
+102,
+110
+],
+"end": 42.309,
+"length": 3.22
+},
+{
+"beat": 12,
+"sec": 1,
+"start": 42.309,
+"text": "It tracked their schooling, their training, their jobs, their promotions, their punishments, and their deaths.",
+"words": [
+111,
+125
+],
+"end": 48.249,
+"length": 5.94
+},
+{
+"beat": 13,
+"sec": 1,
+"start": 48.249,
+"text": "And it published what it found.",
+"words": [
+126,
+131
+],
+"end": 50.389,
+"length": 2.14
+},
+{
+"beat": 14,
+"sec": 1,
+"start": 50.389,
+"text": "Today we check six legends about Project One Hundred Thousand against the Pentagon's own report.",
+"words": [
+132,
+146
+],
+"end": 58.149,
+"length": 7.76
+},
+{
+"beat": 15,
+"sec": 1,
+"start": 58.149,
+"text": "Some of them hold up. Some don't.",
+"words": [
+147,
+153
+],
+"end": 60.749,
+"length": 2.6
+},
+{
+"beat": 16,
+"sec": 1,
+"start": 60.749,
+"text": "And one of them, the record can't settle at all.",
+"words": [
+154,
+163
+],
+"end": 65.192,
+"length": 4.44
+},
+{
+"beat": 17,
+"sec": 2,
+"start": 65.192,
+"text": "Here is what the Pentagon said it was doing, in its own words.",
+"words": [
+164,
+176
+],
+"end": 69.812,
+"length": 4.62
+},
+{
+"beat": 18,
+"sec": 2,
+"start": 69.812,
+"text": "\"In October 1966 the Department of Defense revised the entrance standards for military service and began accepting men who would have been disqualified in the past because of failure to meet the mental standards and for physical defects which are easily correctable.\"",
+"words": [
+177,
+218
+],
+"end": 88.932,
+"length": 19.12
+},
+{
+"beat": 19,
+"sec": 2,
+"start": 88.932,
+"text": "The report called them \"New Standards\" men.",
+"words": [
+219,
+225
+],
+"end": 91.932,
+"length": 3.0
+},
+{
+"beat": 20,
+"sec": 2,
+"start": 91.932,
+"text": "So will we. The problem it was meant to solve was big.",
+"words": [
+226,
+237
+],
+"end": 95.852,
+"length": 3.92
+},
+{
+"beat": 21,
+"sec": 2,
+"start": 95.852,
+"text": "In the Pentagon's words, \"more than one-third of the men reaching military age each year were declared unfit for service.\"",
+"words": [
+238,
+257
+],
+"end": 104.492,
+"length": 8.64
+},
+{
+"beat": 22,
+"sec": 2,
+"start": 104.492,
+"text": "Of the six hundred thousand rejected every year, half failed the mental standards: the written tests and the schooling rules.",
+"words": [
+258,
+277
+],
+"end": 112.972,
+"length": 8.48
+},
+{
+"beat": 23,
+"sec": 2,
+"start": 112.972,
+"text": "The program was announced by Secretary of Defense Robert McNamara,",
+"words": [
+278,
+287
+],
+"end": 117.072,
+"length": 4.1
+},
+{
+"beat": 24,
+"sec": 2,
+"start": 117.072,
+"text": "in a speech to the Veterans of Foreign Wars on the twenty-third of August, 1966.",
+"words": [
+288,
+302
+],
+"end": 124.172,
+"length": 7.1
+},
+{
+"beat": 25,
+"sec": 2,
+"start": 124.172,
+"text": "A later Defense Department study says it came out of two things at once:",
+"words": [
+303,
+316
+],
+"end": 129.292,
+"length": 5.12
+},
+{
+"beat": 26,
+"sec": 2,
+"start": 129.292,
+"text": "President Johnson's War on Poverty, and the growing need for men in Vietnam.",
+"words": [
+317,
+329
+],
+"end": 135.012,
+"length": 5.72
+},
+{
+"beat": 27,
+"sec": 2,
+"start": 135.012,
+"text": "A year earlier, McNamara had asked Congress for a smaller training program for low-scoring young men.",
+"words": [
+330,
+345
+],
+"end": 142.412,
+"length": 7.4
+},
+{
+"beat": 28,
+"sec": 2,
+"start": 142.412,
+"text": "Congress turned it down. Project One Hundred Thousand took its place.",
+"words": [
+346,
+356
+],
+"end": 146.992,
+"length": 4.58
+},
+{
+"beat": 29,
+"sec": 2,
+"start": 146.992,
+"text": "President Johnson put it this way to Congress in March of 1967:",
+"words": [
+357,
+368
+],
+"end": 152.872,
+"length": 5.88
+},
+{
+"beat": 30,
+"sec": 2,
+"start": 152.872,
+"text": "\"The Nation can never again afford to deny to men who can effectively serve their Country the obligation,",
+"words": [
+369,
+386
+],
+"end": 159.472,
+"length": 6.6
+},
+{
+"beat": 31,
+"sec": 2,
+"start": 159.472,
+"text": "and the right, to share in a basic responsibility of citizenship.\"",
+"words": [
+387,
+397
+],
+"end": 165.292,
+"length": 5.82
+},
+{
+"beat": 32,
+"sec": 2,
+"start": 165.292,
+"text": "The name came from the goal. Forty thousand men in the first year, and about a hundred thousand a year after that.",
+"words": [
+398,
+419
+],
+"end": 172.432,
+"length": 7.14
+},
+{
+"beat": 33,
+"sec": 2,
+"start": 172.432,
+"text": "In three years the goal was two hundred and thirty-five thousand.",
+"words": [
+420,
+430
+],
+"end": 175.812,
+"length": 3.38
+},
+{
+"beat": 34,
+"sec": 2,
+"start": 175.812,
+"text": "The Pentagon took two hundred and forty-six thousand.",
+"words": [
+431,
+438
+],
+"end": 180.686,
+"length": 4.87
+},
+{
+"beat": 35,
+"sec": 3,
+"start": 180.686,
+"text": "It promised two things. That \"performance standards have not been lowered.\"",
+"words": [
+439,
+449
+],
+"end": 185.666,
+"length": 4.98
+},
+{
+"beat": 36,
+"sec": 3,
+"start": 185.666,
+"text": "These men had to pass the same courses and earn the same promotions as everyone else.",
+"words": [
+450,
+465
+],
+"end": 190.726,
+"length": 5.06
+},
+{
+"beat": 37,
+"sec": 3,
+"start": 190.726,
+"text": "And that they \"are not singled out or stigmatized in any manner.\"",
+"words": [
+466,
+477
+],
+"end": 195.306,
+"length": 4.58
+},
+{
+"beat": 38,
+"sec": 3,
+"start": 195.306,
+"text": "The Pentagon also kept a data file on them, to follow how they did.",
+"words": [
+478,
+491
+],
+"end": 200.026,
+"length": 4.72
+},
+{
+"beat": 39,
+"sec": 3,
+"start": 200.026,
+"text": "That file is why we can check the legends today.",
+"words": [
+492,
+501
+],
+"end": 203.366,
+"length": 3.34
+},
+{
+"beat": 40,
+"sec": 3,
+"start": 203.366,
+"text": "Not all of them were low scorers.",
+"words": [
+502,
+508
+],
+"end": 205.506,
+"length": 2.14
+},
+{
+"beat": 41,
+"sec": 3,
+"start": 205.506,
+"text": "Nineteen thousand came in under a second door, for men with physical problems that could be fixed.",
+"words": [
+509,
+525
+],
+"end": 212.726,
+"length": 7.22
+},
+{
+"beat": 42,
+"sec": 3,
+"start": 212.726,
+"text": "Most were weight cases, men the report called \"grossly overweight or seriously underweight.\"",
+"words": [
+526,
+538
+],
+"end": 219.806,
+"length": 7.08
+},
+{
+"beat": 43,
+"sec": 3,
+"start": 219.806,
+"text": "Some needed surgery. All of them were volunteers.",
+"words": [
+539,
+546
+],
+"end": 224.266,
+"length": 4.46
+},
+{
+"beat": 44,
+"sec": 3,
+"start": 224.266,
+"text": "The Pentagon said of them that they \"are becoming effective soldiers and have a brighter future as a result of the rigorous physical conditioning and controlled diet they receive in service.\"",
+"words": [
+547,
+577
+],
+"end": 235.546,
+"length": 11.28
+},
+{
+"beat": 45,
+"sec": 3,
+"start": 235.546,
+"text": "And the report called their record \"very comparable to those of a cross section of servicemen.\"",
+"words": [
+578,
+593
+],
+"end": 242.386,
+"length": 6.84
+},
+{
+"beat": 46,
+"sec": 3,
+"start": 242.386,
+"text": "So the rest of this video is about the other ninety-two percent: the men who came in because the bar on the test was lowered.",
+"words": [
+594,
+618
+],
+"end": 250.186,
+"length": 7.8
+},
+{
+"beat": 47,
+"sec": 3,
+"start": 250.186,
+"text": "Who were they? Their average age was twenty, the same as everyone else's.",
+"words": [
+619,
+631
+],
+"end": 255.166,
+"length": 4.98
+},
+{
+"beat": 48,
+"sec": 3,
+"start": 255.166,
+"text": "Forty-one percent were not white, against nine percent of other recruits.",
+"words": [
+632,
+642
+],
+"end": 259.426,
+"length": 4.26
+},
+{
+"beat": 49,
+"sec": 3,
+"start": 259.426,
+"text": "And almost half came from the South, against just over a quarter of other recruits.",
+"words": [
+643,
+657
+],
+"end": 265.526,
+"length": 6.1
+},
+{
+"beat": 50,
+"sec": 3,
+"start": 265.526,
+"text": "One note on what you're seeing. The men in this video are Army recruits of the time, filmed by the Army in 1967.",
+"words": [
+658,
+680
+],
+"end": 273.646,
+"length": 8.12
+},
+{
+"beat": 51,
+"sec": 3,
+"start": 273.646,
+"text": "The films don't say whether any of them were New Standards men.",
+"words": [
+681,
+692
+],
+"end": 277.366,
+"length": 3.72
+},
+{
+"beat": 52,
+"sec": 3,
+"start": 277.366,
+"text": "So, the first legend.",
+"words": [
+693,
+696
+],
+"end": 280.602,
+"length": 3.24
+},
+{
+"beat": 53,
+"sec": 4,
+"start": 280.602,
+"text": "That's the claim you'll still hear.",
+"words": [
+697,
+702
+],
+"end": 283.582,
+"length": 2.98
+},
+{
+"beat": 54,
+"sec": 4,
+"start": 283.582,
+"text": "The Pentagon's own report answered it directly, in the language of its time.",
+"words": [
+703,
+715
+],
+"end": 289.002,
+"length": 5.42
+},
+{
+"beat": 55,
+"sec": 4,
+"start": 289.002,
+"text": "\"New Standards men are not 'mentally retarded' as the term is generally used in the educational and psychological professions.\"",
+"words": [
+716,
+734
+],
+"end": 298.022,
+"length": 9.02
+},
+{
+"beat": 56,
+"sec": 4,
+"start": 298.022,
+"text": "Here's where the bar actually sat.",
+"words": [
+735,
+740
+],
+"end": 300.502,
+"length": 2.48
+},
+{
+"beat": 57,
+"sec": 4,
+"start": 300.502,
+"text": "The military's entrance exam was the Armed Forces Qualification Test.",
+"words": [
+741,
+750
+],
+"end": 304.762,
+"length": 4.26
+},
+{
+"beat": 58,
+"sec": 4,
+"start": 304.762,
+"text": "Under the new standards,",
+"words": [
+751,
+754
+],
+"end": 307.562,
+"length": 2.8
+},
+{
+"beat": 59,
+"sec": 4,
+"start": 307.562,
+"text": "the Pentagon accepted volunteers and draftees who scored as low as the tenth percentile.",
+"words": [
+755,
+768
+],
+"end": 313.882,
+"length": 6.32
+},
+{
+"beat": 60,
+"sec": 4,
+"start": 313.882,
+"text": "A man without a high school diploma who scored below the thirtieth percentile also had to pass extra aptitude tests.",
+"words": [
+769,
+788
+],
+"end": 322.562,
+"length": 8.68
+},
+{
+"beat": 61,
+"sec": 4,
+"start": 322.562,
+"text": "\"Mental standards were lowered,\" the report says, \"not eliminated.\"",
+"words": [
+789,
+797
+],
+"end": 327.482,
+"length": 4.92
+},
+{
+"beat": 62,
+"sec": 4,
+"start": 327.482,
+"text": "About one young man in ten was still turned away for mental reasons.",
+"words": [
+798,
+810
+],
+"end": 331.562,
+"length": 4.08
+},
+{
+"beat": 63,
+"sec": 4,
+"start": 331.562,
+"text": "That was about two hundred thousand men in every year group.",
+"words": [
+811,
+821
+],
+"end": 335.902,
+"length": 4.34
+},
+{
+"beat": 64,
+"sec": 4,
+"start": 335.902,
+"text": "The report also made a point that the legend forgets.",
+"words": [
+822,
+831
+],
+"end": 339.802,
+"length": 3.9
+},
+{
+"beat": 65,
+"sec": 4,
+"start": 339.802,
+"text": "The new standards were \"considerably higher than they were in World War II,\" and slightly higher than the ones used from 1951 to 1958.",
+"words": [
+832,
+855
+],
+"end": 350.042,
+"length": 10.24
+},
+{
+"beat": 66,
+"sec": 4,
+"start": 350.042,
+"text": "The military had taken men like these before, and trained them.",
+"words": [
+856,
+866
+],
+"end": 354.142,
+"length": 4.1
+},
+{
+"beat": 67,
+"sec": 4,
+"start": 354.142,
+"text": "So who came in? The middle New Standards man scored at about the fourteenth percentile.",
+"words": [
+867,
+881
+],
+"end": 359.422,
+"length": 5.28
+},
+{
+"beat": 68,
+"sec": 4,
+"start": 359.422,
+"text": "The middle man among everyone else scored at about the fifty-seventh.",
+"words": [
+882,
+892
+],
+"end": 364.482,
+"length": 5.06
+},
+{
+"beat": 69,
+"sec": 4,
+"start": 364.482,
+"text": "Reading was the real gap. The typical New Standards man read at a sixth-grade level.",
+"words": [
+893,
+907
+],
+"end": 370.662,
+"length": 6.18
+},
+{
+"beat": 70,
+"sec": 4,
+"start": 370.662,
+"text": "The typical other recruit read at almost an eleventh-grade level.",
+"words": [
+908,
+917
+],
+"end": 374.982,
+"length": 4.32
+},
+{
+"beat": 71,
+"sec": 4,
+"start": 374.982,
+"text": "Thirteen percent of the New Standards men read below the fourth grade.",
+"words": [
+918,
+929
+],
+"end": 379.722,
+"length": 4.74
+},
+{
+"beat": 72,
+"sec": 4,
+"start": 379.722,
+"text": "Among other recruits, one percent.",
+"words": [
+930,
+934
+],
+"end": 382.362,
+"length": 2.64
+},
+{
+"beat": 73,
+"sec": 4,
+"start": 382.362,
+"text": "Fewer than half had finished high school.",
+"words": [
+935,
+941
+],
+"end": 384.722,
+"length": 2.36
+},
+{
+"beat": 74,
+"sec": 4,
+"start": 384.722,
+"text": "Almost half had failed or repeated a grade somewhere along the way.",
+"words": [
+942,
+953
+],
+"end": 390.142,
+"length": 5.42
+},
+{
+"beat": 75,
+"sec": 4,
+"start": 390.142,
+"text": "The Army ran reading classes for them, about ten thousand men a year.",
+"words": [
+954,
+966
+],
+"end": 395.302,
+"length": 5.16
+},
+{
+"beat": 76,
+"sec": 4,
+"start": 395.302,
+"text": "Most of the men in those classes came in at the bottom of the fourth-grade level and left at about the sixth.",
+"words": [
+967,
+988
+],
+"end": 401.402,
+"length": 6.1
+},
+{
+"beat": 77,
+"sec": 4,
+"start": 401.402,
+"text": "So the legend overstates it.",
+"words": [
+989,
+993
+],
+"end": 403.582,
+"length": 2.18
+},
+{
+"beat": 78,
+"sec": 4,
+"start": 403.582,
+"text": "By the Pentagon's own account, these were not men the professionals of the time would have called disabled.",
+"words": [
+994,
+1011
+],
+"end": 409.922,
+"length": 6.34
+},
+{
+"beat": 79,
+"sec": 4,
+"start": 409.922,
+"text": "But many of them could barely read the manuals they were handed.",
+"words": [
+1012,
+1023
+],
+"end": 415.11,
+"length": 5.19
+},
+{
+"beat": 80,
+"sec": 5,
+"start": 415.11,
+"text": "This one is simply wrong.",
+"words": [
+1024,
+1028
+],
+"end": 417.79,
+"length": 2.68
+},
+{
+"beat": 81,
+"sec": 5,
+"start": 417.79,
+"text": "Fifty-three percent of the New Standards men were volunteers.",
+"words": [
+1029,
+1037
+],
+"end": 422.15,
+"length": 4.36
+},
+{
+"beat": 82,
+"sec": 5,
+"start": 422.15,
+"text": "One hundred and thirty thousand of them signed up, sixty-three thousand of them for the Army and the Marine Corps.",
+"words": [
+1038,
+1057
+],
+"end": 429.49,
+"length": 7.34
+},
+{
+"beat": 83,
+"sec": 5,
+"start": 429.49,
+"text": "The Pentagon said those extra volunteers meant lower draft calls for everyone else.",
+"words": [
+1058,
+1070
+],
+"end": 435.11,
+"length": 5.62
+},
+{
+"beat": 84,
+"sec": 5,
+"start": 435.11,
+"text": "But the draft was part of it, too.",
+"words": [
+1071,
+1078
+],
+"end": 437.19,
+"length": 2.08
+},
+{
+"beat": 85,
+"sec": 5,
+"start": 437.19,
+"text": "In the program's first twenty-two months,",
+"words": [
+1079,
+1084
+],
+"end": 440.55,
+"length": 3.36
+},
+{
+"beat": 86,
+"sec": 5,
+"start": 440.55,
+"text": "the Army took in sixty-five thousand six hundred New Standards men through the draft.",
+"words": [
+1085,
+1098
+],
+"end": 446.83,
+"length": 6.28
+},
+{
+"beat": 87,
+"sec": 5,
+"start": 446.83,
+"text": "Twenty-six thousand six hundred of them had earlier been put in the draft's One-Y class.",
+"words": [
+1099,
+1113
+],
+"end": 453.11,
+"length": 6.28
+},
+{
+"beat": 88,
+"sec": 5,
+"start": 453.11,
+"text": "Those were men, in the Pentagon's words,",
+"words": [
+1114,
+1120
+],
+"end": 456.01,
+"length": 2.9
+},
+{
+"beat": 89,
+"sec": 5,
+"start": 456.01,
+"text": "\"whom the Services would accept during times of war or national emergency declared by Congress.\"",
+"words": [
+1121,
+1135
+],
+"end": 463.07,
+"length": 7.06
+},
+{
+"beat": 90,
+"sec": 5,
+"start": 463.07,
+"text": "Under the new standards, they could be drafted now.",
+"words": [
+1136,
+1144
+],
+"end": 466.07,
+"length": 3.0
+},
+{
+"beat": 91,
+"sec": 5,
+"start": 466.07,
+"text": "The other services worked differently.",
+"words": [
+1145,
+1149
+],
+"end": 469.33,
+"length": 3.26
+},
+{
+"beat": 92,
+"sec": 5,
+"start": 469.33,
+"text": "In those same months, every New Standards man in the Navy and the Air Force was a volunteer.",
+"words": [
+1150,
+1167
+],
+"end": 475.27,
+"length": 5.94
+},
+{
+"beat": 93,
+"sec": 5,
+"start": 475.27,
+"text": "The Marine Corps took fewer than five hundred through the draft.",
+"words": [
+1168,
+1178
+],
+"end": 479.11,
+"length": 3.84
+},
+{
+"beat": 94,
+"sec": 5,
+"start": 479.11,
+"text": "So the Navy and Air Force men had chosen to go.",
+"words": [
+1179,
+1189
+],
+"end": 482.53,
+"length": 3.42
+},
+{
+"beat": 95,
+"sec": 5,
+"start": 482.53,
+"text": "In the Army, about three in four had been drafted.",
+"words": [
+1190,
+1199
+],
+"end": 486.33,
+"length": 3.8
+},
+{
+"beat": 96,
+"sec": 5,
+"start": 486.33,
+"text": "The Pentagon saw that as a feature, not a flaw.",
+"words": [
+1200,
+1209
+],
+"end": 489.69,
+"length": 3.36
+},
+{
+"beat": 97,
+"sec": 5,
+"start": 489.69,
+"text": "The first of its three stated reasons for the program was \"to broaden the opportunities for enlistment and equalize the obligations for military service.\"",
+"words": [
+1210,
+1233
+],
+"end": 500.01,
+"length": 10.32
+},
+{
+"beat": 98,
+"sec": 5,
+"start": 500.01,
+"text": "By 1969, the report said,",
+"words": [
+1234,
+1238
+],
+"end": 502.97,
+"length": 2.96
+},
+{
+"beat": 99,
+"sec": 5,
+"start": 502.97,
+"text": "the new standards were \"resulting in a more equitable sharing of the opportunities and obligations for military service among the Nation's youth.\"",
+"words": [
+1239,
+1260
+],
+"end": 512.07,
+"length": 9.1
+},
+{
+"beat": 100,
+"sec": 5,
+"start": 512.07,
+"text": "Put plainly: young men who had been exempt because of a low test score could now be called up like anyone else.",
+"words": [
+1261,
+1282
+],
+"end": 519.29,
+"length": 7.22
+},
+{
+"beat": 101,
+"sec": 5,
+"start": 519.29,
+"text": "Twenty years later, when researchers asked a sample of these men how they came in, about half said they were drafted.",
+"words": [
+1283,
+1303
+],
+"end": 528.057,
+"length": 8.77
+},
+{
+"beat": 102,
+"sec": 6,
+"start": 528.057,
+"text": "The record says this one is half true.",
+"words": [
+1304,
+1311
+],
+"end": 531.257,
+"length": 3.2
+},
+{
+"beat": 103,
+"sec": 6,
+"start": 531.257,
+"text": "Across all the services, thirty-seven percent of the New Standards men were put into combat skills.",
+"words": [
+1312,
+1327
+],
+"end": 538.277,
+"length": 7.02
+},
+{
+"beat": 104,
+"sec": 6,
+"start": 538.277,
+"text": "For the other men, it was twenty-three percent.",
+"words": [
+1328,
+1335
+],
+"end": 541.497,
+"length": 3.22
+},
+{
+"beat": 105,
+"sec": 6,
+"start": 541.497,
+"text": "So a New Standards man was more likely to end up in a combat job.",
+"words": [
+1336,
+1350
+],
+"end": 546.517,
+"length": 5.02
+},
+{
+"beat": 106,
+"sec": 6,
+"start": 546.517,
+"text": "In the Army, forty-one percent of them went into the infantry, gun crews,",
+"words": [
+1351,
+1363
+],
+"end": 551.177,
+"length": 4.66
+},
+{
+"beat": 107,
+"sec": 6,
+"start": 551.177,
+"text": "and related skills, against thirty-one percent of other soldiers.",
+"words": [
+1364,
+1372
+],
+"end": 555.237,
+"length": 4.06
+},
+{
+"beat": 108,
+"sec": 6,
+"start": 555.237,
+"text": "In the Marine Corps, fifty-six percent went into combat skills.",
+"words": [
+1373,
+1382
+],
+"end": 560.557,
+"length": 5.32
+},
+{
+"beat": 109,
+"sec": 6,
+"start": 560.557,
+"text": "In the Air Force, none.",
+"words": [
+1383,
+1387
+],
+"end": 562.897,
+"length": 2.34
+},
+{
+"beat": 110,
+"sec": 6,
+"start": 562.897,
+"text": "The report shows why. New Standards men did well in courses that stressed practical work.",
+"words": [
+1388,
+1402
+],
+"end": 569.637,
+"length": 6.74
+},
+{
+"beat": 111,
+"sec": 6,
+"start": 569.637,
+"text": "In the report's words, they had \"very low attrition in combat courses and in the simpler technical skills,\" like cook,",
+"words": [
+1403,
+1422
+],
+"end": 578.017,
+"length": 8.38
+},
+{
+"beat": 112,
+"sec": 6,
+"start": 578.017,
+"text": "driver, supply clerk, and auto mechanic.",
+"words": [
+1423,
+1428
+],
+"end": 580.557,
+"length": 2.54
+},
+{
+"beat": 113,
+"sec": 6,
+"start": 580.557,
+"text": "And they had \"a high failure rate in complex courses, such as electronics maintenance.\"",
+"words": [
+1429,
+1442
+],
+"end": 587.097,
+"length": 6.54
+},
+{
+"beat": 114,
+"sec": 6,
+"start": 587.097,
+"text": "Only one New Standards man in seventy became an electronics repairman.",
+"words": [
+1443,
+1453
+],
+"end": 592.557,
+"length": 5.46
+},
+{
+"beat": 115,
+"sec": 6,
+"start": 592.557,
+"text": "Among other men, it was one in thirteen.",
+"words": [
+1454,
+1461
+],
+"end": 595.597,
+"length": 3.04
+},
+{
+"beat": 116,
+"sec": 6,
+"start": 595.597,
+"text": "So they were assigned mostly to the jobs they were likely to pass, and many of those jobs were in combat.",
+"words": [
+1462,
+1482
+],
+"end": 602.877,
+"length": 7.28
+},
+{
+"beat": 117,
+"sec": 6,
+"start": 602.877,
+"text": "But \"all\" is wrong. Sixty-three percent of them were not in combat skills.",
+"words": [
+1483,
+1495
+],
+"end": 608.817,
+"length": 5.94
+},
+{
+"beat": 118,
+"sec": 6,
+"start": 608.817,
+"text": "The report's list of their most common jobs reads:",
+"words": [
+1496,
+1504
+],
+"end": 612.197,
+"length": 3.38
+},
+{
+"beat": 119,
+"sec": 6,
+"start": 612.197,
+"text": "infantry and artillery, food service, supply, administration,",
+"words": [
+1505,
+1511
+],
+"end": 618.257,
+"length": 6.06
+},
+{
+"beat": 120,
+"sec": 6,
+"start": 618.257,
+"text": "equipment repair, wire communications, seamanship, combat engineering, and military police.",
+"words": [
+1512,
+1521
+],
+"end": 625.817,
+"length": 7.56
+},
+{
+"beat": 121,
+"sec": 6,
+"start": 625.817,
+"text": "The Pentagon called most of those \"soft-skill\" jobs, and argued they would pay off later.",
+"words": [
+1522,
+1536
+],
+"end": 631.917,
+"length": 6.1
+},
+{
+"beat": 122,
+"sec": 6,
+"start": 631.917,
+"text": "In its words, these men could become \"automotive mechanics, construction workers, telephone lineman,",
+"words": [
+1537,
+1549
+],
+"end": 639.417,
+"length": 7.5
+},
+{
+"beat": 123,
+"sec": 6,
+"start": 639.417,
+"text": "truck drivers, policemen, cooks, and skilled workers in many other civilian occupations.\"",
+"words": [
+1550,
+1561
+],
+"end": 646.377,
+"length": 6.96
+},
+{
+"beat": 124,
+"sec": 6,
+"start": 646.377,
+"text": "Hold on to that promise. We'll check it.",
+"words": [
+1562,
+1569
+],
+"end": 650.211,
+"length": 3.83
+},
+{
+"beat": 125,
+"sec": 7,
+"start": 650.211,
+"text": "Here the record is the most detailed, and the answer is: they did worse, but not by as much as the legend says.",
+"words": [
+1570,
+1592
+],
+"end": 658.751,
+"length": 8.54
+},
+{
+"beat": 126,
+"sec": 7,
+"start": 658.751,
+"text": "Start with basic training. Ninety-four and a half percent of New Standards men graduated.",
+"words": [
+1593,
+1606
+],
+"end": 665.091,
+"length": 6.34
+},
+{
+"beat": 127,
+"sec": 7,
+"start": 665.091,
+"text": "For other men, ninety-seven and a half.",
+"words": [
+1607,
+1613
+],
+"end": 668.011,
+"length": 2.92
+},
+{
+"beat": 128,
+"sec": 7,
+"start": 668.011,
+"text": "The Marine Corps was hardest, at about eighty-nine percent.",
+"words": [
+1614,
+1622
+],
+"end": 672.451,
+"length": 4.44
+},
+{
+"beat": 129,
+"sec": 7,
+"start": 672.451,
+"text": "And the rate dropped as the program went on, from ninety-six percent in the first year to under ninety-three in the third.",
+"words": [
+1623,
+1644
+],
+"end": 680.431,
+"length": 7.98
+},
+{
+"beat": 130,
+"sec": 7,
+"start": 680.431,
+"text": "In skill training, ten percent of them dropped out of their courses.",
+"words": [
+1645,
+1656
+],
+"end": 685.211,
+"length": 4.78
+},
+{
+"beat": 131,
+"sec": 7,
+"start": 685.211,
+"text": "For other men in the same courses, four percent.",
+"words": [
+1657,
+1665
+],
+"end": 689.071,
+"length": 3.86
+},
+{
+"beat": 132,
+"sec": 7,
+"start": 689.071,
+"text": "After about two years of service, fifty-five percent had made it to the rank of E-four or E-five.",
+"words": [
+1666,
+1683
+],
+"end": 696.711,
+"length": 7.64
+},
+{
+"beat": 133,
+"sec": 7,
+"start": 696.711,
+"text": "For other men, sixty-five percent.",
+"words": [
+1684,
+1688
+],
+"end": 699.671,
+"length": 2.96
+},
+{
+"beat": 134,
+"sec": 7,
+"start": 699.671,
+"text": "In the Army, it was seventy-three percent against eighty-five.",
+"words": [
+1689,
+1697
+],
+"end": 704.791,
+"length": 5.12
+},
+{
+"beat": 135,
+"sec": 7,
+"start": 704.791,
+"text": "The Navy was the outlier.",
+"words": [
+1698,
+1702
+],
+"end": 707.631,
+"length": 2.84
+},
+{
+"beat": 136,
+"sec": 7,
+"start": 707.631,
+"text": "Only six percent of its New Standards men had made E-four or E-five, against fifty-four percent of other sailors.",
+"words": [
+1703,
+1721
+],
+"end": 716.071,
+"length": 8.44
+},
+{
+"beat": 137,
+"sec": 7,
+"start": 716.071,
+"text": "The report gave two reasons.",
+"words": [
+1722,
+1726
+],
+"end": 718.291,
+"length": 2.22
+},
+{
+"beat": 138,
+"sec": 7,
+"start": 718.291,
+"text": "Most Navy New Standards men learned their jobs at sea, on the job,",
+"words": [
+1727,
+1739
+],
+"end": 723.031,
+"length": 4.74
+},
+{
+"beat": 139,
+"sec": 7,
+"start": 723.031,
+"text": "instead of in a school, so they took longer to qualify.",
+"words": [
+1740,
+1750
+],
+"end": 726.411,
+"length": 3.38
+},
+{
+"beat": 140,
+"sec": 7,
+"start": 726.411,
+"text": "And to advance, a sailor had to pass written exams taken Navy-wide.",
+"words": [
+1751,
+1762
+],
+"end": 732.731,
+"length": 6.32
+},
+{
+"beat": 141,
+"sec": 7,
+"start": 732.731,
+"text": "Their supervisors rated about nine in ten of them good or excellent.",
+"words": [
+1763,
+1774
+],
+"end": 737.171,
+"length": 4.44
+},
+{
+"beat": 142,
+"sec": 7,
+"start": 737.171,
+"text": "But the report itself warned against trusting that: \"many supervisors are lenient in rating their subordinates.",
+"words": [
+1775,
+1790
+],
+"end": 744.911,
+"length": 7.74
+},
+{
+"beat": 143,
+"sec": 7,
+"start": 744.911,
+"text": "The gap between the job performance of New Standards men and Control Group men is probably greater than is reflected in the above ratings.\"",
+"words": [
+1791,
+1814
+],
+"end": 754.211,
+"length": 9.3
+},
+{
+"beat": 144,
+"sec": 7,
+"start": 754.211,
+"text": "Discipline was where the gap showed.",
+"words": [
+1815,
+1820
+],
+"end": 756.051,
+"length": 1.84
+},
+{
+"beat": 145,
+"sec": 7,
+"start": 756.051,
+"text": "In about two years, thirteen percent received non-judicial punishment, against eight percent of other men.",
+"words": [
+1821,
+1835
+],
+"end": 764.571,
+"length": 8.52
+},
+{
+"beat": 146,
+"sec": 7,
+"start": 764.571,
+"text": "Three percent were court-martialed, against just over one percent.",
+"words": [
+1836,
+1844
+],
+"end": 768.411,
+"length": 3.84
+},
+{
+"beat": 147,
+"sec": 7,
+"start": 768.411,
+"text": "The report added one finding worth hearing:",
+"words": [
+1845,
+1851
+],
+"end": 771.551,
+"length": 3.14
+},
+{
+"beat": 148,
+"sec": 7,
+"start": 771.551,
+"text": "a high school diploma predicted a man's discipline record better than his test score did.",
+"words": [
+1852,
+1866
+],
+"end": 776.511,
+"length": 4.96
+},
+{
+"beat": 149,
+"sec": 7,
+"start": 776.511,
+"text": "And they left the service early more often.",
+"words": [
+1867,
+1874
+],
+"end": 779.591,
+"length": 3.08
+},
+{
+"beat": 150,
+"sec": 7,
+"start": 779.591,
+"text": "About twelve percent were gone within two years, against seven percent of other men.",
+"words": [
+1875,
+1888
+],
+"end": 784.671,
+"length": 5.08
+},
+{
+"beat": 151,
+"sec": 7,
+"start": 784.671,
+"text": "One detail in that table stands out:",
+"words": [
+1889,
+1895
+],
+"end": 787.991,
+"length": 3.32
+},
+{
+"beat": 152,
+"sec": 7,
+"start": 787.991,
+"text": "Black New Standards men left early less often than white New Standards men, nine percent against fourteen.",
+"words": [
+1896,
+1912
+],
+"end": 795.551,
+"length": 7.56
+},
+{
+"beat": 153,
+"sec": 7,
+"start": 795.551,
+"text": "That held in every service.",
+"words": [
+1913,
+1917
+],
+"end": 797.791,
+"length": 2.24
+},
+{
+"beat": 154,
+"sec": 7,
+"start": 797.791,
+"text": "Few stayed on. Only six percent of the Army's New Standards men signed up for another tour.",
+"words": [
+1918,
+1934
+],
+"end": 804.351,
+"length": 6.56
+},
+{
+"beat": 155,
+"sec": 7,
+"start": 804.351,
+"text": "Two-thirds of them couldn't have re-enlisted even if they'd wanted to,",
+"words": [
+1935,
+1945
+],
+"end": 808.491,
+"length": 4.14
+},
+{
+"beat": 156,
+"sec": 7,
+"start": 808.491,
+"text": "because the Army's re-enlistment rules required passing three aptitude tests.",
+"words": [
+1946,
+1955
+],
+"end": 812.891,
+"length": 4.4
+},
+{
+"beat": 157,
+"sec": 7,
+"start": 812.891,
+"text": "The Pentagon's own verdict was blunt.",
+"words": [
+1956,
+1961
+],
+"end": 816.631,
+"length": 3.74
+},
+{
+"beat": 158,
+"sec": 7,
+"start": 816.631,
+"text": "\"The men brought in under reduced mental standards do not perform as well as a cross section of men with higher test scores and educational abilities.",
+"words": [
+1962,
+1987
+],
+"end": 825.971,
+"length": 9.34
+},
+{
+"beat": 159,
+"sec": 7,
+"start": 825.971,
+"text": "This is true on all measures.\"",
+"words": [
+1988,
+1993
+],
+"end": 827.691,
+"length": 1.72
+},
+{
+"beat": 160,
+"sec": 7,
+"start": 827.691,
+"text": "And then: \"The differences are not large.\"",
+"words": [
+1994,
+2000
+],
+"end": 832.655,
+"length": 4.96
+},
+{
+"beat": 161,
+"sec": 8,
+"start": 832.655,
+"text": "This is the hardest legend, and the most important one to get right.",
+"words": [
+2001,
+2013
+],
+"end": 838.315,
+"length": 5.66
+},
+{
+"beat": 162,
+"sec": 8,
+"start": 838.315,
+"text": "The report counted every man lost from service, and why.",
+"words": [
+2014,
+2023
+],
+"end": 842.895,
+"length": 4.58
+},
+{
+"beat": 163,
+"sec": 8,
+"start": 842.895,
+"text": "Of the New Standards men who left early, forty-six percent went for poor performance or behavior,",
+"words": [
+2024,
+2039
+],
+"end": 850.235,
+"length": 7.34
+},
+{
+"beat": 164,
+"sec": 8,
+"start": 850.235,
+"text": "thirty-two percent for medical reasons, and eleven percent were lost to death.",
+"words": [
+2040,
+2051
+],
+"end": 855.675,
+"length": 5.44
+},
+{
+"beat": 165,
+"sec": 8,
+"start": 855.675,
+"text": "It gives one closer look.",
+"words": [
+2052,
+2056
+],
+"end": 857.315,
+"length": 1.64
+},
+{
+"beat": 166,
+"sec": 8,
+"start": 857.315,
+"text": "For the New Standards men who entered between July of 1967 and June of 1968,",
+"words": [
+2057,
+2071
+],
+"end": 864.815,
+"length": 7.5
+},
+{
+"beat": 167,
+"sec": 8,
+"start": 864.815,
+"text": "by the middle of 1969, one point one percent had died.",
+"words": [
+2072,
+2082
+],
+"end": 869.935,
+"length": 5.12
+},
+{
+"beat": 168,
+"sec": 8,
+"start": 869.935,
+"text": "In the Army, it was just under one percent.",
+"words": [
+2083,
+2091
+],
+"end": 872.875,
+"length": 2.94
+},
+{
+"beat": 169,
+"sec": 8,
+"start": 872.875,
+"text": "In the Marine Corps, three point seven percent.",
+"words": [
+2092,
+2099
+],
+"end": 876.475,
+"length": 3.6
+},
+{
+"beat": 170,
+"sec": 8,
+"start": 876.475,
+"text": "Remember that more than half of the Marine Corps' New Standards men had gone into combat skills.",
+"words": [
+2100,
+2116
+],
+"end": 882.535,
+"length": 6.06
+},
+{
+"beat": 171,
+"sec": 8,
+"start": 882.535,
+"text": "And the report adds a single line: \"The largest single cause of death is battlefield action.\"",
+"words": [
+2117,
+2132
+],
+"end": 889.135,
+"length": 6.6
+},
+{
+"beat": 172,
+"sec": 8,
+"start": 889.135,
+"text": "Behind those small percentages are men who did not come home.",
+"words": [
+2133,
+2143
+],
+"end": 892.715,
+"length": 3.58
+},
+{
+"beat": 173,
+"sec": 8,
+"start": 892.715,
+"text": "But here is the part the legend leaves out.",
+"words": [
+2144,
+2152
+],
+"end": 895.455,
+"length": 2.74
+},
+{
+"beat": 174,
+"sec": 8,
+"start": 895.455,
+"text": "The report gives no death rate for the other men.",
+"words": [
+2153,
+2162
+],
+"end": 898.535,
+"length": 3.08
+},
+{
+"beat": 175,
+"sec": 8,
+"start": 898.535,
+"text": "Without that number, this record cannot tell us whether New Standards men died at a higher rate than the men they served beside.",
+"words": [
+2163,
+2185
+],
+"end": 906.675,
+"length": 8.14
+},
+{
+"beat": 176,
+"sec": 8,
+"start": 906.675,
+"text": "That claim is repeated often.",
+"words": [
+2186,
+2190
+],
+"end": 908.435,
+"length": 1.76
+},
+{
+"beat": 177,
+"sec": 8,
+"start": 908.435,
+"text": "This report, on its own, can't confirm it or rule it out.",
+"words": [
+2191,
+2202
+],
+"end": 913.435,
+"length": 5.0
+},
+{
+"beat": 178,
+"sec": 8,
+"start": 913.435,
+"text": "We can add one more number. A Defense Department study in the late 1980s tracked down a sample of these men.",
+"words": [
+2203,
+2223
+],
+"end": 921.015,
+"length": 7.58
+},
+{
+"beat": 179,
+"sec": 8,
+"start": 921.015,
+"text": "Fifty-six percent of them had served some time in Vietnam, for an average of ten months.",
+"words": [
+2224,
+2239
+],
+"end": 926.975,
+"length": 5.96
+},
+{
+"beat": 180,
+"sec": 8,
+"start": 926.975,
+"text": "Whether a man went was unrelated to his race, his schooling, or his branch.",
+"words": [
+2240,
+2253
+],
+"end": 933.506,
+"length": 6.53
+},
+{
+"beat": 181,
+"sec": 9,
+"start": 933.506,
+"text": "This one isn't a legend from the veterans.",
+"words": [
+2254,
+2261
+],
+"end": 936.586,
+"length": 3.08
+},
+{
+"beat": 182,
+"sec": 9,
+"start": 936.586,
+"text": "It's the promise the Pentagon made.",
+"words": [
+2262,
+2267
+],
+"end": 939.266,
+"length": 2.68
+},
+{
+"beat": 183,
+"sec": 9,
+"start": 939.266,
+"text": "The second of the Pentagon's three stated reasons for the program was \"to use the training establishment of the Armed Forces to help these men become productive citizens when they return to civilian life.\"",
+"words": [
+2268,
+2301
+],
+"end": 951.506,
+"length": 12.24
+},
+{
+"beat": 184,
+"sec": 9,
+"start": 951.506,
+"text": "There was even a program called Project Transition, to give men job training before they left.",
+"words": [
+2302,
+2317
+],
+"end": 957.606,
+"length": 6.1
+},
+{
+"beat": 185,
+"sec": 9,
+"start": 957.606,
+"text": "In the Army, only six percent of the New Standards men leaving the service got it.",
+"words": [
+2318,
+2333
+],
+"end": 962.866,
+"length": 5.26
+},
+{
+"beat": 186,
+"sec": 9,
+"start": 962.866,
+"text": "One reason, the report says, was the \"early releases of Vietnam returnees.\"",
+"words": [
+2334,
+2345
+],
+"end": 969.166,
+"length": 6.3
+},
+{
+"beat": 187,
+"sec": 9,
+"start": 969.166,
+"text": "In 1969 the Pentagon wrote that it was \"too early to evaluate,\" and that it planned to compare these veterans with men who never served.",
+"words": [
+2346,
+2370
+],
+"end": 978.986,
+"length": 9.82
+},
+{
+"beat": 188,
+"sec": 9,
+"start": 978.986,
+"text": "That comparison finally came almost twenty years later.",
+"words": [
+2371,
+2378
+],
+"end": 982.806,
+"length": 3.82
+},
+{
+"beat": 189,
+"sec": 9,
+"start": 982.806,
+"text": "In 1986 and 1987,",
+"words": [
+2379,
+2382
+],
+"end": 986.926,
+"length": 4.12
+},
+{
+"beat": 190,
+"sec": 9,
+"start": 986.926,
+"text": "researchers working for the Defense Department found a sample of Project One Hundred Thousand veterans and compared them with men of the same ability,",
+"words": [
+2383,
+2406
+],
+"end": 997.206,
+"length": 10.28
+},
+{
+"beat": 191,
+"sec": 9,
+"start": 997.206,
+"text": "age, race, and schooling who had never served.",
+"words": [
+2407,
+2414
+],
+"end": 1001.386,
+"length": 4.18
+},
+{
+"beat": 192,
+"sec": 9,
+"start": 1001.386,
+"text": "By then, only four percent were still in uniform.",
+"words": [
+2415,
+2423
+],
+"end": 1004.826,
+"length": 3.44
+},
+{
+"beat": 193,
+"sec": 9,
+"start": 1004.826,
+"text": "On average they had served about two years.",
+"words": [
+2424,
+2431
+],
+"end": 1007.466,
+"length": 2.64
+},
+{
+"beat": 194,
+"sec": 9,
+"start": 1007.466,
+"text": "The veterans were not better off.",
+"words": [
+2432,
+2437
+],
+"end": 1010.166,
+"length": 2.7
+},
+{
+"beat": 195,
+"sec": 9,
+"start": 1010.166,
+"text": "They earned four to seven thousand dollars a year less.",
+"words": [
+2438,
+2447
+],
+"end": 1013.586,
+"length": 3.42
+},
+{
+"beat": 196,
+"sec": 9,
+"start": 1013.586,
+"text": "At the same age, they were more likely to be out of work.",
+"words": [
+2448,
+2460
+],
+"end": 1017.146,
+"length": 3.56
+},
+{
+"beat": 197,
+"sec": 9,
+"start": 1017.146,
+"text": "They had less schooling. And they were more likely to be divorced.",
+"words": [
+2461,
+2472
+],
+"end": 1021.546,
+"length": 4.4
+},
+{
+"beat": 198,
+"sec": 9,
+"start": 1021.546,
+"text": "The study's conclusion: \"Project 100,000 was less than successful in its stated goal\u2026 In virtually every comparison drawn between the veteran and nonveteran samples,",
+"words": [
+2473,
+2496
+],
+"end": 1032.046,
+"length": 10.5
+},
+{
+"beat": 199,
+"sec": 9,
+"start": 1032.046,
+"text": "the civilians fared equally well or better.\"",
+"words": [
+2497,
+2503
+],
+"end": 1036.278,
+"length": 4.23
+},
+{
+"beat": 200,
+"sec": 10,
+"start": 1036.278,
+"text": "But that same study asked the men themselves.",
+"words": [
+2504,
+2511
+],
+"end": 1039.918,
+"length": 3.64
+},
+{
+"beat": 201,
+"sec": 10,
+"start": 1039.918,
+"text": "Nearly half, forty-nine point eight percent, said the military had helped their careers.",
+"words": [
+2512,
+2524
+],
+"end": 1046.498,
+"length": 6.58
+},
+{
+"beat": 202,
+"sec": 10,
+"start": 1046.498,
+"text": "Fourteen percent said it had hurt.",
+"words": [
+2525,
+2530
+],
+"end": 1048.818,
+"length": 2.32
+},
+{
+"beat": 203,
+"sec": 10,
+"start": 1048.818,
+"text": "The rest said it made no difference.",
+"words": [
+2531,
+2537
+],
+"end": 1051.398,
+"length": 2.58
+},
+{
+"beat": 204,
+"sec": 10,
+"start": 1051.398,
+"text": "Black veterans were the most likely to say it helped: fifty-eight percent.",
+"words": [
+2538,
+2549
+],
+"end": 1055.818,
+"length": 4.42
+},
+{
+"beat": 205,
+"sec": 10,
+"start": 1055.818,
+"text": "Asked how it helped, the answers that came up most were maturity, training, and discipline.",
+"words": [
+2550,
+2564
+],
+"end": 1061.498,
+"length": 5.68
+},
+{
+"beat": 206,
+"sec": 10,
+"start": 1061.498,
+"text": "That is close to what the Pentagon had hoped for back in 1969,",
+"words": [
+2565,
+2577
+],
+"end": 1066.778,
+"length": 5.28
+},
+{
+"beat": 207,
+"sec": 10,
+"start": 1066.778,
+"text": "in a line that's easy to miss in its report:",
+"words": [
+2578,
+2587
+],
+"end": 1070.118,
+"length": 3.34
+},
+{
+"beat": 208,
+"sec": 10,
+"start": 1070.118,
+"text": "\"Perhaps even more important are the less tangible benefits of improved work habits and a new sense of confidence in their ability to be effective in the adult world of work.\"",
+"words": [
+2588,
+2618
+],
+"end": 1081.618,
+"length": 11.5
+},
+{
+"beat": 209,
+"sec": 10,
+"start": 1081.618,
+"text": "The paychecks didn't show it. Half of the men said they felt it.",
+"words": [
+2619,
+2631
+],
+"end": 1085.458,
+"length": 3.84
+},
+{
+"beat": 210,
+"sec": 10,
+"start": 1085.458,
+"text": "The program ended in 1971.",
+"words": [
+2632,
+2636
+],
+"end": 1088.858,
+"length": 3.4
+},
+{
+"beat": 211,
+"sec": 10,
+"start": 1088.858,
+"text": "By then, more than three hundred and twenty thousand men had come in under the lowered standards,",
+"words": [
+2637,
+2653
+],
+"end": 1094.158,
+"length": 5.3
+},
+{
+"beat": 212,
+"sec": 10,
+"start": 1094.158,
+"text": "and as the services needed fewer men, the Pentagon let it go.",
+"words": [
+2654,
+2665
+],
+"end": 1098.778,
+"length": 4.62
+},
+{
+"beat": 213,
+"sec": 10,
+"start": 1098.778,
+"text": "So here is the record, legend by legend.",
+"words": [
+2666,
+2673
+],
+"end": 1101.858,
+"length": 3.08
+},
+{
+"beat": 214,
+"sec": 10,
+"start": 1101.858,
+"text": "By the Pentagon's account, they were not mentally disabled, but many could barely read.",
+"words": [
+2674,
+2687
+],
+"end": 1107.678,
+"length": 5.82
+},
+{
+"beat": 215,
+"sec": 10,
+"start": 1107.678,
+"text": "They were not all drafted. Most of them volunteered.",
+"words": [
+2688,
+2696
+],
+"end": 1110.878,
+"length": 3.2
+},
+{
+"beat": 216,
+"sec": 10,
+"start": 1110.878,
+"text": "They were more likely than other men to land in combat jobs, but most did not.",
+"words": [
+2697,
+2712
+],
+"end": 1116.858,
+"length": 5.98
+},
+{
+"beat": 217,
+"sec": 10,
+"start": 1116.858,
+"text": "They did worse as soldiers, by margins the Pentagon called \"not large.\"",
+"words": [
+2713,
+2724
+],
+"end": 1123.338,
+"length": 6.48
+},
+{
+"beat": 218,
+"sec": 10,
+"start": 1123.338,
+"text": "Whether they died at a higher rate, this record can't tell us.",
+"words": [
+2725,
+2736
+],
+"end": 1127.058,
+"length": 3.72
+},
+{
+"beat": 219,
+"sec": 10,
+"start": 1127.058,
+"text": "And the better life the Pentagon promised them didn't show up in the numbers, even though half the men said it helped them.",
+"words": [
+2737,
+2759
+],
+"end": 1136.264,
+"length": 9.21
+},
+{
+"beat": 220,
+"sec": 11,
+"start": 1136.264,
+"text": "If you served in those years, you may have trained beside some of these men, or led them, or been one of them.",
+"words": [
+2760,
+2782
+],
+"end": 1143.864,
+"length": 7.6
+},
+{
+"beat": 221,
+"sec": 11,
+"start": 1143.864,
+"text": "The Pentagon's file has the numbers.",
+"words": [
+2783,
+2788
+],
+"end": 1146.204,
+"length": 2.34
+},
+{
+"beat": 222,
+"sec": 11,
+"start": 1146.204,
+"text": "It doesn't have what you saw. So tell us in the comments: did you serve with men who came in under Project One Hundred Thousand?",
+"words": [
+2789,
+2813
+],
+"end": 1154.524,
+"length": 8.32
+},
+{
+"beat": 223,
+"sec": 11,
+"start": 1154.524,
+"text": "What were they like, and what happened to them?",
+"words": [
+2814,
+2822
+],
+"end": 1157.124,
+"length": 2.6
+},
+{
+"beat": 224,
+"sec": 11,
+"start": 1157.124,
+"text": "And if the record we used got something wrong, tell us that too.",
+"words": [
+2823,
+2835
+],
+"end": 1161.964,
+"length": 4.84
+},
+{
+"beat": 225,
+"sec": 11,
+"start": 1161.964,
+"text": "We post corrections. This channel tells what service in the 1960s and the Vietnam years was really like, from the record.",
+"words": [
+2836,
+2856
+],
+"end": 1171.524,
+"length": 9.56
+},
+{
+"beat": 226,
+"sec": 11,
+"start": 1171.524,
+"text": "If that was your era, subscribe, and help us get it right.",
+"words": [
+2857,
+2868
+],
+"end": 1175.813,
+"length": 4.29
+}
+]

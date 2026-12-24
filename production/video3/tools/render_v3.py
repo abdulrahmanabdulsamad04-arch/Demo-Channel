@@ -1,0 +1,87 @@
+# Video 3: render every segment of the edit list (pictures only; the voiceover is laid under them at assembly).
+# Adapted from production/video2/tools/render_v2.py. The 1967 Army film is 4:3 SD: shown full height, over a blurred copy of itself.
+import json, subprocess, sys, os
+from multiprocessing import Pool
+S = '/tmp/claude-0/s/442011283251/scratchpad/v3/'; FILMS = S + 'films/'; OUT = S + 'edit/segs/'; os.makedirs(OUT, exist_ok=True)
+FPS = 30; SPEED = 0.9
+FILM = {'BCT': 'BCT_1967_640.mp4'}   # de-interlaced, soundtrack removed at download
+GRADE = "curves=r='0/0.03 0.5/0.535 1/0.99':g='0/0.015 0.5/0.505 1/0.975':b='0/0.0 0.5/0.465 1/0.93',eq=contrast=1.05:saturation=0.88,noise=alls=6:allf=t"
+ENC = ['-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', '30', '-an', '-threads', '2']
+
+def run(cmd):
+    p = subprocess.run(cmd, capture_output=True, text=True)
+    if p.returncode: raise SystemExit(' '.join(cmd)[:600] + '\n' + p.stderr[-1500:])
+
+def film_chain(idx, dur, tag, d0=0.0, d1=1.0):
+    src = f'[{idx}:v]setsar=1,setpts=PTS/{SPEED},fps=30'
+    return (f"{src},split=2[{tag}a][{tag}b];"
+            f"[{tag}a]scale=480:270:force_original_aspect_ratio=increase,crop=480:270,gblur=sigma=10,scale=1920:1080,eq=brightness=-0.24:saturation=0.45[{tag}bg];"
+            f"[{tag}b]scale=1512:1134:flags=lanczos,crop=1440:1080:x='72*({d0}+{d1 - d0}*t/{dur:.3f})':y=27,{GRADE}[{tag}fg];"
+            f"[{tag}bg][{tag}fg]overlay=(W-w)/2:0[{tag}]")
+
+def motion_clip(path, w, h, frames, z0, z1, out):
+    """Sub-pixel smooth push-in rendered in Python (bicubic), written as a near-lossless clip."""
+    import numpy as np
+    from PIL import Image
+    if os.path.exists(out): return out
+    zmax = max(z0, z1)
+    im0 = Image.open(path).convert('RGB'); sc = max(w / im0.width, h / im0.height) * zmax
+    im = im0.resize((max(1, round(im0.width * sc)), max(1, round(im0.height * sc))), Image.LANCZOS)
+    strip = None
+    if '/documents/' in path:   # keep the printed source line still, so the push-in never crops the citation
+        fb = 64 if '_zoom' in path else 44
+        o = im0.resize((w, h), Image.LANCZOS); strip = (o.crop((0, h - fb, w, h)), h - fb)
+    tmp = out + '.part.mp4'
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', '30', '-i', '-',
+                           '-c:v', 'libx264', '-preset', 'ultrafast', '-crf', '8', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
+    still = abs(z1 - z0) < 1e-9 and abs(z0 - 1) < 1e-9
+    for i in range(frames):
+        z = z0 + (z1 - z0) * i / max(1, frames - 1); a = zmax / z
+        cx, cy = im.width / 2, im.height / 2
+        fr = im.transform((w, h), Image.AFFINE, (a, 0, cx - a * w / 2, 0, a, cy - a * h / 2), resample=Image.BICUBIC)
+        if strip: fr.paste(strip[0], (0, strip[1]))
+        pr.stdin.write(fr.tobytes())
+    pr.stdin.close(); pr.wait()
+    if pr.returncode: raise SystemExit('motion clip failed ' + out)
+    os.replace(tmp, out); return out
+
+def render(job):
+    s, prev_ov = job
+    sid = s['id']; frames = s['frames']; dur = frames / FPS; b = s['base']; out = OUT + f'S{sid}.mp4'
+    if os.path.exists(out): return sid
+    inputs = []; fc = []
+    def nidx(): return sum(1 for x in inputs if x == '-i') - 1
+    if b['kind'] == 'film':
+        inputs.extend(['-ss', f"{b['t']:.3f}", '-t', f'{dur * SPEED + 1.0:.3f}', '-i', FILMS + FILM[b['film']]])
+        fc.append(film_chain(nidx(), dur, 'base'))
+    elif b['kind'] == 'endfilm':
+        inputs.extend(['-ss', f"{b['t']:.3f}", '-t', f'{dur * SPEED + 1.0:.3f}', '-i', FILMS + FILM[b['film']]])
+        fc.append(f"[{nidx()}:v]setsar=1,setpts=PTS/{SPEED},fps=30,scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,gblur=sigma=7,eq=brightness=-0.26:saturation=0.5,{GRADE}[base]")
+    else:
+        clip = motion_clip(b['paths'][0], 1920, 1080, frames, s.get('z0', 1.0), s.get('z1', 1.0), OUT + f'M{sid}.mp4')
+        inputs.extend(['-i', clip]); grain = 4 if b.get('motion') == 'kb' else 3
+        fc.append(f"[{nidx()}:v]fps=30,noise=alls={grain}:allf=t,format=yuv420p[base]")
+    cur = 'base'
+    for j, o in enumerate(s['ov']):
+        inputs.extend(['-loop', '1', '-t', f'{dur:.3f}', '-i', o]); idx = nidx()
+        fade = '' if o in prev_ov else ',fade=in:st=0:d=0.35:alpha=1'   # a label carried over from the last shot stays put
+        fc.append(f"[{idx}:v]format=rgba{fade}[o{j}];[{cur}][o{j}]overlay=0:0:format=auto[v{j}]"); cur = f'v{j}'
+    post = []
+    if s['fade_in']: post.append(f"fade=in:st=0:d={s['fade_in'] / FPS:.3f}")
+    if s['fade_out']: post.append(f"fade=out:st={dur - s['fade_out'] / FPS:.3f}:d={s['fade_out'] / FPS:.3f}")
+    post.append(f"trim=end_frame={frames},setpts=PTS-STARTPTS,format=yuv420p")
+    fc.append(f"[{cur}]{','.join(post)}[out]")
+    tmp = out + '.part.mp4'
+    run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', ';'.join(fc), '-map', '[out]', '-frames:v', str(frames), *ENC, tmp])
+    os.replace(tmp, out)
+    return sid
+
+if __name__ == '__main__':
+    segs = json.load(open(S + 'edit/edl.json'))
+    pick = set(sys.argv[1:])
+    jobs = []; prev = ()
+    for s in segs:
+        if not pick or s['id'] in pick: jobs.append((s, prev))
+        prev = tuple(s['ov'])
+    with Pool(4) as p:
+        for sid in p.imap_unordered(render, jobs): print('S' + sid, flush=True)
