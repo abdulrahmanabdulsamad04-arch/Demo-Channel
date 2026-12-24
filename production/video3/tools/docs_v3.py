@@ -5,7 +5,7 @@ sys.path.insert(0, '/tmp/claude-0/s/442011283251/scratchpad/bin')
 from djvufind import pages, find
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D = '/tmp/claude-0/s/442011283251/scratchpad/v3/docs/'
-OUT = '/home/user/Demo-Channel/production/video3/documents/'; os.makedirs(OUT, exist_ok=True)
+OUT = os.environ.get('DOCS_OUT', '/home/user/Demo-Channel/production/video3/documents/'); os.makedirs(OUT, exist_ok=True)
 W, H = 1920, 1080; BG = (23, 25, 26); GOLD = (217, 167, 66)
 FM = ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf', 24)
 S69 = 'U.S. Dept. of Defense, "Project One Hundred Thousand," Dec 1969 (DTIC AD0784582)'
@@ -31,7 +31,9 @@ def box_words(c, start, end=None, page=None):
     return pi + 1, b, w, h
 
 def box_lines(c, page, l0, l1):
-    LINE_BASED.add((c, page, l0, l1)); pg = PG[c][page - 1]; cs = [cc for l in pg['lines'][l0:l1 + 1] for _, cc in l]
+    LINE_BASED.add((c, page, l0, l1)); pg = PG[c][page - 1]
+    # some scanned words carry a broken box that starts at the page corner (0, 0): leave those out
+    cs = [cc for l in pg['lines'][l0:l1 + 1] for _, cc in l if not (cc[0] == 0 and min(cc[1], cc[3]) == 0)]
     return page, (min(x[0] for x in cs), min(x[3] for x in cs), max(x[2] for x in cs), max(x[1] for x in cs)), pg['w'], pg['h']
 
 def page_canvas(im, src, hl=None):
@@ -105,6 +107,7 @@ jobs = [
     ('P69_jobs', 'D69', L69(19, 20, 29)),
     ('P69_civil', 'D69', L69(19, 30, 36)),
     ('P69_navy', 'D69', L69(20, 30, 37)),
+    ('P69_ratings', 'D69', L69(21, 1, 2)),
     ('P69_lenient', 'D69', L69(21, 21, 24)),
     ('P69_diploma', 'D69', L69(23, 33, 38)),
     ('P69_reading', 'D69', W69('The Army operates the largest remedial', '6th grade level', page=24)),
@@ -129,7 +132,7 @@ jobs = [
     ('P89_concl', 'V89', box_pdf('V89', 177, 'Apparently, Project 100,000 was less', 'well or better.')),
 ]
 TIGHT = {'P69_notret', 'P69_wwii', 'P69_promise', 'P69_name', 'P69_accepted', 'P69_volunteers', 'P69_medrem', 'P69_basic', 'P69_combat', 'P69_jobs',
-         'P69_civil', 'P69_navy', 'P69_lenient', 'P69_diploma', 'P69_causes', 'P69_race', 'P69_reenlist', 'P69_e2', 'P68_a4', 'P69_verdict', 'P69_intro', 'P69_equitable', 'P89_concl'}
+         'P69_civil', 'P69_navy', 'P69_lenient', 'P69_diploma', 'P69_causes', 'P69_race', 'P69_reenlist', 'P69_e2', 'P68_a4', 'P69_verdict', 'P69_intro', 'P69_equitable', 'P89_concl', 'P69_ratings'}
 for code, c, loc in jobs:   # line-marked boxes end at the last line itself; word-found boxes get room for the line under the last word
     compose(code, c, loc, wide=0.9 if code in ('P69_e2', 'P68_a4') else 0.88, pad_bottom=(-10 if code == 'P68_a4' else 0) if code in TIGHT else 30)
 # full pages with no highlight: the 1969 report's cover, and its two key tables

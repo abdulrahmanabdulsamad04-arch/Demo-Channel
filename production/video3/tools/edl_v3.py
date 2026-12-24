@@ -34,7 +34,7 @@ A = {
  121: DZ('P69_civil'), 122: G('V3_q_softskill'), 123: G('V3_q_softskill'), 124: F('BCT', 1045),
  125: G('V3_legend_4_v'), 126: G('V3_basic_0'), 127: G('V3_basic_0'), 128: G('V3_basic_1'), 129: G('V3_basic_years'), 130: G('V3_skill'), 131: G('V3_skill'),
  132: G('V3_promo_0'), 133: G('V3_promo_0'), 134: G('V3_promo_1'), 135: G('V3_promo_2'), 136: G('V3_promo_2'), 137: DZ('P69_navy'), 138: DZ('P69_navy'),
- 139: DZ('P69_navy'), 140: DZ('P69_navy'), 141: G('V3_ratings'), 142: DZ('P69_lenient'), 143: DZ('P69_lenient'), 144: F('BCT', 624),
+ 139: DZ('P69_navy'), 140: DZ('P69_navy'), 141: DZ('P69_ratings'), 142: DZ('P69_lenient'), 143: DZ('P69_lenient'), 144: F('BCT', 624),
  145: G('V3_njp'), 146: G('V3_cm'), 147: DZ('P69_diploma'), 148: DZ('P69_diploma'), 149: F('BCT', 98), 150: G('V3_attr'), 151: DZ('P69_race'),
  152: G('V3_attr_race'), 153: G('V3_attr_race'), 154: G('V3_n_reenlist'), 155: DZ('P69_reenlist'), 156: DZ('P69_reenlist'), 157: F('BCT', 643.5, True),
  158: DZ('P69_verdict'), 159: DZ('P69_verdict'), 160: G('V3_q_notlarge'),
