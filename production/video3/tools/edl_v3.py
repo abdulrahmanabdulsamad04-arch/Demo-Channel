@@ -88,9 +88,10 @@ for x in beats:
         segs.append(dict(beat=n, id=sid, f0=cut[j], frames=fr, base=base, ov=ov, fade_in=0, fade_out=0))
 segs[-1]['base']['t'] = round(segs[-2]['base']['t'] + segs[-2]['frames'] / FPS * SPEED, 3)
 segs[0]['fade_in'] = 15
-for s in segs:
+for k, s in enumerate(segs):   # cards fade in on their first appearance only, not when the same card carries on or returns
     pth = str(s['base'].get('paths', [''])[0])
-    if 'V3_legend_' in pth or 'V3_card_' in pth: s['fade_in'] = 9
+    recent = [str(x['base'].get('paths', [''])[0]) for x in segs[max(0, k - 3):k]]
+    if ('V3_legend_' in pth or 'V3_card_' in pth) and pth not in recent: s['fade_in'] = 9
 segs[-1]['fade_out'] = 45
 
 def assign(run, k0, k1, total):

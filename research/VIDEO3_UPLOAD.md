@@ -2,11 +2,20 @@
 
 ## File
 
-Upload `VIDEO3_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:36, voice at −14 LUFS. It is the copy sent in chat.
+Upload `VIDEO3_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:35.8, about 370 MiB, voice at −14 LUFS. It is the copy sent in chat. YouTube re-encodes everything.
 
-## Final checks
+## Final checks (24 December 2026)
 
-FINAL_CHECKS_GO_HERE
+- **Picture:** 1920×1080, 30 fps, all 35,274 frames, matching the edit list frame for frame. Every one of the 229 shots was checked by eye (first, middle and last frame) against the line it plays under.
+- **Sound:** the voiceover master that was approved section by section, unchanged: −14.0 LUFS, true peak −3.8 dB. The film's own soundtrack (with copyrighted Monkees songs) was removed at download and is not in the file.
+- **Gaps:** no frozen picture of 2.5 seconds or more. The only black is the planned fade-out in the last half second. The longest silence is 2.1 seconds, the pause before "Your turn".
+- **Film:** only "It's Up to You: Basic Combat Training" (1967). Every film shot carries "U.S. ARMY FILM · BASIC TRAINING · 1967".
+  - The "Drill Sergeant" film was dropped. Its record and titles give no year, and the narration says the film is from 1967.
+  - Wherever the narration says "them", "these men" or "New Standards men", the picture is a group, hands, a drill sergeant or a landscape. It is never a close-up of one recruit.
+- **Fixed during the check:**
+  - **Ratings:** the line "about nine in ten of them good or excellent" was playing over a chart of the Army's 98%. It now shows the report's own sentence: "About 90% of the New Standards men receive ratings that range from excellent to good."
+  - **Highlight box:** on the volunteers page, a scanning glitch made the gold box cover half the page. It now covers only the passage being read.
+  - **Card fades:** legend cards and the 1986 card faded to black and back when they carried on into a second line (6 places). Now they fade in once, when they first appear.
 
 ## Title
 
