@@ -82,9 +82,9 @@ Narration is a synthetic voice. Every fact in this video is sourced above.
 
 ## Tags
 
-Project 100000, Project 100,000, Project One Hundred Thousand, New Standards men, Robert McNamara, McNamara, Vietnam War, Vietnam era, Vietnam veteran, Vietnam draft, draftees, military draft 1960s, Army basic training, basic training 1967, AFQT, Armed Forces Qualification Test, low aptitude recruits, Category IV, War on Poverty, Great Society, Lyndon Johnson, Pentagon report, US Army 1960s, Marine Corps Vietnam, military history, 1960s history, Vietnam history
+Project 100000, Project One Hundred Thousand, New Standards men, Robert McNamara, McNamara, Vietnam War, Vietnam era, Vietnam veteran, Vietnam draft, draftees, military draft 1960s, Army basic training, basic training 1967, AFQT, Armed Forces Qualification Test, low aptitude recruits, Category IV, War on Poverty, Great Society, Lyndon Johnson, Pentagon report, US Army 1960s, Marine Corps Vietnam, military history, 1960s history, Vietnam history
 
-(27 tags, 487 of YouTube's 500 characters, counted the way YouTube counts them. Every tag names something the video covers. Both spellings of the program are in, because people type "project 100000" without the comma.)
+(26 tags, about 470 of YouTube's 500 characters. Every tag names something the video covers. "Project 100,000" is not a tag because Studio splits tags at commas; the title and description carry that spelling, and "Project 100000" covers people who type it without the comma.)
 
 ## Channel comment (post it; pinning is not available on this channel because it needs ID verification)
 
