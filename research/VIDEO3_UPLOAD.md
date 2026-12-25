@@ -17,6 +17,17 @@ Upload `VIDEO3_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:35.8, 370 MiB (HEVC)
   - **Highlight box:** on the volunteers page, a scanning glitch made the gold box cover half the page. It now covers only the passage being read.
   - **Card fades:** legend cards and the 1986 card faded to black and back when they carried on into a second line (6 places). Now they fade in once, when they first appear.
 
+## Second full pass on the upload file (25 December 2026)
+
+- **Words:** an independent transcription of the upload file finds all 2,884 script words, nothing missing or added. The spots the long transcription blurred were re-heard on their own, and each is right: "about three in four", "almost half came from the South, against just over a quarter", "out of work", "a hundred thousand". (The transcriber writes "telephone linemen" and "re-enlisted" its own way; the voice says the script's words.)
+- **Sync:** all 35,274 frames sit exactly on their 1/30-second slots in both the master and the upload copy, so the picture can't drift from the voice. Cuts land on the planned frames.
+- **Film:** every film shot checked at half-second steps. No stray cuts, and no close-up of a single recruit under "them", "these men" or "New Standards men".
+- **Report pages:** each of the 49 document shots highlights the passage being read or the one it introduces.
+- **On-screen facts:** every number and quote on screen is checked against `research/VIDEO3_FACTS.md`. Two figures that file doesn't carry were read on the page images and are right: 12.2% vs 6.6% left the service within 22–24 months (1969 report, p. xxiii), and the 130,000 volunteers, 63,000 of them for the Army and Marine Corps (p. x). Johnson's line ends "citizenship"; the 1968 scan damages the word, and the 1967 message reads "citizenship".
+- **Chapters:** at each chapter time the picture changes to that section within a second, and no chapter cuts off a first word.
+- **Captions, fixed:** 14 captions held a single word ("men.", "it.") for as little as 0.3 seconds. Each is now joined to the line before and split again at a natural break, timed by the voice. Still 314 captions, the same 2,869 words in the same order, no overlaps, no line over 44 characters.
+- **Title:** searched once on YouTube on 25 December (no bot check). No video has this title or one close to it. Data: `research/data/title_check_2026-12-25.json`.
+
 ## Title
 
 Project 100,000: What the Pentagon's Own Report Found (Real Records)
