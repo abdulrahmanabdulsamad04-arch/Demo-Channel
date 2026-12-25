@@ -2,12 +2,12 @@
 
 ## File
 
-Upload `VIDEO3_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:35.8, about 370 MiB, voice at −14 LUFS. It is the copy sent in chat. YouTube re-encodes everything.
+Upload `VIDEO3_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:35.8, 370 MiB (HEVC), voice at −14 LUFS. It is the copy sent in chat. YouTube re-encodes everything.
 
 ## Final checks (24 December 2026)
 
 - **Picture:** 1920×1080, 30 fps, all 35,274 frames, matching the edit list frame for frame. Every one of the 229 shots was checked by eye (first, middle and last frame) against the line it plays under.
-- **Sound:** the voiceover master that was approved section by section, unchanged: −14.0 LUFS, true peak −3.8 dB. The film's own soundtrack (with copyrighted Monkees songs) was removed at download and is not in the file.
+- **Sound:** the voiceover master that was approved section by section, unchanged: −14.0 LUFS, true peak −3.8 dB. In the upload copy it measures −14.1 LUFS, peak −3.5 dB. The film's own soundtrack (with copyrighted Monkees songs) was removed at download and is not in the file.
 - **Gaps:** no frozen picture of 2.5 seconds or more. The only black is the planned fade-out in the last half second. The longest silence is 2.1 seconds, the pause before "Your turn".
 - **Film:** only "It's Up to You: Basic Combat Training" (1967). Every film shot carries "U.S. ARMY FILM · BASIC TRAINING · 1967".
   - The "Drill Sergeant" film was dropped. Its record and titles give no year, and the narration says the film is from 1967.
