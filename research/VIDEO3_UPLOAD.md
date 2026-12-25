@@ -1,5 +1,7 @@
 # Video 3: upload package
 
+**Published 25 December 2026, about 11:44 AM the owner's time,** with thumbnail A, the subtitles file and the playlist. First numbers due about 27 December.
+
 ## File
 
 Upload `VIDEO3_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 19:35.8, 370 MiB (HEVC), voice at −14 LUFS. It is the copy sent in chat. YouTube re-encodes everything.
