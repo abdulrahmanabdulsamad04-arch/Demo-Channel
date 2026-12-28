@@ -46,6 +46,14 @@ When Test & Compare is available, add title B:
 
 ## Thumbnail
 
+**Final choice: C, `production/VIDEO4_THUMBNAIL_C.jpg`.** The owner found B soft. B's left picture comes from the 1970 film, which survives only as a 640×480 copy, so it is enlarged. C uses one frame from the HD scan of the 188th's own 1969 film, so it is sharp at every size.
+- **What C shows:** a sergeant of the squadron in aviator sunglasses beside the flight line at Tuy Hoa, with "SAFE? SENT.", "7 GUARD UNITS" and "AIR NATIONAL GUARD · VIETNAM, 1969".
+- **Checks:** the words sit clear of YouTube's time label at the home-page and "Up next" sizes.
+- **Searching for sharper photos:** an HD copy of the 1970 film was looked for on the Internet Archive and not found. Wikimedia Commons returned "too many requests", so the search was stopped there rather than pushed.
+- C, like A and B, is only a cropped and graded frame of real film. No AI was used.
+
+The notes on B below are kept for the record.
+
 **Use B: `production/VIDEO4_THUMBNAIL_B.jpg`** (1280×720 JPG), made on upload day.
 - **What it shows:** two real frames side by side, with "SAFE?" and "SENT.", a "7 GUARD UNITS" badge and "REAL FILM · 1968-69".
   - **Left:** two boys hugging their father goodbye as the Air National Guard leaves in 1968, from "Friends and Neighbors and People We Know" (1970).
