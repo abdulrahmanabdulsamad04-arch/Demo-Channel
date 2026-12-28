@@ -54,10 +54,10 @@ A = {
  141: DP('H_page'), 142: DZ('H_ks'), 143: DZ('H_ks'), 144: DZ('H_hi'), 145: G('V4_us_stayed'), 146: [G('V4_kansas_hawaii'), DZ('N69_7040')],
  147: G('V4_n_4311'), 148: None, 149: G('V4_n_97'), 150: G('V4_states_0'), 151: G('V4_states_1'), 152: G('V4_n_strangers'), 153: None, 154: None,
  # 12. Your turn
- 155: G('V4_n_12dec'), 156: DZ('N70_proclamation'), 157: G('V4_medals'), 158: G('V4_safe_end'), 159: F('FRI', 1580.0),
+ 155: G('V4_n_12dec'), 156: DZ('N70_proclamation'), 157: G('V4_medals'), 158: G('V4_safe_end'), 159: F('FRI', 1570.0, True),
  160: G('V4_question_1'), 161: G('V4_question_2'), 162: G('V4_question_3'), 163: G('V4_question_4'), 164: G('V4_question_5'), 165: G('V4_question_6'),
  166: G('V4_question_7'), 167: G('V4_question_7'), 168: G('V4_question_8'), 169: G('V4_question_8'), 170: G('V4_question_8'),
- 171: F('TUY', 575.0), 172: E(880.0, ['V4_end_sub']), 173: E(882.0, ['V4_end_like']), 174: E(889.0, ['V4_end_next']), 175: E(893.0, ['V4_end_next']),
+ 171: F('TUY', 589.5, True), 172: E(880.0, ['V4_end_sub']), 173: E(882.0, ['V4_end_like']), 174: E(889.0, ['V4_end_next']), 175: E(893.0, ['V4_end_next']),
  176: E(898.0, ['V4_end_next']),
 }
 from edl_v4_army import ARMY   # the beats shown with Army film of the same years (chosen from the contact sheets)

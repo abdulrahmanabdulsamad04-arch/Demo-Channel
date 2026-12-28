@@ -2,11 +2,24 @@
 
 ## File
 
-Upload `VIDEO4_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 14:52.9, voice at −14 LUFS. The printed captions are part of the picture. YouTube re-encodes everything.
+Upload `VIDEO4_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 14:52.9, 297 MiB (HEVC), voice at −14 LUFS. The printed captions are part of the picture. It is the copy sent in chat. YouTube re-encodes everything.
 
-## Final checks
+## Final checks (28 December 2026)
 
-(Filled in after the checks on the assembled file.)
+- **Picture:** 1920×1080, 30 fps, 26,787 frames. The edit list has 26,788; the last one, black at the end of the fade-out, is dropped where the sound ends. All 183 shots were checked by eye (first, middle and last frame) against the line they play under.
+- **Sound:** the voiceover master approved section by section, unchanged. It measures −14.0 LUFS (true peak −3.7 dB) in the master file and −14.0 LUFS (peak −3.4 dB) in the upload copy. No film soundtrack is in the file.
+- **Gaps:** no frozen picture of 2.5 seconds or more. The only black is the planned fade-out in the last third of a second. The longest silence is 2.1 seconds.
+- **Printed captions:** 476 short lines, built from the timed script words, with the spoken word in yellow. They sit above the source lines and below every graphic, and never cover a number. The separate caption file has 227 captions holding all 2,051 script words in order, with no overlaps and no line over 44 characters.
+- **Film:** every film shot carries a label naming the film and its year.
+  - The Tuy Hoa camera rolls of the 188th (1969) and the Air Guard's own 1970 film show the Air Guard itself.
+  - The three Army films, "They Clear the Way" (1968), "Screaming Eagles in Vietnam" (1967) and "The Fourth Infantry Division" (1969), say on screen "not the Guard unit named".
+  - No wounded or dead are shown anywhere. The New Hampshire and Kentucky losses are shown only as the Archives file's rows, without names.
+- **Fixed during the check:**
+  - **Army film:** eight shots landed on a title crawl, an animated map or a hidden cut inside the film. Each was replaced, and its whole window checked frame by frame.
+  - **Hidden cuts:** two more were found in the full pass. At 13:49 the 1970 film cut to its on-camera host, and at 14:28 the Tuy Hoa roll opened on a cockpit close-up. Both now use one unbroken shot.
+  - **Kentucky's guns:** the line "self-propelled hundred-and-fifty-five millimeter guns" was going to play over towed howitzers, which a gunner would spot. It now shows the battalion's own row in Appendix H.
+  - **4th Infantry film:** its faded blue print was regraded so it no longer looks washed out.
+  - **Captions:** a one-word caption ("Dental.") was joined to the line after it. "Draft-motivated" no longer breaks across two lines in the opening overlay.
 
 ## Title
 
