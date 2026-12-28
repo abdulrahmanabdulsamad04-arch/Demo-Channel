@@ -1,4 +1,4 @@
-# Video 4: title (28 December 2026)
+# Video 4: title (28 December 2026) — locked
 
 ## The title
 
