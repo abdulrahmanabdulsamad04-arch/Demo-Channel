@@ -1,6 +1,6 @@
 # Video 4: upload package
 
-**Being scheduled on 28 December 2026 for 8:00 PM the owner's time (2:00 PM US Eastern).** First numbers due about 30 December.
+**Scheduled on 28 December 2026 for 8:00 PM the owner's time (2:00 PM US Eastern), with thumbnail B, subtitles and end screen. Link: https://youtu.be/M7tshJOTJV4** First numbers due about 30 December.
 
 ## File
 
@@ -53,7 +53,7 @@ When Test & Compare is available, add title B:
 - **Why B over A:**
   - It shows the premise, safe at home against sent to war, in one glance.
   - It carries the number the title promises.
-  - It keeps every word away from the bottom-right corner, where YouTube prints the video's length. A's tag sits under that label.
+  - Its words sit above the bottom quarter, clear of the video's length that YouTube prints in the bottom-right corner. The first version of B put "SENT." low, and Studio's preview showed the 14:53 label over it. It was raised on 28 December, before publishing, and checked with the label at Studio, "Up next" and home-page sizes. A's tag sits under that label.
   - A's smiling pilot works against "SENT ANYWAY".
   - The two-picture contrast is the device on the friend's 35K-view thumbnail. Numbers are on all of Great Lakes Files' thumbnails. That evidence is suggestive, not proof.
 - **Backup: A, `production/VIDEO4_THUMBNAIL_A.jpg`,** the 188th pilot with "SENT ANYWAY." If B's click rate on new impressions is under about 3% after three days (Video 3 ran at 3.0%), switch to A and compare, as was done for Video 2.

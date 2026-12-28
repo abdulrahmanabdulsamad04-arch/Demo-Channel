@@ -27,17 +27,19 @@ right = prep(Image.open(RIGHT).convert('RGB'), (420, 60, 1300, 1050))           
 img = Image.new('RGB', (W, H), BG); img.paste(left, (0, 0)); img.paste(right, (W - HALF, 0))
 # darken the lower part of both pictures so the words read on a phone
 g = np.asarray(img, dtype=float)
-ramp = np.clip((np.arange(H) - 330) / 330.0, 0, 1) ** 1.2 * 0.78
+ramp = np.clip((np.arange(H) - 250) / 330.0, 0, 1) ** 1.2 * 0.78
 g = g * (1 - ramp[:, None, None]) + np.array(BG)[None, None, :] * ramp[:, None, None]
 rng = np.random.default_rng(7); g += rng.normal(0, 2.2, g.shape[:2])[..., None]
 img = Image.fromarray(np.clip(g, 0, 255).astype('uint8'))
 d = ImageDraw.Draw(img)
 d.rectangle((HALF, 0, W - HALF, H), fill=BG)
 
-F = ImageFont.truetype(ANTON, 210)
-for txt, x, col in (('SAFE?', 38, CREAM), ('SENT.', W - HALF + 40, RUST)):
-    d.text((x + 5, 676 + 9), txt, font=F, fill=(0, 0, 0), anchor='ls')
-    d.text((x, 676), txt, font=F, fill=col, anchor='ls', stroke_width=6, stroke_fill=INK)
+# the words sit above the bottom quarter: YouTube prints the video's length over the bottom-right corner,
+# and in small thumbnails (Studio, the "Up next" column) that label reaches a third of the way across
+F = ImageFont.truetype(ANTON, 196); BASE = 548
+for txt, x, col in (('SAFE?', 38, CREAM), ('SENT.', W - HALF + 34, RUST)):
+    d.text((x + 5, BASE + 9), txt, font=F, fill=(0, 0, 0), anchor='ls')
+    d.text((x, BASE), txt, font=F, fill=col, anchor='ls', stroke_width=6, stroke_fill=INK)
 
 def pill(text, x, y, size, fg, bg, anchor_right=False):
     f = ImageFont.truetype(INTER, size); tw = d.textlength(text, font=f)
