@@ -21,6 +21,18 @@ Upload `VIDEO4_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 14:52.9, 297 MiB (HEVC)
   - **4th Infantry film:** its faded blue print was regraded so it no longer looks washed out.
   - **Captions:** a one-word caption ("Dental.") was joined to the line after it. "Draft-motivated" no longer breaks across two lines in the opening overlay.
 
+## Proofread (28 December 2026)
+
+Every word a viewer sees was read again: the title, description, chapters, tags, comment, all 104 graphics, the film labels, the document captions and both caption files. Six fixes, all now in the upload copy:
+
+- **Opening overlay:** "Drill pay. Home every night." was more than the record says, since Guardsmen drilled away on weekends and went to two weeks of summer camp. It now uses the Air Guard history's own words: "Drill pay, and stayed at home."
+- **Where-they-served map:** "From the Mekong to Hue" was wrong. The southernmost bases were around Saigon, not in the Mekong Delta. It now says "From near Saigon to Hue". The key line "Gold: the bases in this video" became "Gold: their main bases", because the map also marks Vermont's base, which the video doesn't cover.
+- **Spelling:** "refuellings" (British) is now "refuelings", on the flight card and in both caption files. "Grey" on the two U.S. maps is now "Gray".
+- **Description:**
+  - The list of seven units had commas inside unit names ("Company D (Ranger), 151st Infantry"), so it read as more than seven. It now uses semicolons.
+  - "after the Pueblo was seized" now reads "after North Korea seized the USS Pueblo".
+  - "seven of those units" now reads "seven of them", because one of the seven is an Air Guard squadron, not one of the 34 Army units.
+
 ## Title
 
 The Safe Choice That Wasn't: 7 National Guard Units Sent to Vietnam (Real Records)
@@ -38,9 +50,9 @@ When Test & Compare is available, add title B:
 ## Description (paste as is)
 
 ```
-In the 1960s, the National Guard was the safe choice. A 1966 Pentagon study found that 71 percent of reservists were "draft-motivated." Then, in the spring of 1968, after the Pueblo was seized and the Tet Offensive began, 34 Army National Guard units were ordered to active duty. Eight of them went to Vietnam, and so did four Air National Guard fighter squadrons.
+In the 1960s, the National Guard was the safe choice. A 1966 Pentagon study found that 71 percent of reservists were "draft-motivated." Then, in the spring of 1968, after North Korea seized the USS Pueblo and the Tet Offensive began, 34 Army National Guard units were ordered to active duty. Eight of them went to Vietnam, and so did four Air National Guard fighter squadrons.
 
-This video counts down seven of those units, by what the record shows each one lost: Alabama's 650th Medical Detachment (Dental), Illinois' 126th Composite Service Company, New Mexico's 188th Tactical Fighter Squadron, Indiana's Company D (Ranger), 151st Infantry, Idaho's 116th Engineer Battalion, New Hampshire's 3rd Battalion, 197th Artillery, and Kentucky's 2nd Battalion, 138th Artillery at Firebase Tomahawk. Then it turns to the Guardsmen whose units never left the United States, and who were sent anyway.
+This video counts down seven of them, by what the record shows each one lost: Alabama's 650th Medical Detachment (Dental); Illinois' 126th Composite Service Company; New Mexico's 188th Tactical Fighter Squadron; Indiana's Company D (Ranger), 151st Infantry; Idaho's 116th Engineer Battalion; New Hampshire's 3rd Battalion, 197th Artillery; and Kentucky's 2nd Battalion, 138th Artillery, at Firebase Tomahawk. Then it turns to the Guardsmen whose units never left the United States, and who were sent anyway.
 
 Which of these 7 units were you in, or did you serve beside? Or were you a Guardsman sent over on your own? Tell us the number in the comments.
 

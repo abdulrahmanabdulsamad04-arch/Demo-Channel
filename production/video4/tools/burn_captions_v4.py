@@ -48,7 +48,10 @@ chunks = [c for ph in phrases for c in split(ph)]
 def ts(t):
     t = max(0, t); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
     return f'{h}:{m:02d}:{s:05.2f}'
-def esc(s): return s.replace('{', '(').replace('}', ')')
+SPELL = {'refuelling': 'refueling'}   # printed in American spelling (the script keeps the spelling the voice was given)
+def esc(s):
+    for k, v in SPELL.items(): s = s.replace(k, v)
+    return s.replace('{', '(').replace('}', ')')
 ev = []
 for k, c in enumerate(chunks):
     a = W[c[0]]['start']; b = W[c[-1]]['end'] + 0.35

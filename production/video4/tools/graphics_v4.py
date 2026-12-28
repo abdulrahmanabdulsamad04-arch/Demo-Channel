@@ -83,7 +83,7 @@ tag('LABEL_fourth', 'U.S. ARMY FILM · "THE FOURTH INFANTRY DIVISION," VIETNAM, 
 tag('LABEL_chips', 'U.S. ARMY FILM · "WHEN THE CHIPS ARE DOWN," THE BIG PICTURE, 1968')
 
 # ---------------- opening: facts over film (no text-only cards in the first 30 seconds) ----------------
-fact_ov('V4_ov_safe', 'THE NATIONAL GUARD · 1960s', 'The safe choice', 'Drill pay. Home every night.', bigsize=110)
+fact_ov('V4_ov_safe', 'THE NATIONAL GUARD · 1960s', 'The safe choice', 'Drill pay, and stayed at home.', bigsize=110)
 fact_ov('V4_ov_71', 'A PENTAGON STUDY, 1966', '71%', 'of reservists were "draft-motivated"', 'Twice the Citizen (Army Reserve history), p. 209', bigsize=190, color=GOLD)
 fact_ov('V4_ov_1968', 'SPRING 1968', 'The call came', None, bigsize=110)
 fact_ov('V4_ov_34', 'ORDERED TO ACTIVE DUTY', '34', 'Army National Guard units', 'NGB annual report, FY 1969, p. 29', bigsize=200)
@@ -222,7 +222,7 @@ def mapcard(name, kicker, title, lines, on, ctx=(), dimall=True, labels=None, le
     for i, l in enumerate(lines): T(ax, 110, 610 - i * 64, l, size=38, color=PAPER if i == 0 else MUTED)
     src(ax, MSRC); save4(fig, name)
 
-mapcard('V4_map_all', 'WHERE THEY SERVED', 'Eight Army units, four squadrons', ['From the Mekong to Hue', 'Gold: the bases in this video'],
+mapcard('V4_map_all', 'WHERE THEY SERVED', 'Eight Army units, four squadrons', ['From near Saigon to Hue', 'Gold: their main bases'],
         ['Long Binh', 'Chu Lai', 'Tuy Hoa', 'Phan Rang', 'Phu Cat', 'Bao Loc', 'Phu Loi', 'Phu Bai', 'Ban Me Thuot'], labels={p: '' for p in PL})
 mapcard('V4_map_7', 'NUMBER 7 · ALABAMA', 'Long Binh, Bearcat, Kontum', ['The dental clinic at Long Binh', 'A small team at Bearcat', 'Seven weeks of teaching at Kontum'],
         ['Long Binh', 'Bearcat', 'Kontum'], left=('Long Binh',))
@@ -259,9 +259,9 @@ def usmap(name, kicker, title, color_of, note, s):
     T(ax, W / 2, 228, note, size=32, ha='center', color=MUTED)
     src(ax, s + ' · Map: Natural Earth (public domain)'); save4(fig, name)
 usmap('V4_us_17', 'MAY 1968', '34 Army Guard units, from 17 states', lambda p: STEEL if p in STATES17 else '#26292A',
-      'Grey: a state with a unit called up', APPH)
+      'Gray: a state with a unit called up', APPH)
 usmap('V4_us_went', 'MAY 1968', 'Eight of the units went to Vietnam', lambda p: GOLD if p in WENT else (STEEL if p in STATES17 else '#26292A'),
-      'Gold: a state whose unit went  ·  Grey: called up, stayed in the U.S.', APPH)
+      'Gold: a state whose unit went  ·  Gray: called up, stayed in the U.S.', APPH)
 usmap('V4_us_stayed', 'THE UNITS THAT STAYED HOME', 'Kansas, Hawaii, Iowa', lambda p: RED if p in ('KS', 'HI', 'IA') else (STEEL if p in STATES17 else '#26292A'),
       'Their brigades and battalions never left the United States', APPH)
 
@@ -271,7 +271,7 @@ quote('V4_q_kontum', 'taught two Montagnard youths and one Vietnamese girl to pe
 numcard('V4_n_25000', '25,000', 'troops supplied along a 90-mile main supply route', 'ILLINOIS · 126TH COMPOSITE SERVICE COMPANY', NGB69 + ', p. 12',
         sub='and about three-fourths of the bulk fuel in the Americal area')
 quote('V4_q_ambush', 'Twice, they had been ambushed, resulting in one man killed and two wounded.', 'The Guard Bureau, on the Illinois company', NGB69 + ', p. 12', size=70)
-bigtwo('V4_af_flight', 'About 21', 'F-100s per squadron', '11,000', 'miles, with 11 or 12 air refuellings', 'THE FLIGHT TO VIETNAM', NGB69 + ', p. 14')
+bigtwo('V4_af_flight', 'About 21', 'F-100s per squadron', '11,000', 'miles, with 11 or 12 air refuelings', 'THE FLIGHT TO VIETNAM', NGB69 + ', p. 14')
 numcard('V4_n_355', '85%', 'of the active 355th Squadron were Air Guardsmen', 'A FIFTH SQUADRON', GROSS + ', p. 175; ' + NGB69[:44] + ', p. 14', color=GOLD)
 bigtwo('V4_af_sorties', '24,124', 'combat sorties', '38,614', 'combat hours', 'THE FOUR AIR GUARD SQUADRONS · JUNE 1968 - APRIL 1969', GROSS + ', p. 175', ca=GOLD)
 fig, ax = canvas(); T(ax, W / 2, 860, 'AIR GUARD COMBAT LOSSES', size=34, font=MONO, color=GOLD, ha='center')

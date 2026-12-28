@@ -764,11 +764,11 @@ Dialogue: 0,0:05:25.38,0:05:25.72,Cap,,0,0,0,,and three hundred and fifty {\c&H0
 Dialogue: 0,0:05:25.72,0:05:26.20,Cap,,0,0,0,,{\c&H0030C2F2&}eleven{\c&H00FFFFFF&} thousand miles,
 Dialogue: 0,0:05:26.20,0:05:26.72,Cap,,0,0,0,,eleven {\c&H0030C2F2&}thousand{\c&H00FFFFFF&} miles,
 Dialogue: 0,0:05:26.72,0:05:27.59,Cap,,0,0,0,,eleven thousand {\c&H0030C2F2&}miles,{\c&H00FFFFFF&}
-Dialogue: 0,0:05:27.78,0:05:28.34,Cap,,0,0,0,,{\c&H0030C2F2&}refuelling{\c&H00FFFFFF&} in the air eleven
-Dialogue: 0,0:05:28.34,0:05:28.46,Cap,,0,0,0,,refuelling {\c&H0030C2F2&}in{\c&H00FFFFFF&} the air eleven
-Dialogue: 0,0:05:28.46,0:05:28.64,Cap,,0,0,0,,refuelling in {\c&H0030C2F2&}the{\c&H00FFFFFF&} air eleven
-Dialogue: 0,0:05:28.64,0:05:28.90,Cap,,0,0,0,,refuelling in the {\c&H0030C2F2&}air{\c&H00FFFFFF&} eleven
-Dialogue: 0,0:05:28.90,0:05:29.42,Cap,,0,0,0,,refuelling in the air {\c&H0030C2F2&}eleven{\c&H00FFFFFF&}
+Dialogue: 0,0:05:27.78,0:05:28.34,Cap,,0,0,0,,{\c&H0030C2F2&}refueling{\c&H00FFFFFF&} in the air eleven
+Dialogue: 0,0:05:28.34,0:05:28.46,Cap,,0,0,0,,refueling {\c&H0030C2F2&}in{\c&H00FFFFFF&} the air eleven
+Dialogue: 0,0:05:28.46,0:05:28.64,Cap,,0,0,0,,refueling in {\c&H0030C2F2&}the{\c&H00FFFFFF&} air eleven
+Dialogue: 0,0:05:28.64,0:05:28.90,Cap,,0,0,0,,refueling in the {\c&H0030C2F2&}air{\c&H00FFFFFF&} eleven
+Dialogue: 0,0:05:28.90,0:05:29.42,Cap,,0,0,0,,refueling in the air {\c&H0030C2F2&}eleven{\c&H00FFFFFF&}
 Dialogue: 0,0:05:29.42,0:05:29.58,Cap,,0,0,0,,{\c&H0030C2F2&}or{\c&H00FFFFFF&} twelve times on the way.
 Dialogue: 0,0:05:29.58,0:05:29.94,Cap,,0,0,0,,or {\c&H0030C2F2&}twelve{\c&H00FFFFFF&} times on the way.
 Dialogue: 0,0:05:29.94,0:05:30.40,Cap,,0,0,0,,or twelve {\c&H0030C2F2&}times{\c&H00FFFFFF&} on the way.
