@@ -37,3 +37,7 @@ From the owner's Studio screenshots at 12:45 AM on 28 December (Video 3 → Reac
   - Like A, it is a recruit of the time. The film does not say he was a New Standards man, and nothing says he was.
   - Read the click rate on new impressions after 3 days, the way it was done for Video 2.
 - **Video 4: rebuild the opening.** The film and the first fact on screen in the first 5 seconds; the promise of the video by 15 seconds; no text-only cards in the first 30 seconds. Video 3's nickname card at 0:22 and the legends list at 0:29 are where a home-page viewer has the least reason to stay.
+
+## Note (28 December)
+
+The channel's one subscriber was the owner's own account. So far, no viewer has subscribed: 0 subscribers from about 400 viewers across Videos 1 to 3. This is why Video 4 asks early.
