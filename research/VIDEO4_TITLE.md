@@ -56,6 +56,13 @@ It tests second person ("You… Your Unit") against the myth framing. Second per
 
 These are reasons, not a measurement. The test is the first days on the home page, read the way we read Video 3's numbers.
 
-## Thumbnail direction (next step)
+## Thumbnail (made before the script)
 
-Two real pictures in contrast: the Guard at home drill (1968 Army film) and a Guard F-100 or Guardsmen in Vietnam (1969–70 Defense Department film). The words should not repeat the title: "SENT ANYWAY." with a REAL RECORDS badge and a strip reading "WHICH UNIT WERE YOU?".
+`production/VIDEO4_THUMBNAIL_A.jpg`: a pilot of New Mexico's 188th Tactical Fighter Squadron (Air National Guard) on the ramp at Tuy Hoa, South Vietnam, with an F-100's nose above him. The words: **"SENT ANYWAY."** The tag: "AIR NATIONAL GUARD · VIETNAM, 1969".
+- **The frame is real:** the Department of Defense film shot on 13 May 1969 (National Archives 1480155; Internet Archive `330-dimoc-niagara-0023`), an HD scan, at 8:48. It was only cropped, sharpened and graded. No AI.
+- **One face, two words, readable at phone size**, as Video 2's thumbnail B and Video 3's thumbnail are. He is older and weathered, which fits Gen. Brown's "The aircrews were a little older". The camouflaged jet and the ramp say "war" without words.
+- **The words add to the title rather than repeat it.** The title says "the safe choice that wasn't"; the thumbnail says what happened.
+- **Changed from the plan:**
+  - The two-picture contrast was dropped, because the only film of the Guard at home (1968) is too low in resolution for a thumbnail.
+  - The "WHICH UNIT WERE YOU?" strip was dropped, because it is the friend's thumbnail device ("WHICH ONE WERE YOU?"). The question goes at the end of the video and in the pinned-style comment instead.
+- **Honest about the man:** he is an Air Guard pilot of the 188th, filmed in Vietnam in 1969, so the label is literally true. The video's 7 units include the Air Guard squadrons.
