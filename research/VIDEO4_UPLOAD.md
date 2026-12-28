@@ -46,8 +46,18 @@ When Test & Compare is available, add title B:
 
 ## Thumbnail
 
-`production/VIDEO4_THUMBNAIL_A.jpg` (1280×720 JPG): a pilot of the 188th Tactical Fighter Squadron, New Mexico Air National Guard, from the Defense Department's own 1969 film at Tuy Hoa, with "SENT ANYWAY." and the tag "AIR NATIONAL GUARD · VIETNAM, 1969".
-- The frame was only cropped and graded. No AI was used anywhere.
+**Use B: `production/VIDEO4_THUMBNAIL_B.jpg`** (1280×720 JPG), made on upload day.
+- **What it shows:** two real frames side by side, with "SAFE?" and "SENT.", a "7 GUARD UNITS" badge and "REAL FILM · 1968-69".
+  - **Left:** two boys hugging their father goodbye as the Air National Guard leaves in 1968, from "Friends and Neighbors and People We Know" (1970).
+  - **Right:** a pilot of the 188th in his F-100's cockpit at Tuy Hoa (1969).
+- **Why B over A:**
+  - It shows the premise, safe at home against sent to war, in one glance.
+  - It carries the number the title promises.
+  - It keeps every word away from the bottom-right corner, where YouTube prints the video's length. A's tag sits under that label.
+  - A's smiling pilot works against "SENT ANYWAY".
+  - The two-picture contrast is the device on the friend's 35K-view thumbnail. Numbers are on all of Great Lakes Files' thumbnails. That evidence is suggestive, not proof.
+- **Backup: A, `production/VIDEO4_THUMBNAIL_A.jpg`,** the 188th pilot with "SENT ANYWAY." If B's click rate on new impressions is under about 3% after three days (Video 3 ran at 3.0%), switch to A and compare, as was done for Video 2.
+- Both are only cropped and graded frames of real film. No AI was used anywhere.
 
 ## Description (paste as is)
 
