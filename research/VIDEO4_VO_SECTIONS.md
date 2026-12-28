@@ -5,7 +5,7 @@ Generate each section separately with the channel voice and the same settings as
 Numbers and names are spelled the way the voice should say them. The script itself (VIDEO4_SCRIPT.md) keeps the normal spellings.
 
 **Listen once for these before approving:**
-- **Places:** Tuy Hoa (TWEE-hwah), Phu Loi (FOO-loy), Phu Bai (FOO-bye), Hue (HWAY), Chu Lai (CHOO-lie), Bao Loc (BOW-lock), Dalat, Phan Thiet (fan TEE-et), Phan Rang, Long Binh (long BIN), Kontum, Bearcat, Schofield Barracks.
+- **Places:** Tuy Hoa (TWEE-hwah), Phu Loi (FOO-loy), Phu Bai (FOO-bye), Hue (HWAY; spelled "Hway" in section 10 so the voice says it right), Chu Lai (CHOO-lie), Bao Loc (BOW-lock), Dalat, Phan Thiet (fan TEE-et), Phan Rang, Long Binh (long BIN), Kontum, Bearcat, Schofield Barracks.
 - **Words:** Montagnards (MON-tan-yards), "draft-motivated", per se (per SAY), T-O-E (three letters), "F one hundred".
 - **The subscribe and comment lines** should sound warm and plain, not salesy. Regenerate if they sound pushy.
 - **The quotes** should sound read out, not acted.
@@ -141,7 +141,7 @@ Their names are together on panel nineteen west of the Vietnam Veterans Memorial
 ```
 Number one: the second Battalion, hundred and thirty-eighth Artillery, from Louisville, Kentucky. Five hundred and forty-five men, with self-propelled hundred-and-fifty-five millimeter guns, reinforcing the Hundred-and-First Airborne Division.
 
-From Phu Bai they spread out along a chain of fire bases, from just below the old capital at Hue down to Hill eighty-eight, on the approach to Da Nang.
+From Phu Bai they spread out along a chain of fire bases, from just below the old capital at Hway down to Hill eighty-eight, on the approach to Da Nang.
 
 One of those bases was Firebase Tomahawk. On the nineteenth of June, nineteen sixty-nine, it was attacked.
 
