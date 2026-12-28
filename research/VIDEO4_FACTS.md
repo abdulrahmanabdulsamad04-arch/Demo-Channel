@@ -150,3 +150,14 @@ The official list is NGB-70 Appendix H, PDF p. 82: unit, strength, mobilisation 
 - **Name no individual.** The file has names; the video does not need them. Panels 22W and 19W of the Wall can be named.
 - **Film:** no film exists of the eight Army Guard units themselves. Their items use the report pages and Appendix H, plus Army film of Vietnam from the same years, labelled as what it is.
 - **The New Hampshire day:** state only what the file records (five men, one battery, one day, grenades) until a source for the circumstances is found.
+
+## Checked during the edit (28 December)
+
+- **Kentucky's "nine".** The Kentucky Guard's own pages block automated reading, so this was checked through a web search and Wikipedia.
+  - The search summary of the Kentucky Guard's material: "nine men killed and thirty-two wounded" for Battery C at Firebase Tomahawk. Its memorial names five Guard members of the battery who died that day, and six Regular Army soldiers also died at Tomahawk.
+  - Wikipedia ("Firebase Tomahawk"), citing the Kentucky Guard's history eMuseum, gives "13 U.S. (including 9 Kentucky Army National Guardsmen from the 138th Artillery)".
+  - The spoken line, "The Kentucky National Guard counts nine of its own men killed", stands. On screen the card says exactly what the Guard counts: "9 men of Battery C killed", beside the Archives file's 7.
+  - The Archives file also holds 9 Kentucky Army Guard records in all. Five are from Tomahawk (four killed on 19 June and one who died of wounds on 24 June). The other four served in other units: the 101st Airborne's artillery, the 196th Light Infantry Brigade, MACV advisers, and 1st Battalion, 40th Artillery.
+- **Kansas, 3,424.** The eight 69th Brigade units listed under Kansas in Appendix H add up to 3,424 (218 + 114 + 174 + 203 + 677 + 472 + 793 + 773), read on the page image. The state's 3,589 includes the 995th Maintenance Company, which went to Fort Hood.
+- **The Tuy Hoa film's date.** The film holds two camera rolls with slates titled "ANG DEPLOYMENT". The second (roll 1490, at 13:32 in the film) is dated 5/13/69. The first slate's date can't be read. The film label therefore says "Tuy Hoa, 1969". The shots under the line "shot on the thirteenth of May, 1969" all come from the 13 May roll, including the slate itself.
+- **Pages.** The quotes on screen are on these PDF pages of the FY 1969 report: Alabama p. 11; Illinois p. 12; Idaho, Kentucky, New Hampshire's first round and the infusion policy p. 12; Indiana and the Jungle Battery p. 13; the Air Guard p. 14. Tet "less than a week after the Pueblo incident": Twice the Citizen, p. 210.

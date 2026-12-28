@@ -1,0 +1,89 @@
+# Video 4: upload package
+
+## File
+
+Upload `VIDEO4_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 14:52.9, voice at −14 LUFS. The printed captions are part of the picture. YouTube re-encodes everything.
+
+## Final checks
+
+(Filled in after the checks on the assembled file.)
+
+## Title
+
+The Safe Choice That Wasn't: 7 National Guard Units Sent to Vietnam (Real Records)
+
+(82 characters. Reasons in `research/VIDEO4_TITLE.md`.)
+
+When Test & Compare is available, add title B:
+- You Joined the Guard to Stay Out of Vietnam, and Then Your Unit Was Called (Real Records)
+
+## Thumbnail
+
+`production/VIDEO4_THUMBNAIL_A.jpg` (1280×720 JPG): a pilot of the 188th Tactical Fighter Squadron, New Mexico Air National Guard, from the Defense Department's own 1969 film at Tuy Hoa, with "SENT ANYWAY." and the tag "AIR NATIONAL GUARD · VIETNAM, 1969".
+- The frame was only cropped and graded. No AI was used anywhere.
+
+## Description (paste as is)
+
+```
+In the 1960s, the National Guard was the safe choice. A 1966 Pentagon study found that 71 percent of reservists were "draft-motivated." Then, in the spring of 1968, after the Pueblo was seized and the Tet Offensive began, 34 Army National Guard units were ordered to active duty. Eight of them went to Vietnam, and so did four Air National Guard fighter squadrons.
+
+This video counts down seven of those units, by what the record shows each one lost: Alabama's 650th Medical Detachment (Dental), Illinois' 126th Composite Service Company, New Mexico's 188th Tactical Fighter Squadron, Indiana's Company D (Ranger), 151st Infantry, Idaho's 116th Engineer Battalion, New Hampshire's 3rd Battalion, 197th Artillery, and Kentucky's 2nd Battalion, 138th Artillery at Firebase Tomahawk. Then it turns to the Guardsmen whose units never left the United States, and who were sent anyway.
+
+Which of these 7 units were you in, or did you serve beside? Or were you a Guardsman sent over on your own? Tell us the number in the comments.
+
+0:00 The safe choice, until 1968
+1:03 What the record says about the Guard
+2:12 The call-up
+3:22 Number 7: Alabama's dentists
+4:12 Number 6: Illinois' supply company
+4:57 Number 5: New Mexico's fighter squadron
+6:37 Number 4: Indiana's Rangers
+8:13 Number 3: Idaho's engineers
+9:33 Number 2: New Hampshire's artillery
+10:54 Number 1: Kentucky's artillery
+12:04 The units that stayed home
+13:23 Your turn
+
+SOURCES
+- Annual Report of the Chief, National Guard Bureau, Fiscal Year 1969 (DTIC ADA016361)
+- Annual Report of the Chief, National Guard Bureau, Fiscal Year 1970, with Appendix H, "Mobilized Army National Guard Units" (DTIC ADA016362)
+- Charles J. Gross, "Prelude to the Total Force: The Air National Guard, 1943-1969", Office of Air Force History, 1985
+- Richard B. Crossland and James T. Currie, "Twice the Citizen: A History of the United States Army Reserve, 1908-1983", Office of the Chief, Army Reserve, 1984 (DTIC ADA291496)
+- National Archives, "Vietnam Conflict Extract Data File" (Defense Casualty Analysis System), NAID 2240992. The Archives notes that its counts are for information, not official statistics. The video shows no names.
+- Kentucky National Guard history, on Battery C, 2nd Battalion, 138th Artillery at Firebase Tomahawk
+
+FILM
+- "Tuy Hoa Air Base, Vietnam, 188th Tactical Fighter Squadron, New Mexico Air National Guard", Department of Defense, 1969 (National Archives). Picture only.
+- "Friends and Neighbors and People We Know", Department of Defense, 1970 (PIN 26638), about the Air National Guard's 1968 call-up. Picture only.
+- Army film of Vietnam from the same years: "They Clear the Way" (1968, PIN 30216), "Screaming Eagles in Vietnam" (1967, PIN 30205) and "The Fourth Infantry Division" (1969, PIN 30243). These show other Army units, not the Guard units named, and say so on screen.
+- Maps: Natural Earth (public domain). Charts and graphics made for this channel from the sources above.
+
+Narration is a synthetic voice. Every fact in this video is sourced above.
+```
+
+## Tags
+
+National Guard, Army National Guard, Air National Guard, National Guard Vietnam, Vietnam War, Vietnam veteran, Vietnam draft, Firebase Tomahawk, Kentucky National Guard, 2nd Battalion 138th Artillery, 116th Engineer Battalion, Idaho National Guard, Company D 151st Infantry, Indiana Rangers, New Hampshire National Guard, 3rd Battalion 197th Artillery, 188th Tactical Fighter Squadron, F-100 Super Sabre, Tuy Hoa, Pueblo incident, Tet Offensive, military history
+
+## Channel comment (post it; pinning is not available on this channel)
+
+```
+Which of the 7 were you in, or did you serve beside? 7 Alabama's dentists, 6 Illinois' supply company, 5 New Mexico's 188th, 4 Indiana's Rangers, 3 Idaho's engineers, 2 New Hampshire's artillery, 1 Kentucky's artillery. Or were you a Guardsman sent over on your own, from Kansas, Hawaii, Iowa or anywhere else? Tell us the number. And if the record we used got something wrong, reply with what you know (and a source if you have one). We post corrections.
+```
+
+## Upload settings
+
+- **Captions:** upload `research/VIDEO4_CAPTIONS.srt` as English captions too. The printed captions help people watching on a phone with the sound off. The caption file gives search the words, and lets viewers switch the captions to another language.
+- **Altered or synthetic content:** "No". The footage is real, and nothing shows an AI-made person, place or event. The description says plainly that the narration is a synthetic voice.
+- **Category:** Education. **Made for kids:** No. **Language:** English.
+- **Playlist:** "Service in the 1960s".
+- **End screen:** from 14:35 to the end (about 18 seconds). Add the subscribe element, Video 3 and one "Best for viewer" slot. The only text on screen is a banner along the top and the captions along the bottom, so place the elements in the middle.
+- **Comments:** on, holding potentially inappropriate comments for review.
+
+## If a copyright claim appears
+
+All the film is U.S. government work, in the public domain. The films' own soundtracks are not in the video; it uses only our narration. If a claim appears anyway, dispute it as public domain and cite the film's PIN or National Archives record.
+
+## Before upload
+
+1. Search the title on YouTube on upload day.
