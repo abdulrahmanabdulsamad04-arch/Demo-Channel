@@ -1,5 +1,7 @@
 # Video 4: upload package
 
+**Being scheduled on 28 December 2026 for 8:00 PM the owner's time (2:00 PM US Eastern).** First numbers due about 30 December.
+
 ## File
 
 Upload `VIDEO4_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 14:52.9, 297 MiB (HEVC), voice at −14 LUFS. The printed captions are part of the picture. It is the copy sent in chat. YouTube re-encodes everything.
