@@ -1,4 +1,4 @@
-# Udorn 1968: The Night Sappers Got Inside an American Base in Thailand (Real Records)
+# Udorn 1968: The Night Sappers Got Inside an American Air Base in Thailand (Real Records)
 
 *Video 5 script, 29 December 2026. Every fact, quote and number is in `research/VIDEO5_FACTS.md`, with the report page it comes from. Third-person narration; the channel speaks as "we" only in the subscribe and comment lines. No one is named; the report names no one. Non-graphic.*
 

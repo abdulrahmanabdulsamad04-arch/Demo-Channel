@@ -49,9 +49,9 @@ Data: `research/data/demand_2026-12-29_video5.json`.
 
 ## Title (recommended)
 
-Udorn 1968: The Night Sappers Got Inside an American Base in Thailand (Real Records)
+Udorn 1968: The Night Sappers Got Inside an American Air Base in Thailand (Real Records)
 
-(84 characters.)
+(88 characters; locked in `research/VIDEO5_TITLE.md`.)
 - It puts "Udorn" first for the veterans who search for it.
 - It uses the proven "the night … got inside" shape.
 - It names Thailand, and keeps the channel's "(Real Records)".
