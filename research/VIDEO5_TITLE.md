@@ -111,3 +111,42 @@ The backtest had two weak points, and this pass tests both.
 - **The words:** "22:25", the minute the attack began, and "UDORN, 1968", with a red "SECRET" mark that echoes the report's classification. The mark is our lettering, not part of the film.
 - **Sharpness:** the frame is used at its native pixels with no enlargement, so it is as sharp as the 1967 film scan allows. That is softer than the HD Tuy Hoa scan used for Video 4, because this is 16mm film shot at night.
 - **The time label:** the words sit on the left and clear of YouTube's time label at the home-page and "Up next" sizes.
+
+## Thumbnail check (30 December 2026): B replaces A
+
+Files: A (`production/video5/tools/thumbnail_v5.py`), B and C (`production/video5/tools/thumbnail_v5b.py`).
+
+**The three versions:**
+- **A:** the night airman, "22:25", "UDORN, 1968", and a "SECRET" stamp that is our own lettering.
+- **B:** the same airman, the report's own "SECRET NOFORN" stamp (struck through when it was declassified), and the typed line "attacked Udorn RTAFB at 2225 hours" in a red box, from PDF page 32. The words are "THEY GOT INSIDE."
+- **C:** the same as B, with the words "2225 HOURS".
+
+**What I checked:**
+1. **The winners.** The 20 fastest-growing Vietnam-era videos in the saved search data, at most two per channel, ranging from 9,000 to 20,000 views a day:
+   - Almost all are bright, with big faces and 2–4 big words.
+   - Only 1 in 20 has a mean brightness under 60.
+   - One is in our own style: "HIS REAL RECORD" (Saluting Distance), a real document crop with a red box beside a face.
+2. **Brightness** (0 = black, 255 = white):
+
+| Thumbnail | Mean brightness |
+|---|---|
+| A | 62 |
+| B | 110 |
+| C | 109 |
+| Winners' median | 115 |
+
+3. **A simulated feed.** A, B and C placed among six winners at home-page size (360 px) and sidebar size (168 px), with a time label on each.
+
+**Result:**
+- **B is the strongest.**
+  - "THEY GOT INSIDE." reads at both sizes and adds something the title doesn't: the title is about the report, the thumbnail is about the event.
+  - The real typed line with the red box says "real record" at a glance. That is the channel's promise, and the same pattern as the winning "HIS REAL RECORD".
+  - It is close to the winners' brightness.
+- **A is the darkest,** and its words repeat the title ("SECRET", "Udorn 1968").
+- **C has a weaker hook,** since a time means little to someone who doesn't know the story.
+- **Accuracy:** "THEY GOT INSIDE." matches both reports. The 1973 report says the unit "successfully penetrated the defensive perimeter… reached and damaged some USAF aircraft", and the 1968 report puts the attackers within grenade range of the C-141. It is non-graphic.
+- **Limits:**
+  - This is a visual check plus one measurement, not a click-through test.
+  - The struck stamp is a black smudge at sidebar size.
+  - The airman is from the 1967 film and is labelled so.
+- **After upload:** if click-through at 48 hours is clearly below the channel's other videos, swap to A and compare.
