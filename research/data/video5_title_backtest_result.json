@@ -1,0 +1,75 @@
+{
+ "universe": 791,
+ "median": 92.0,
+ "features": {
+  "\"The Night\" / \"Night\"": {
+   "n": 62,
+   "med": 24.34166666666667,
+   "hit": 9.67741935483871,
+   "n_without": 729,
+   "med_without": 102.71428571428571,
+   "hit_without": 25.102880658436217
+  },
+  "\"Sapper(s)\"": {
+   "n": 31,
+   "med": 9.715068493150685,
+   "hit": 6.451612903225806,
+   "n_without": 760,
+   "med_without": 110.0,
+   "hit_without": 24.605263157894736
+  },
+  "\"Got Inside\" / \"Inside\" / \"Past the Wire\"": {
+   "n": 27,
+   "med": 91.38095238095238,
+   "hit": 29.629629629629626,
+   "n_without": 764,
+   "med_without": 92.61111111111111,
+   "hit_without": 23.69109947643979
+  },
+  "A place or year first (\"Udorn 1968:\", \"Tet 1968:\")": {
+   "n": 123,
+   "med": 104.5,
+   "hit": 21.138211382113823,
+   "n_without": 668,
+   "med_without": 90.69047619047619,
+   "hit_without": 24.40119760479042
+  },
+  "\"Air Base\" / \"Airbase\"": {
+   "n": 9,
+   "med": 18.706060606060607,
+   "hit": 11.11111111111111,
+   "n_without": 782,
+   "med_without": 93.27777777777777,
+   "hit_without": 24.04092071611253
+  },
+  "\"Thailand\" or a Thai base": {
+   "n": 8,
+   "med": 13.389583333333334,
+   "hit": 12.5,
+   "n_without": 783,
+   "med_without": 95.1,
+   "hit_without": 24.010217113665387
+  },
+  "A bracket tag like \"(Real Footage)\"": {
+   "n": 0,
+   "med": 0,
+   "hit": 0,
+   "n_without": 791,
+   "med_without": 92.0,
+   "hit_without": 23.893805309734514
+  },
+  "\"Hour by Hour\" / \"First\"": {
+   "n": 79,
+   "med": 77.0,
+   "hit": 10.126582278481013,
+   "n_without": 712,
+   "med_without": 95.88333333333333,
+   "hit_without": 25.42134831460674
+  }
+ },
+ "combo": {
+  "n": 11,
+  "median": 6.714285714285714,
+  "hit": 18.181818181818183
+ }
+}
