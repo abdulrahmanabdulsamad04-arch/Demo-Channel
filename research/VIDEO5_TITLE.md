@@ -103,3 +103,11 @@ The backtest had two weak points, and this pass tests both.
 - Its real advantage is smaller than the first backtest said, and rests on the parts that held up: "SECRET" in capitals, and "Really".
 - The old title was not as bad as −0.81 suggested.
 - Title wording is a small lever here; the thumbnail and the first 30 seconds matter more.
+
+## Thumbnail
+
+`production/VIDEO5_THUMBNAIL_A.jpg` (tool `production/video5/tools/thumbnail_v5.py`)
+- **The picture:** an airman working on the Udorn flight line at night, from the Air Force's own film shot at Udorn in August 1967 (National Archives, USAF-48947). It's labelled "U.S. AIR FORCE FILM · UDORN, THAILAND, 1967".
+- **The words:** "22:25", the minute the attack began, and "UDORN, 1968", with a red "SECRET" mark that echoes the report's classification. The mark is our lettering, not part of the film.
+- **Sharpness:** the frame is used at its native pixels with no enlargement, so it is as sharp as the 1967 film scan allows. That is softer than the HD Tuy Hoa scan used for Video 4, because this is 16mm film shot at night.
+- **The time label:** the words sit on the left and clear of YouTube's time label at the home-page and "Up next" sizes.
