@@ -1,0 +1,12 @@
+# Viewer leads and possible corrections
+
+Comments from viewers that may change what a video says. Each is a lead, not a source: nothing here goes into a video until a record confirms it, and no viewer is quoted or named without their permission.
+
+## Video 2: an Udorn attack in 1972? (29 December 2026)
+
+- **Who:** @eldias2, who says he was the 555th TFS flight surgeon at Udorn in 1972.
+- **What he says:** there was a sapper attack while he was there. He saw one body and treated one wounded attacker, who was kept under Thai guard and handed to the local authorities on discharge.
+- **What Video 2 says:** Udorn scored "four and a half for its one attack" (1968).
+- **What the record shows:** the Air Force's "Base Defense in Thailand" (1973) covers attacks through 30 June 1972. It lists five: Udorn 1968, Ubon 1969, Ubon 1970, U-Tapao January 1972 and Ubon June 1972. It also says Udorn "in 1968 and in 1972 was the base most vulnerable to attack". An Udorn attack after June 1972 would fall outside that report.
+- **Status:** the channel replied on 29 December, thanked him, and asked for the month.
+- **Next step:** if he gives a month, look for an official record of an Udorn attack then (later CHECO reports or the 432d Wing's history). If one is found, post a correction under Video 2 ("its one attack" becomes "two attacks"). Don't use his account in a video without a record, and without his permission.
