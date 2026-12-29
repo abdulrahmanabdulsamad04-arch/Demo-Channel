@@ -150,3 +150,24 @@ Files: A (`production/video5/tools/thumbnail_v5.py`), B and C (`production/video
   - The struck stamp is a black smudge at sidebar size.
   - The airman is from the 1967 film and is labelled so.
 - **After upload:** if click-through at 48 hours is clearly below the channel's other videos, swap to A and compare.
+
+## Bright version check (30 December 2026)
+
+The question was why we don't use a bright thumbnail like the winners. Tool: `production/video5/tools/thumbnail_v5d.py`.
+
+**Why the winners are bright:** almost all of the 20 are AI-generated daylight pictures, which our rules don't allow, and the attack itself was at night.
+
+**Bright versions from real daylight film** (the 1967 Udorn film):
+- **D:** an RF-4C on the Udorn ramp in a revetment, with a marshaller waving it in. It has a black top bar reading "THEY GOT INSIDE." and the same report line in a red box. Brightness 137.
+- **E:** the pilot with his ground crew. Rejected: the faces are blurred and cut off.
+
+**Feed test of A, B and D:**
+- **D:** the brightest of ours, and its words read best at sidebar size. But it has no face, and the jet is soft and hazy.
+- **B:** brightness 110, close to the winners' median of 115, so it is already about as bright as they are. It keeps a face.
+
+**Faces among the 20 winners:** about 14 show a clear face. Two show only an object (a tomahawk, an F-111).
+
+**Decision:**
+- **B is the main thumbnail.** It is bright enough, and it has the face.
+- **D is the backup.** Swap to it if B's click-through at 48 hours is clearly below the channel's other videos.
+- **Limit:** this is not click data.
