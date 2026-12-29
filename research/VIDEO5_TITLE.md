@@ -51,7 +51,7 @@ Tool: `production/video5/tools/title_backtest_v5.py`. Result: `research/data/vid
 - **Correlation, not cause.** Bigger channels may favour some words, like capitals and superlatives. The test can't separate the word from the channel using it.
 - **Small samples.** "Air Force" has 27 videos and "Thailand" 8. Read those two as hints.
 - **A topic-shaped sample.** It comes from searches about this channel's topics, not all of YouTube.
-- **What is solid:** the negative result for "night" (62 videos) and "sapper" (31) is the most reliable finding, and it is what moved the title.
+- **Corrected by the reconfirmation below:** this section first called the "night" result the most reliable finding. It is not; it flips between older and newer searches.
 
 ## Why this title, beyond the numbers
 
@@ -60,3 +60,46 @@ Tool: `production/video5/tools/title_backtest_v5.py`. Result: `research/data/vid
 3. **It keeps Video 4's promise.** Video 4 ends: "from the Air Force's own report". This title is that report.
 4. **It's original.** Searching the old and new phrasings found no video on this night. The "What … Really …" shape is common, as in "What R. Lee Ermey Really Did in Vietnam (Real Records)" (25K views a day), but this title copies none.
 5. **It leaves the place to the thumbnail.** "Thailand" isn't in the title, so the thumbnail and the first line of the description say it ("Udorn Royal Thai Air Force Base, Thailand").
+
+## Reconfirmation (29 December 2026, same day)
+
+Tool: `production/video5/tools/title_reconfirm_v5.py`. Result: `research/data/video5_title_reconfirm_result.json`.
+
+The backtest had two weak points, and this pass tests both.
+
+**1. Channel size.** Each video's views per day were divided by its own channel's median, so a word only counts if it does better than that channel usually does.
+- Sample: 372 videos from 26 channels with 5 or more videos in the data.
+- Effects shrink a lot once channel size is removed:
+
+| Word | Videos | Typical score with it (1.0 = the channel's usual) |
+|---|---|---|
+| "Really" | 11 | 1.81× |
+| "Worst" / "most" | 26 | 1.60× |
+| "1968" | 33 | 1.16× |
+| "Air Force" | 33 | 1.07× |
+| A word in capitals | 60 | 1.07× |
+| "Secret" / "hidden" / "never" | 58 | 1.06× |
+| "What …" | 36 | 0.92× |
+| "Night" | 18 | 0.90× |
+
+**2. Holding up on new data.** Each word was measured separately on the older searches (16–22 December, 807 videos) and the newer ones (28–29 December, 206 videos).
+- **The same in both:** "secret / hidden / never", capitals, and "worst / most". Those are the dependable findings.
+- **"Night" flips:** it did slightly better than average in the older searches and worse in the newer ones, where the copied "night sappers" titles sit. So its penalty is not reliable, and the earlier claim that it was the most reliable finding is withdrawn.
+- **"Air Force", "What …", "1968" and a place first also flip.** Read them as noise.
+
+**Scores on the within-channel results:**
+
+| Title | Score |
+|---|---|
+| What the Air Force's SECRET Report Says Really Happened at Udorn in 1968 (Real Records) | **+0.14** |
+| The Air Force's SECRET Report on the Night Its Base in Thailand Was Attacked (Real Records) | +0.03 |
+| Udorn 1968: The Night Sappers Got Inside an American Air Base in Thailand (Real Records) | +0.02 |
+| The First Attack on an American Air Base in Thailand, Hour by Hour (Real Records) | 0.00 |
+
+**Uniqueness:** a YouTube search for the exact title and for "air force secret report vietnam" found no video like it (`research/data/demand_2026-12-29_video5_title2.json`).
+
+**Verdict:**
+- The new title is still the best of the four on every check.
+- Its real advantage is smaller than the first backtest said, and rests on the parts that held up: "SECRET" in capitals, and "Really".
+- The old title was not as bad as −0.81 suggested.
+- Title wording is a small lever here; the thumbnail and the first 30 seconds matter more.

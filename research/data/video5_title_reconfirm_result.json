@@ -1,0 +1,211 @@
+{
+ "within": {
+  "night": [
+   18,
+   0.9011023441625075,
+   1.0
+  ],
+  "sapper": [
+   3,
+   1.0,
+   1.0
+  ],
+  "thailand / Thai base": [
+   0,
+   null,
+   1.0
+  ],
+  "air force": [
+   33,
+   1.0746268656716418,
+   1.0
+  ],
+  "secret/hidden/never": [
+   58,
+   1.0630948051418916,
+   0.9974874371859297
+  ],
+  "CAPS word": [
+   60,
+   1.0730074584758613,
+   1.0
+  ],
+  "what\u2026": [
+   36,
+   0.9180417707927551,
+   1.0
+  ],
+  "really": [
+   11,
+   1.8124999999999998,
+   1.0
+  ],
+  "worst/most": [
+   26,
+   1.5976119766680372,
+   1.0
+  ],
+  "1968": [
+   33,
+   1.164179104477612,
+   1.0
+  ],
+  "place/year first": [
+   63,
+   1.0,
+   1.0
+  ]
+ },
+ "older": {
+  "night": [
+   27,
+   93.33333333333333,
+   82.36428571428571
+  ],
+  "sapper": [
+   0,
+   null,
+   82.42857142857143
+  ],
+  "thailand / Thai base": [
+   2,
+   35.25,
+   84.42857142857143
+  ],
+  "air force": [
+   41,
+   260.0,
+   79.94761904761904
+  ],
+  "secret/hidden/never": [
+   94,
+   208.33333333333331,
+   76.66666666666667
+  ],
+  "CAPS word": [
+   107,
+   287.71666666666664,
+   76.37301587301587
+  ],
+  "what\u2026": [
+   92,
+   77.15079365079364,
+   84.42857142857143
+  ],
+  "really": [
+   38,
+   175.88095238095238,
+   82.11666666666666
+  ],
+  "worst/most": [
+   52,
+   591.8630952380952,
+   79.66666666666667
+  ],
+  "1968": [
+   55,
+   52.42857142857143,
+   88.46666666666667
+  ],
+  "place/year first": [
+   106,
+   52.88095238095238,
+   90.83333333333333
+  ]
+ },
+ "newer": {
+  "night": [
+   40,
+   22.366666666666667,
+   66.66666666666666
+  ],
+  "sapper": [
+   31,
+   9.715068493150685,
+   146.63939393939393
+  ],
+  "thailand / Thai base": [
+   7,
+   12.420833333333333,
+   60.53333333333333
+  ],
+  "air force": [
+   8,
+   46.74175824175825,
+   54.88333333333333
+  ],
+  "secret/hidden/never": [
+   18,
+   573.4333333333334,
+   49.32671232876713
+  ],
+  "CAPS word": [
+   39,
+   672.5666666666667,
+   43.16986301369863
+  ],
+  "what\u2026": [
+   13,
+   64.1,
+   51.5
+  ],
+  "really": [
+   4,
+   439.76190476190476,
+   51.46666666666667
+  ],
+  "worst/most": [
+   23,
+   385.75616438356167,
+   51.5
+  ],
+  "1968": [
+   32,
+   120.36666666666667,
+   51.464285714285715
+  ],
+  "place/year first": [
+   46,
+   157.20719696969695,
+   50.42318982387476
+  ]
+ },
+ "candidates": {
+  "A new": {
+   "title": "What the Air Force's SECRET Report Says Really Happened at Udorn in 1968 (Real Records)",
+   "score": 0.14,
+   "words": [
+    "air force",
+    "secret/hidden/never",
+    "CAPS word",
+    "what\u2026",
+    "really",
+    "1968"
+   ]
+  },
+  "B old": {
+   "title": "Udorn 1968: The Night Sappers Got Inside an American Air Base in Thailand (Real Records)",
+   "score": 0.02,
+   "words": [
+    "night",
+    "1968",
+    "place/year first"
+   ]
+  },
+  "C": {
+   "title": "The Air Force's SECRET Report on the Night Its Base in Thailand Was Attacked (Real Records)",
+   "score": 0.03,
+   "words": [
+    "night",
+    "air force",
+    "secret/hidden/never",
+    "CAPS word"
+   ]
+  },
+  "D": {
+   "title": "The First Attack on an American Air Base in Thailand, Hour by Hour (Real Records)",
+   "score": 0,
+   "words": []
+  }
+ }
+}
