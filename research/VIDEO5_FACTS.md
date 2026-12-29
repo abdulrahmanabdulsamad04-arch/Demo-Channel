@@ -16,7 +16,7 @@ The video names no individuals. The report itself names none of the people in th
 - Defense of the bases belonged to the Royal Thai Government; "The main reason for this was that no foreign force could bear arms on Thai soil." Air Force security forces were responsible only for "the internal security of primary USAF resources". [UDORN, PDF p. 15]
 - American resources in Thailand grew "by 300 percent during 1966". [UDORN, PDF p. 15]
 - Funding: "two days after the attack, it was learned the latest request for funds to finance improvements had been denied earlier." The long-delayed items included "watch towers and bunkers and the erection of perimeter fences". [UDORN, PDF p. 40]
-- No video tells the reasons behind the attack; the report's own conclusion says the agencies "had differences of opinion" about who the attackers were, where they came from and what their target was. [UDORN, Conclusions]
+- Who attacked, and why, was never settled. The report's conclusion says the agencies investigating "had differences of opinion" about the attackers' origin and identity, their target and their goal. [UDORN, Conclusions]
 
 ## The C-141: "Sentinel Echo"
 
@@ -57,6 +57,18 @@ The video names no individuals. The report itself names none of the people in th
 - Ubon 1969: "0130, 28 July 1969"; a security police sentry and his dog were wounded when they detected the sappers leaving the base. [BDT, PDF p. 29]
 - Ubon 1970: "0201, 12 January 1970". (The summary on p. 28 says 13 January; say "January 1970".) The base was on "Yellow Alert" because a local villager had reported armed strangers. [BDT, PDF p. 34; p. 52]
 - After Udorn, Thai Supreme Command Order #340/2511 (August 1968) tasked Thai commanders with defending the bases. [BDT, PDF p. 49]
+
+## Added for the script
+
+- "USAF forces in Thailand enjoyed relative immunity from enemy attacks as compared to those based in South Vietnam." The Thai bases "were closer to enemy targets in North Vietnam and Laos … than most Allied bases in South Vietnam." [UDORN, PDF p. 10]
+- Communist insurgents in Thailand (the report's "Communist Terrorists"), cumulative since December 1965: about 2,500 hard core and 13,000 sympathizers, 15,500 in all. Armed encounters: 154 in 1966, 505 in 1967, 428 in January–June 1968. [UDORN, PDF pp. 12–13]
+- Thai Security Guards: "By utilizing Thais (armed, trained, and maintained by the U.S. and under control of USAF base commanders), an additional source was uncovered to provide base security in the Thai environment of strict personnel ceilings. This freed positions which could be filled by other priority specialists". [UDORN, PDF p. 52]
+- Central Security Control announced the attack by radio, but "There was no effort to communicate by radio with any of the static perimeter guards, because it was estimated this would have endangered their lives by tipping their position". "Base hospital personnel responded rapidly, taking the wounded … to the safety of the hospital compound." [UDORN, PDF p. 38]
+- The withdrawal: "some of the attackers made one last concentrated effort, and unleashed a volley of automatic fire that pinned down a pursuing security alert team. A QRT arrived … and the hostile force continued to withdraw." [UDORN, PDF p. 34]
+- The needs after the attack: "adequate fencing, lighting, trip flares, additional USAF Security Police authorizations (to include sentry dogs and handlers), reinforced defense bunkers, more and better access roads, defoliation, free fire zones, and better equipment to include radios, transportation, and weapons." [UDORN, PDF p. 51] "At many bases, fences were erected". [UDORN, PDF p. 52]
+- Ubon, January 1970: "a local villager notified police of the presence of armed strangers, thereby alerting the base to the imminent attack several hours in advance." [BDT, PDF p. 52]
+- The 432d Wing is named as Udorn's wing in the report ("the 432d Wing's Tactical Unit Operations Center"). [UDORN, PDF p. 38]
+- **The 1967 film** (`USAF-48947`): the National Archives description lists night scenes of RF-4C crews riding the flight-line van and boarding, a crew chief "signaling with lighted wands", RF-4C and RF-101C take-offs and landings "with drag chutes deployed", aerial views of Udorn RTAFB, and among the aircraft a C-141A and an HH-43B. It does not show the attack.
 
 ## Rules for the script
 
