@@ -70,6 +70,24 @@ The video names no individuals. The report itself names none of the people in th
 - The 432d Wing is named as Udorn's wing in the report ("the 432d Wing's Tactical Unit Operations Center"). [UDORN, PDF p. 38]
 - **The 1967 film** (`USAF-48947`): the National Archives description lists night scenes of RF-4C crews riding the flight-line van and boarding, a crew chief "signaling with lighted wands", RF-4C and RF-101C take-offs and landings "with drag chutes deployed", aerial views of Udorn RTAFB, and among the aircraft a C-141A and an HH-43B. It does not show the attack.
 
+## The two Air Force reports differ on small points
+
+The 1973 report [BDT, PDF p. 28–29] gives a short account of the Udorn attack:
+- the time: "at 2230 hours"
+- the attackers: "a CT 'Dac Tong' (sapper) unit"
+- the losses: a Thai Security Guard killed, "a USAF crew chief" fatally wounded, "two security police defenders" wounded
+- the aircraft: "A C-141 aircraft and an F-4D aircraft were heavily damaged."
+
+Video 2 used that 1973 account, so it said "ten-thirty" and that both aircraft were heavily damaged.
+
+The 1968 report is the full study of the night, written months after it, so Video 5 follows it:
+- the time: 2225
+- the aircraft: the F-4D "moderate", the C-141 "heavy"
+- the losses: five Americans wounded
+- the attackers: their identity disputed
+
+The Video 5 description should say in one line that the two reports differ slightly, so viewers of both videos aren't confused.
+
 ## Rules for the script
 
 - Third person. No names; the report names none.
