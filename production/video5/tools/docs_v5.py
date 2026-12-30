@@ -76,7 +76,7 @@ JOBS = [  # code, report, first words, last words, PDF page (when the words appe
     ('fourf4', 'U', 'The two F-4 aircraft that were on the trim pad', 'down for maintenance', None),
     ('tsg', 'U', 'By utilizing Thais', 'priority specialists', None),
     ('hostile', 'U', 'A hostile force of unknown size', 'night of 26 July 1968', None),
-    ('initial', 'U', 'The initial fire came from just outside', 'Taxiway 4', 32),
+    ('initial', 'U', 'The initial fire came from just outside', 'perpendicular to Taxiway 4', 32),
     ('size', 'U', 'eight to ten persons', 'up to 25', None),
     ('grenade', 'U', 'Eyewitnesses have accounted', '30 yards', None),
     ('tail', 'U', 'just under the tail of the C-141', 'Security Guard', None),

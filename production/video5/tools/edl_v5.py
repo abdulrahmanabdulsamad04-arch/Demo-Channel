@@ -53,7 +53,7 @@ A = {
  # 12. After Udorn
  126: [G('V5_attacks_1'), DZ('five')], 127: G('V5_attacks_2'), 128: [G('V5_attacks_3'), G('V5_attacks_4')], 129: G('V5_attacks_5'), 130: DZ('dark'),
  131: DZ('needs'), 132: G('V5_needs_1'), 133: G('V5_needs_2'), 134: G('V5_needs_3'), 135: DZ('fences'), 136: G('V5_map_ubon70'), 137: DZ('villager'),
- 138: DP('villager'), 139: G('V5_map_ubon69'), 140: [F('DOG', 40.3, True), F('DOG', 221.4, True)], 141: F('DOG', 130.0),
+ 138: DP('villager'), 139: G('V5_map_ubon69'), 140: [F('DOG', 41.7, True), F('DOG', 221.4, True)], 141: F('DOG', 130.0),
  # 13. Your turn
  142: F('UD', 1452.0), 143: F('UD', 1475.0), 144: G('V5_question_0'), 145: G('V5_question_0'), 146: [G('V5_question_1'), G('V5_question_2')],
  147: G('V5_question_3'), 148: G('V5_question_4'), 149: G('V5_question_5'), 150: G('V5_question_6'), 151: G('V5_question_7'),

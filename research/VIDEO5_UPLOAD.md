@@ -6,6 +6,32 @@ Upload `VIDEO5_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 12:25.6, voice at −14
 - The printed captions are part of the picture.
 - It is the copy sent in chat. YouTube re-encodes everything.
 
+## Final checks (30 December 2026)
+
+- **Picture:** 1920×1080, 30 fps, 22,367 frames, exactly what the edit list has, in both the master and the upload copy.
+  - All 170 shots were checked by eye (first, middle and last frame), first as rendered segments and again in the assembled file.
+  - The 47 film picks were also checked against the source film before rendering.
+- **Sound:** the approved voiceover master, unchanged except for the wider pauses in section 10.
+  - The master file measures −14.0 LUFS (true peak −3.6 dB); the upload copy −14.1 LUFS (peak −3.3 dB).
+  - No film soundtrack is in the file.
+- **Gaps:**
+  - No frozen picture of 2.5 seconds or more.
+  - No black frames, apart from the planned fade-in and fade-out.
+  - The longest silence is 2.2 seconds, the beat before "Daybreak".
+- **Captions:** the caption file has 201 captions holding all 1,765 script words in order, with no overlaps and no line over 42 characters. The printed captions are 407 short lines with the spoken word in yellow.
+- **Film:** every film shot carries a label naming the film, the place and the year.
+  - **The Udorn film:** shots under the attack narration say "NOT FILM OF THE ATTACK".
+  - **The C-141 and C-130:** labelled "Tan Son Nhut, 1967 · not the Sentinel Echo plane / not the flareship".
+  - **The HH-43:** labelled "Japan, 1964 · not the Udorn 'Pedro'". Its 1964 refinery-fire scenes were left out, so no other fire stands in for Udorn's.
+  - **The dog film:** labelled "South Vietnam, 1968".
+  - **The security police film:** labelled "'Safe Side' security police in training, 1966".
+- **Fixed during the check:**
+  - **Wrong or hidden shots:** seven film picks landed on the wrong shot or a hidden cut inside the film. That included a fixed-wing plane where the HH-43 should be, the C-141 hidden behind a C-130, and a bunker before the dog. Each was moved to a clean stretch checked second by second.
+  - **Near-black shots:** four night shots that were close to black were replaced with the report's pages or the dusk film.
+  - **A highlight:** the "initial fire" box covered too much of the page, because its search words also appeared higher up the page. It now boxes only the quoted line.
+  - **Graphics:** "Takhli" and "Korat" overlapped on the question map. The attacks timeline lines crossed their dates. And the clock said "11:25" for the flareship, where the report only says "one hour after", so it now reads "+1 hour".
+- **Left as is, on purpose:** the 1973 report's page (10:19) shows its own "2230 hours" next to our 10:25. That is the real record, and the description explains the difference.
+
 ## Title
 
 What the Air Force's SECRET Report Says Really Happened at Udorn in 1968 (Real Records)
