@@ -32,6 +32,27 @@ Upload `VIDEO5_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 12:25.6, voice at −14
   - **Graphics:** "Takhli" and "Korat" overlapped on the question map. The attacks timeline lines crossed their dates. And the clock said "11:25" for the flareship, where the report only says "one hour after", so it now reads "+1 hour".
 - **Left as is, on purpose:** the 1973 report's page (10:19) shows its own "2230 hours" next to our 10:25. That is the real record, and the description explains the difference.
 
+## Second full check (30 December 2026, on request)
+
+Done on the upload copy itself: the sound transcribed again, one frame every second looked at (746 frames), and the package proofread.
+
+- **Sound and words:**
+  - The whole file's sound was transcribed and compared with the script. Every word is there, in order.
+  - The 30 differences are the transcriber's spellings ("C 141", "airbase", "1960s").
+  - "Thais armed" came out as "ties armed". Heard on its own it is right, since "Thais" is said like "ties".
+  - Every section starts within half a second of its chapter time.
+- **Fixed:**
+  - **7:36, the "within two minutes" page:** it showed, above the highlighted lines, the report's paragraph about an attacker who bled to death with charges on his body. That is against the no-graphic rule, so the page is now cropped to start at the quoted lines.
+  - **8:08, the "last volley" page:** it showed "blood stains … drag marks" above the quote. The same crop fixes it.
+  - **10:19 and 10:37, the 1973 report's page:** the next paragraph gives "2230 hours", against our 10:25. The page now ends at the quoted lines. The description still explains how the two reports differ.
+  - **3:00:** the graphic said "432d Wing" (the report's spelling) while the narration and captions say "432nd". It now says "432nd Wing".
+  - **The description's last line:** it now says no one *in the attack* is named, because the report's title page names its two authors.
+- **Re-checked after the fixes:**
+  - **Picture:** 22,367 frames. No black and no frozen picture.
+  - **Sound:** −14.1 LUFS, peak −3.3 dB.
+  - **The fixed spots:** checked by eye in the new file.
+- **Package:** title 87 characters; description 3,073 characters; 13 chapters matching the section starts; tags 375 characters.
+
 ## Title
 
 What the Air Force's SECRET Report Says Really Happened at Udorn in 1968 (Real Records)
@@ -81,7 +102,7 @@ FILM (picture only; none of it shows the attack, and every shot is labelled on s
 - Staff Film Report 66-44B, U.S. Army, 1966 (DoD PIN 27001): Air Force "Safe Side" security police in Army training.
 - Report pages and figures from the two reports above. Maps: Natural Earth (public domain). Charts and graphics made for this channel from the sources above.
 
-Narration is a synthetic voice. Every fact in this video is sourced above. No one is named; the report names none of the men.
+Narration is a synthetic voice. Every fact in this video is sourced above. No one in the attack is named here; the report names none of them.
 ```
 
 ## Tags

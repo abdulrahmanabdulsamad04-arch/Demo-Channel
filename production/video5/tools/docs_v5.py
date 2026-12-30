@@ -40,6 +40,9 @@ def page_canvas(im, src, hl=None):
     sh = sh.filter(ImageFilter.GaussianBlur(14)); can.paste(sh, (ox - 20, 20), sh); can.paste(page.convert('RGB'), (ox, 40))
     ImageDraw.Draw(can).text((40, H - 40), 'Source: ' + src, font=FM, fill=(142, 145, 138))
     return can
+ANCHOR = {'V5DOC_twomin': 'top', 'V5DOC_volley': 'top', 'V5DOC_five': 'bottom', 'V5DOC_dark': 'bottom'}
+# top: the crop starts at the quoted lines, leaving out a graphic paragraph above them (twomin, volley);
+# bottom: the crop ends at the quoted lines, leaving out the 1973 report's next paragraph, whose '2230' differs from the 1968 report (five, dark)
 def compose(code, c, start, end=None, page=None, wide=0.88):
     pi, b, dw, dh = box_for(c, start, end, page)
     im = render(c, pi); sx = im.width / dw; sy = im.height / dh
@@ -50,7 +53,11 @@ def compose(code, c, start, end=None, page=None, wide=0.88):
     page_canvas(im, src, (x0, y0, x1, y1)).save(OUT + f'{code}_page.png')
     cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; bw = (x1 - x0) * 1.18; bh = max((y1 - y0) * 2.2, bw * 9 / 16)
     bw = max(bw, bh * 16 / 9); bh = bw * 9 / 16
-    L, T = max(0, cx - bw / 2), max(0, cy - bh / 2); R, B = min(im.width, L + bw), min(im.height, T + bh)
+    L, T = max(0, cx - bw / 2), max(0, cy - bh / 2)
+    if ANCHOR.get(code) == 'top': T = max(0, y0 - 10)
+    if ANCHOR.get(code) == 'bottom': T = max(0, y1 + 70 - bh)
+    R, B = min(im.width, L + bw), min(im.height, T + bh)
+    if ANCHOR.get(code) == 'bottom': B = min(B, y1 + 70)
     crop = im.crop((int(L), int(T), int(R), int(B))); z = W / crop.width
     crop = crop.resize((W, int(crop.height * z)), Image.LANCZOS)
     o = Image.new('RGBA', crop.size, (0, 0, 0, 0)); d = ImageDraw.Draw(o)

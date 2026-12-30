@@ -90,7 +90,7 @@ fact_ov('V5_ov_first', 'UNTIL THAT NIGHT', 'Never attacked', 'No American air ba
 fact_ov('V5_ov_c141', 'PARKED IN THAT CORNER', 'A C-141', 'medical evacuation plane', 'Attack on Udorn, PDF p. 31', bigsize=190)
 fact_ov('V5_ov_pows', 'IT WAS WAITING FOR', '3 pilots', 'that North Vietnam had promised to set free', 'Attack on Udorn, PDF p. 31', bigsize=190, color=GOLD)
 fact_ov('V5_ov_guards', 'BECAUSE THAT PLANE WAS THERE', 'Extra guards', 'and they stopped the attack', 'Attack on Udorn, PDF p. 31', bigsize=120)
-fact_ov('V5_ov_432', 'UDORN', '432d Wing', 'RF-4C and RF-101C reconnaissance jets', 'Attack on Udorn, PDF p. 38', bigsize=150)
+fact_ov('V5_ov_432', 'UDORN', '432nd Wing', 'RF-4C and RF-101C reconnaissance jets', 'Attack on Udorn, PDF p. 38', bigsize=150)
 fact_ov('V5_ov_echo', 'THE MISSION', 'Sentinel Echo', 'a C-141 sent to fly three freed pilots home', 'Attack on Udorn, PDF p. 31', bigsize=120)
 
 fig, ax = canvas(); T(ax, W / 2, 640, 'YOU ARE WATCHING', size=34, font=MONO, color=GOLD, ha='center')
