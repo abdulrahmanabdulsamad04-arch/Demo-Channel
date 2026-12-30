@@ -38,14 +38,29 @@ def put(clip, xy):
     p, sh = clip; img.paste((0, 0, 0), (xy[0] + 10, xy[1] + 14), sh.getchannel('A')); img.paste(p, xy, p)
 # the typed line: "A hostile force of unknown size attacked Udorn RTAFB at 2225 hours the / night of 26 July 1968."
 put(clipping((230, 1985, 2280, 2250), 0.56, 2.5, hl=(1236, 2104, 2108, 2166)), (-150, 478))
-# the real classification stamp from the top of the same page
-put(clipping((760, 115, 1790, 270), 0.50, -4), (36, 26))
+# the real classification stamp: every marking in the report was struck through by hand when it was declassified, which
+# made the first version read as a black smudge. This one, at the foot of PDF page 63, has the lightest strike; only the
+# scan's contrast is raised (levels 15-55) so the printed letters read through the strike. Nothing is redrawn.
+def stamp(width, angle):
+    im = Image.open('/tmp/claude-0/s/442011283251/scratchpad/v5/docs/pg/h63_600.png').convert('L'); w, h = im.size
+    a = np.asarray(im.crop((int(w * .25), int(h * .93), int(w * .75), h)), dtype=float)
+    b = np.clip((a - 15) / 40 * 255, 0, 255)
+    rows = np.where((b < 90).sum(1) > 40)[0]; cols = np.where((b < 90).sum(0) > 8)[0]
+    y0, y1, x0, x1 = rows.min(), rows.max(), cols.min(), cols.max()
+    c = Image.fromarray(b[max(0, y0 - 40):y1 + 40, max(0, x0 - 60):x1 + 60].astype('uint8')).convert('RGB')
+    c = c.resize((width, int(c.height * width / c.width)), Image.LANCZOS)
+    paper = np.array([244, 241, 232], dtype=float); g = np.asarray(c, dtype=float) / 255.0
+    c = Image.fromarray((g * paper).astype('uint8'))
+    pad = 10; p = Image.new('RGB', (c.width + 2 * pad, c.height + 2 * pad), (244, 241, 232)); p.paste(c, (pad, pad))
+    p = p.convert('RGBA'); p.putalpha(255); p = p.rotate(angle, expand=True, resample=Image.BICUBIC)
+    return p, p.getchannel('A').point(lambda v: int(v * 0.6)).filter(ImageFilter.GaussianBlur(10))
+st, sh = stamp(400, -4); img.paste((0, 0, 0), (46, 36), sh); img.paste(st, (36, 22), st)
 d = ImageDraw.Draw(img)
 def word(txt, size, x, y, col):
     f = ImageFont.truetype(ANTON, size); d.text((x + 5, y + 8), txt, font=f, fill=(0, 0, 0), anchor='ls')
     d.text((x, y), txt, font=f, fill=col, anchor='ls', stroke_width=5, stroke_fill=INK)
 if VAR == 'B':
-    word('THEY GOT', 150, 42, 290, CREAM); word('INSIDE.', 150, 42, 440, RUST)
+    word('THEY GOT', 140, 42, 318, CREAM); word('INSIDE.', 140, 42, 458, RUST)
 else:
     word('2225', 200, 42, 330, CREAM); word('HOURS', 120, 42, 455, RUST)
 f = ImageFont.truetype(INTER, 22); t = 'U.S. AIR FORCE FILM · UDORN, 1967'; tw = d.textlength(t, font=f)

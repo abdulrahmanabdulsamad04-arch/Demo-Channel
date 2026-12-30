@@ -171,3 +171,14 @@ The question was why we don't use a bright thumbnail like the winners. Tool: `pr
 - **B is the main thumbnail.** It is bright enough, and it has the face.
 - **D is the backup.** Swap to it if B's click-through at 48 hours is clearly below the channel's other videos.
 - **Limit:** this is not click data.
+
+## B, revised (30 December 2026): a readable SECRET
+
+**The problem:** the owner pointed out that the "SECRET NOFORN" on B read as a black smudge.
+- Every classification marking on all 66 pages of the report was struck through by hand when it was declassified, so no clean stamp exists.
+
+**The fix:**
+- B now uses the single word "SECRET" from the foot of PDF page 63, the marking with the lightest strike.
+- Only the scan's contrast was raised (levels 15–55), so the printed letters read through the strike.
+- The strike still shows as a grey band, so the record stays honest about having been declassified. Nothing is redrawn.
+- The word reads at home-page size. At sidebar size it is small but legible.
