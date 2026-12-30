@@ -182,3 +182,5 @@ The question was why we don't use a bright thumbnail like the winners. Tool: `pr
 - Only the scan's contrast was raised (levels 15–55), so the printed letters read through the strike.
 - The strike still shows as a grey band, so the record stays honest about having been declassified. Nothing is redrawn.
 - The word reads at home-page size. At sidebar size it is small but legible.
+
+**Owner's decision (30 December 2026):** keep the original struck "SECRET NOFORN" from page 32. The page-63 version is withdrawn, and B is back to the version before the revision.
