@@ -1,0 +1,1769 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,2,2,120,120,108,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.41,Cap,,0,0,0,,{\c&H0030C2F2&}At{\c&H00FFFFFF&} twenty-five past ten
+Dialogue: 0,0:00:00.41,0:00:01.03,Cap,,0,0,0,,At {\c&H0030C2F2&}twenty-five{\c&H00FFFFFF&} past ten
+Dialogue: 0,0:00:01.03,0:00:01.39,Cap,,0,0,0,,At twenty-five {\c&H0030C2F2&}past{\c&H00FFFFFF&} ten
+Dialogue: 0,0:00:01.39,0:00:01.71,Cap,,0,0,0,,At twenty-five past {\c&H0030C2F2&}ten{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.71,0:00:01.93,Cap,,0,0,0,,{\c&H0030C2F2&}on{\c&H00FFFFFF&} the night of 26 July 1968,
+Dialogue: 0,0:00:01.93,0:00:02.09,Cap,,0,0,0,,on {\c&H0030C2F2&}the{\c&H00FFFFFF&} night of 26 July 1968,
+Dialogue: 0,0:00:02.09,0:00:02.25,Cap,,0,0,0,,on the {\c&H0030C2F2&}night{\c&H00FFFFFF&} of 26 July 1968,
+Dialogue: 0,0:00:02.25,0:00:02.61,Cap,,0,0,0,,on the night {\c&H0030C2F2&}of{\c&H00FFFFFF&} 26 July 1968,
+Dialogue: 0,0:00:02.61,0:00:03.43,Cap,,0,0,0,,on the night of {\c&H0030C2F2&}26{\c&H00FFFFFF&} July 1968,
+Dialogue: 0,0:00:03.43,0:00:04.03,Cap,,0,0,0,,on the night of 26 {\c&H0030C2F2&}July{\c&H00FFFFFF&} 1968,
+Dialogue: 0,0:00:04.03,0:00:05.34,Cap,,0,0,0,,on the night of 26 July {\c&H0030C2F2&}1968,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.41,0:00:05.87,Cap,,0,0,0,,{\c&H0030C2F2&}gunfire{\c&H00FFFFFF&} opened on the darkest
+Dialogue: 0,0:00:05.87,0:00:06.43,Cap,,0,0,0,,gunfire {\c&H0030C2F2&}opened{\c&H00FFFFFF&} on the darkest
+Dialogue: 0,0:00:06.43,0:00:06.65,Cap,,0,0,0,,gunfire opened {\c&H0030C2F2&}on{\c&H00FFFFFF&} the darkest
+Dialogue: 0,0:00:06.65,0:00:06.87,Cap,,0,0,0,,gunfire opened on {\c&H0030C2F2&}the{\c&H00FFFFFF&} darkest
+Dialogue: 0,0:00:06.87,0:00:07.23,Cap,,0,0,0,,gunfire opened on the {\c&H0030C2F2&}darkest{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.23,0:00:07.63,Cap,,0,0,0,,{\c&H0030C2F2&}corner{\c&H00FFFFFF&} of an American
+Dialogue: 0,0:00:07.63,0:00:07.91,Cap,,0,0,0,,corner {\c&H0030C2F2&}of{\c&H00FFFFFF&} an American
+Dialogue: 0,0:00:07.91,0:00:08.05,Cap,,0,0,0,,corner of {\c&H0030C2F2&}an{\c&H00FFFFFF&} American
+Dialogue: 0,0:00:08.05,0:00:08.53,Cap,,0,0,0,,corner of an {\c&H0030C2F2&}American{\c&H00FFFFFF&}
+Dialogue: 0,0:00:08.53,0:00:08.81,Cap,,0,0,0,,{\c&H0030C2F2&}air{\c&H00FFFFFF&} base in Thailand.
+Dialogue: 0,0:00:08.81,0:00:09.09,Cap,,0,0,0,,air {\c&H0030C2F2&}base{\c&H00FFFFFF&} in Thailand.
+Dialogue: 0,0:00:09.09,0:00:09.43,Cap,,0,0,0,,air base {\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand.
+Dialogue: 0,0:00:09.43,0:00:10.32,Cap,,0,0,0,,air base in {\c&H0030C2F2&}Thailand.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:10.41,0:00:10.77,Cap,,0,0,0,,{\c&H0030C2F2&}Until{\c&H00FFFFFF&} that night,
+Dialogue: 0,0:00:10.77,0:00:11.03,Cap,,0,0,0,,Until {\c&H0030C2F2&}that{\c&H00FFFFFF&} night,
+Dialogue: 0,0:00:11.03,0:00:11.71,Cap,,0,0,0,,Until that {\c&H0030C2F2&}night,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.71,0:00:11.91,Cap,,0,0,0,,{\c&H0030C2F2&}no{\c&H00FFFFFF&} American air base in Thailand
+Dialogue: 0,0:00:11.91,0:00:12.45,Cap,,0,0,0,,no {\c&H0030C2F2&}American{\c&H00FFFFFF&} air base in Thailand
+Dialogue: 0,0:00:12.45,0:00:12.79,Cap,,0,0,0,,no American {\c&H0030C2F2&}air{\c&H00FFFFFF&} base in Thailand
+Dialogue: 0,0:00:12.79,0:00:12.97,Cap,,0,0,0,,no American air {\c&H0030C2F2&}base{\c&H00FFFFFF&} in Thailand
+Dialogue: 0,0:00:12.97,0:00:13.23,Cap,,0,0,0,,no American air base {\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand
+Dialogue: 0,0:00:13.23,0:00:13.65,Cap,,0,0,0,,no American air base in {\c&H0030C2F2&}Thailand{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.65,0:00:13.89,Cap,,0,0,0,,{\c&H0030C2F2&}had{\c&H00FFFFFF&} ever been attacked.
+Dialogue: 0,0:00:13.89,0:00:14.23,Cap,,0,0,0,,had {\c&H0030C2F2&}ever{\c&H00FFFFFF&} been attacked.
+Dialogue: 0,0:00:14.23,0:00:14.45,Cap,,0,0,0,,had ever {\c&H0030C2F2&}been{\c&H00FFFFFF&} attacked.
+Dialogue: 0,0:00:14.45,0:00:15.30,Cap,,0,0,0,,had ever been {\c&H0030C2F2&}attacked.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.45,0:00:15.71,Cap,,0,0,0,,{\c&H0030C2F2&}Parked{\c&H00FFFFFF&} in that corner was a C-141
+Dialogue: 0,0:00:15.71,0:00:15.83,Cap,,0,0,0,,Parked {\c&H0030C2F2&}in{\c&H00FFFFFF&} that corner was a C-141
+Dialogue: 0,0:00:15.83,0:00:16.01,Cap,,0,0,0,,Parked in {\c&H0030C2F2&}that{\c&H00FFFFFF&} corner was a C-141
+Dialogue: 0,0:00:16.01,0:00:16.39,Cap,,0,0,0,,Parked in that {\c&H0030C2F2&}corner{\c&H00FFFFFF&} was a C-141
+Dialogue: 0,0:00:16.39,0:00:16.63,Cap,,0,0,0,,Parked in that corner {\c&H0030C2F2&}was{\c&H00FFFFFF&} a C-141
+Dialogue: 0,0:00:16.63,0:00:16.91,Cap,,0,0,0,,Parked in that corner was {\c&H0030C2F2&}a{\c&H00FFFFFF&} C-141
+Dialogue: 0,0:00:16.91,0:00:17.97,Cap,,0,0,0,,Parked in that corner was a {\c&H0030C2F2&}C-141{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.97,0:00:18.57,Cap,,0,0,0,,{\c&H0030C2F2&}medical{\c&H00FFFFFF&} evacuation plane.
+Dialogue: 0,0:00:18.57,0:00:19.29,Cap,,0,0,0,,medical {\c&H0030C2F2&}evacuation{\c&H00FFFFFF&} plane.
+Dialogue: 0,0:00:19.29,0:00:20.20,Cap,,0,0,0,,medical evacuation {\c&H0030C2F2&}plane.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.53,0:00:20.73,Cap,,0,0,0,,{\c&H0030C2F2&}It{\c&H00FFFFFF&} was waiting for three American
+Dialogue: 0,0:00:20.73,0:00:20.91,Cap,,0,0,0,,It {\c&H0030C2F2&}was{\c&H00FFFFFF&} waiting for three American
+Dialogue: 0,0:00:20.91,0:00:21.17,Cap,,0,0,0,,It was {\c&H0030C2F2&}waiting{\c&H00FFFFFF&} for three American
+Dialogue: 0,0:00:21.17,0:00:21.45,Cap,,0,0,0,,It was waiting {\c&H0030C2F2&}for{\c&H00FFFFFF&} three American
+Dialogue: 0,0:00:21.45,0:00:21.73,Cap,,0,0,0,,It was waiting for {\c&H0030C2F2&}three{\c&H00FFFFFF&} American
+Dialogue: 0,0:00:21.73,0:00:22.29,Cap,,0,0,0,,It was waiting for three {\c&H0030C2F2&}American{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.29,0:00:22.77,Cap,,0,0,0,,{\c&H0030C2F2&}pilots{\c&H00FFFFFF&} that North Vietnam
+Dialogue: 0,0:00:22.77,0:00:23.17,Cap,,0,0,0,,pilots {\c&H0030C2F2&}that{\c&H00FFFFFF&} North Vietnam
+Dialogue: 0,0:00:23.17,0:00:23.47,Cap,,0,0,0,,pilots that {\c&H0030C2F2&}North{\c&H00FFFFFF&} Vietnam
+Dialogue: 0,0:00:23.47,0:00:23.95,Cap,,0,0,0,,pilots that North {\c&H0030C2F2&}Vietnam{\c&H00FFFFFF&}
+Dialogue: 0,0:00:23.95,0:00:24.23,Cap,,0,0,0,,{\c&H0030C2F2&}had{\c&H00FFFFFF&} promised to set free.
+Dialogue: 0,0:00:24.23,0:00:24.63,Cap,,0,0,0,,had {\c&H0030C2F2&}promised{\c&H00FFFFFF&} to set free.
+Dialogue: 0,0:00:24.63,0:00:24.95,Cap,,0,0,0,,had promised {\c&H0030C2F2&}to{\c&H00FFFFFF&} set free.
+Dialogue: 0,0:00:24.95,0:00:25.11,Cap,,0,0,0,,had promised to {\c&H0030C2F2&}set{\c&H00FFFFFF&} free.
+Dialogue: 0,0:00:25.11,0:00:25.86,Cap,,0,0,0,,had promised to set {\c&H0030C2F2&}free.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.91,0:00:26.17,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} weren't coming that night.
+Dialogue: 0,0:00:26.17,0:00:26.41,Cap,,0,0,0,,They {\c&H0030C2F2&}weren't{\c&H00FFFFFF&} coming that night.
+Dialogue: 0,0:00:26.41,0:00:26.77,Cap,,0,0,0,,They weren't {\c&H0030C2F2&}coming{\c&H00FFFFFF&} that night.
+Dialogue: 0,0:00:26.77,0:00:27.05,Cap,,0,0,0,,They weren't coming {\c&H0030C2F2&}that{\c&H00FFFFFF&} night.
+Dialogue: 0,0:00:27.05,0:00:27.47,Cap,,0,0,0,,They weren't coming that {\c&H0030C2F2&}night.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.47,0:00:28.03,Cap,,0,0,0,,{\c&H0030C2F2&}But{\c&H00FFFFFF&} because that plane was there,
+Dialogue: 0,0:00:28.03,0:00:28.45,Cap,,0,0,0,,But {\c&H0030C2F2&}because{\c&H00FFFFFF&} that plane was there,
+Dialogue: 0,0:00:28.45,0:00:28.77,Cap,,0,0,0,,But because {\c&H0030C2F2&}that{\c&H00FFFFFF&} plane was there,
+Dialogue: 0,0:00:28.77,0:00:29.07,Cap,,0,0,0,,But because that {\c&H0030C2F2&}plane{\c&H00FFFFFF&} was there,
+Dialogue: 0,0:00:29.07,0:00:29.33,Cap,,0,0,0,,But because that plane {\c&H0030C2F2&}was{\c&H00FFFFFF&} there,
+Dialogue: 0,0:00:29.33,0:00:29.71,Cap,,0,0,0,,But because that plane was {\c&H0030C2F2&}there,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.71,0:00:30.27,Cap,,0,0,0,,{\c&H0030C2F2&}so{\c&H00FFFFFF&} were the guards
+Dialogue: 0,0:00:30.27,0:00:30.51,Cap,,0,0,0,,so {\c&H0030C2F2&}were{\c&H00FFFFFF&} the guards
+Dialogue: 0,0:00:30.51,0:00:30.73,Cap,,0,0,0,,so were {\c&H0030C2F2&}the{\c&H00FFFFFF&} guards
+Dialogue: 0,0:00:30.73,0:00:31.07,Cap,,0,0,0,,so were the {\c&H0030C2F2&}guards{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.07,0:00:31.27,Cap,,0,0,0,,{\c&H0030C2F2&}who{\c&H00FFFFFF&} stopped the attack.
+Dialogue: 0,0:00:31.27,0:00:31.63,Cap,,0,0,0,,who {\c&H0030C2F2&}stopped{\c&H00FFFFFF&} the attack.
+Dialogue: 0,0:00:31.63,0:00:31.85,Cap,,0,0,0,,who stopped {\c&H0030C2F2&}the{\c&H00FFFFFF&} attack.
+Dialogue: 0,0:00:31.85,0:00:32.66,Cap,,0,0,0,,who stopped the {\c&H0030C2F2&}attack.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.93,0:00:33.11,Cap,,0,0,0,,{\c&H0030C2F2&}This{\c&H00FFFFFF&} is Olive Drab Years.
+Dialogue: 0,0:00:33.11,0:00:33.43,Cap,,0,0,0,,This {\c&H0030C2F2&}is{\c&H00FFFFFF&} Olive Drab Years.
+Dialogue: 0,0:00:33.43,0:00:33.87,Cap,,0,0,0,,This is {\c&H0030C2F2&}Olive{\c&H00FFFFFF&} Drab Years.
+Dialogue: 0,0:00:33.87,0:00:34.17,Cap,,0,0,0,,This is Olive {\c&H0030C2F2&}Drab{\c&H00FFFFFF&} Years.
+Dialogue: 0,0:00:34.17,0:00:34.59,Cap,,0,0,0,,This is Olive Drab {\c&H0030C2F2&}Years.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.59,0:00:35.23,Cap,,0,0,0,,{\c&H0030C2F2&}We{\c&H00FFFFFF&} tell what service in the 1960s
+Dialogue: 0,0:00:35.23,0:00:35.49,Cap,,0,0,0,,We {\c&H0030C2F2&}tell{\c&H00FFFFFF&} what service in the 1960s
+Dialogue: 0,0:00:35.49,0:00:35.71,Cap,,0,0,0,,We tell {\c&H0030C2F2&}what{\c&H00FFFFFF&} service in the 1960s
+Dialogue: 0,0:00:35.71,0:00:36.13,Cap,,0,0,0,,We tell what {\c&H0030C2F2&}service{\c&H00FFFFFF&} in the 1960s
+Dialogue: 0,0:00:36.13,0:00:36.37,Cap,,0,0,0,,We tell what service {\c&H0030C2F2&}in{\c&H00FFFFFF&} the 1960s
+Dialogue: 0,0:00:36.37,0:00:36.53,Cap,,0,0,0,,We tell what service in {\c&H0030C2F2&}the{\c&H00FFFFFF&} 1960s
+Dialogue: 0,0:00:36.53,0:00:37.53,Cap,,0,0,0,,We tell what service in the {\c&H0030C2F2&}1960s{\c&H00FFFFFF&}
+Dialogue: 0,0:00:37.53,0:00:37.71,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} really like, from the record.
+Dialogue: 0,0:00:37.71,0:00:38.05,Cap,,0,0,0,,was {\c&H0030C2F2&}really{\c&H00FFFFFF&} like, from the record.
+Dialogue: 0,0:00:38.05,0:00:38.45,Cap,,0,0,0,,was really {\c&H0030C2F2&}like,{\c&H00FFFFFF&} from the record.
+Dialogue: 0,0:00:38.45,0:00:38.85,Cap,,0,0,0,,was really like, {\c&H0030C2F2&}from{\c&H00FFFFFF&} the record.
+Dialogue: 0,0:00:38.85,0:00:39.07,Cap,,0,0,0,,was really like, from {\c&H0030C2F2&}the{\c&H00FFFFFF&} record.
+Dialogue: 0,0:00:39.07,0:00:39.84,Cap,,0,0,0,,was really like, from the {\c&H0030C2F2&}record.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:40.11,0:00:40.71,Cap,,0,0,0,,{\c&H0030C2F2&}Most{\c&H00FFFFFF&} people who watch this
+Dialogue: 0,0:00:40.71,0:00:40.99,Cap,,0,0,0,,Most {\c&H0030C2F2&}people{\c&H00FFFFFF&} who watch this
+Dialogue: 0,0:00:40.99,0:00:41.21,Cap,,0,0,0,,Most people {\c&H0030C2F2&}who{\c&H00FFFFFF&} watch this
+Dialogue: 0,0:00:41.21,0:00:41.47,Cap,,0,0,0,,Most people who {\c&H0030C2F2&}watch{\c&H00FFFFFF&} this
+Dialogue: 0,0:00:41.47,0:00:41.71,Cap,,0,0,0,,Most people who watch {\c&H0030C2F2&}this{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.71,0:00:42.13,Cap,,0,0,0,,{\c&H0030C2F2&}channel{\c&H00FFFFFF&} haven't subscribed yet.
+Dialogue: 0,0:00:42.13,0:00:42.61,Cap,,0,0,0,,channel {\c&H0030C2F2&}haven't{\c&H00FFFFFF&} subscribed yet.
+Dialogue: 0,0:00:42.61,0:00:43.15,Cap,,0,0,0,,channel haven't {\c&H0030C2F2&}subscribed{\c&H00FFFFFF&} yet.
+Dialogue: 0,0:00:43.15,0:00:43.71,Cap,,0,0,0,,channel haven't subscribed {\c&H0030C2F2&}yet.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:43.71,0:00:44.11,Cap,,0,0,0,,{\c&H0030C2F2&}If{\c&H00FFFFFF&} this is your kind of story,
+Dialogue: 0,0:00:44.11,0:00:44.31,Cap,,0,0,0,,If {\c&H0030C2F2&}this{\c&H00FFFFFF&} is your kind of story,
+Dialogue: 0,0:00:44.31,0:00:44.51,Cap,,0,0,0,,If this {\c&H0030C2F2&}is{\c&H00FFFFFF&} your kind of story,
+Dialogue: 0,0:00:44.51,0:00:44.67,Cap,,0,0,0,,If this is {\c&H0030C2F2&}your{\c&H00FFFFFF&} kind of story,
+Dialogue: 0,0:00:44.67,0:00:44.93,Cap,,0,0,0,,If this is your {\c&H0030C2F2&}kind{\c&H00FFFFFF&} of story,
+Dialogue: 0,0:00:44.93,0:00:45.09,Cap,,0,0,0,,If this is your kind {\c&H0030C2F2&}of{\c&H00FFFFFF&} story,
+Dialogue: 0,0:00:45.09,0:00:45.55,Cap,,0,0,0,,If this is your kind of {\c&H0030C2F2&}story,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.55,0:00:46.05,Cap,,0,0,0,,{\c&H0030C2F2&}tap{\c&H00FFFFFF&} subscribe.
+Dialogue: 0,0:00:46.05,0:00:46.71,Cap,,0,0,0,,tap {\c&H0030C2F2&}subscribe.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.71,0:00:47.33,Cap,,0,0,0,,{\c&H0030C2F2&}It's{\c&H00FFFFFF&} free, and it's how
+Dialogue: 0,0:00:47.33,0:00:47.63,Cap,,0,0,0,,It's {\c&H0030C2F2&}free,{\c&H00FFFFFF&} and it's how
+Dialogue: 0,0:00:47.63,0:00:48.21,Cap,,0,0,0,,It's free, {\c&H0030C2F2&}and{\c&H00FFFFFF&} it's how
+Dialogue: 0,0:00:48.21,0:00:48.41,Cap,,0,0,0,,It's free, and {\c&H0030C2F2&}it's{\c&H00FFFFFF&} how
+Dialogue: 0,0:00:48.41,0:00:48.57,Cap,,0,0,0,,It's free, and it's {\c&H0030C2F2&}how{\c&H00FFFFFF&}
+Dialogue: 0,0:00:48.57,0:00:48.81,Cap,,0,0,0,,{\c&H0030C2F2&}this{\c&H00FFFFFF&} record keeps growing.
+Dialogue: 0,0:00:48.81,0:00:49.15,Cap,,0,0,0,,this {\c&H0030C2F2&}record{\c&H00FFFFFF&} keeps growing.
+Dialogue: 0,0:00:49.15,0:00:49.47,Cap,,0,0,0,,this record {\c&H0030C2F2&}keeps{\c&H00FFFFFF&} growing.
+Dialogue: 0,0:00:49.47,0:00:50.03,Cap,,0,0,0,,this record keeps {\c&H0030C2F2&}growing.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.03,0:00:51.36,Cap,,0,0,0,,{\c&H0030C2F2&}Tonight:{\c&H00FFFFFF&}
+Dialogue: 0,0:00:51.73,0:00:51.85,Cap,,0,0,0,,{\c&H0030C2F2&}one{\c&H00FFFFFF&} night at Udorn,
+Dialogue: 0,0:00:51.85,0:00:52.11,Cap,,0,0,0,,one {\c&H0030C2F2&}night{\c&H00FFFFFF&} at Udorn,
+Dialogue: 0,0:00:52.11,0:00:52.27,Cap,,0,0,0,,one night {\c&H0030C2F2&}at{\c&H00FFFFFF&} Udorn,
+Dialogue: 0,0:00:52.27,0:00:53.14,Cap,,0,0,0,,one night at {\c&H0030C2F2&}Udorn,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:53.31,0:00:53.49,Cap,,0,0,0,,{\c&H0030C2F2&}hour{\c&H00FFFFFF&} by hour,
+Dialogue: 0,0:00:53.49,0:00:53.77,Cap,,0,0,0,,hour {\c&H0030C2F2&}by{\c&H00FFFFFF&} hour,
+Dialogue: 0,0:00:53.77,0:00:54.66,Cap,,0,0,0,,hour by {\c&H0030C2F2&}hour,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:54.69,0:00:54.83,Cap,,0,0,0,,{\c&H0030C2F2&}from{\c&H00FFFFFF&} the Air Force's own report.
+Dialogue: 0,0:00:54.83,0:00:55.05,Cap,,0,0,0,,from {\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force's own report.
+Dialogue: 0,0:00:55.05,0:00:55.23,Cap,,0,0,0,,from the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force's own report.
+Dialogue: 0,0:00:55.23,0:00:55.83,Cap,,0,0,0,,from the Air {\c&H0030C2F2&}Force's{\c&H00FFFFFF&} own report.
+Dialogue: 0,0:00:55.83,0:00:56.03,Cap,,0,0,0,,from the Air Force's {\c&H0030C2F2&}own{\c&H00FFFFFF&} report.
+Dialogue: 0,0:00:56.03,0:00:56.92,Cap,,0,0,0,,from the Air Force's own {\c&H0030C2F2&}report.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:57.23,0:00:57.33,Cap,,0,0,0,,{\c&H0030C2F2&}It{\c&H00FFFFFF&} was written in 1968,
+Dialogue: 0,0:00:57.33,0:00:57.53,Cap,,0,0,0,,It {\c&H0030C2F2&}was{\c&H00FFFFFF&} written in 1968,
+Dialogue: 0,0:00:57.53,0:00:57.77,Cap,,0,0,0,,It was {\c&H0030C2F2&}written{\c&H00FFFFFF&} in 1968,
+Dialogue: 0,0:00:57.77,0:00:58.03,Cap,,0,0,0,,It was written {\c&H0030C2F2&}in{\c&H00FFFFFF&} 1968,
+Dialogue: 0,0:00:58.03,0:00:59.07,Cap,,0,0,0,,It was written in {\c&H0030C2F2&}1968,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:59.07,0:00:59.79,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} marked secret.
+Dialogue: 0,0:00:59.79,0:01:00.17,Cap,,0,0,0,,and {\c&H0030C2F2&}marked{\c&H00FFFFFF&} secret.
+Dialogue: 0,0:01:00.17,0:01:01.14,Cap,,0,0,0,,and marked {\c&H0030C2F2&}secret.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:02.63,0:01:03.09,Cap,,0,0,0,,{\c&H0030C2F2&}From{\c&H00FFFFFF&} bases in Thailand,
+Dialogue: 0,0:01:03.09,0:01:03.45,Cap,,0,0,0,,From {\c&H0030C2F2&}bases{\c&H00FFFFFF&} in Thailand,
+Dialogue: 0,0:01:03.45,0:01:03.81,Cap,,0,0,0,,From bases {\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand,
+Dialogue: 0,0:01:03.81,0:01:04.64,Cap,,0,0,0,,From bases in {\c&H0030C2F2&}Thailand,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:04.71,0:01:04.83,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force flew against
+Dialogue: 0,0:01:04.83,0:01:05.01,Cap,,0,0,0,,the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force flew against
+Dialogue: 0,0:01:05.01,0:01:05.39,Cap,,0,0,0,,the Air {\c&H0030C2F2&}Force{\c&H00FFFFFF&} flew against
+Dialogue: 0,0:01:05.39,0:01:05.77,Cap,,0,0,0,,the Air Force {\c&H0030C2F2&}flew{\c&H00FFFFFF&} against
+Dialogue: 0,0:01:05.77,0:01:06.19,Cap,,0,0,0,,the Air Force flew {\c&H0030C2F2&}against{\c&H00FFFFFF&}
+Dialogue: 0,0:01:06.19,0:01:06.55,Cap,,0,0,0,,{\c&H0030C2F2&}North{\c&H00FFFFFF&} Vietnam and Laos.
+Dialogue: 0,0:01:06.55,0:01:07.09,Cap,,0,0,0,,North {\c&H0030C2F2&}Vietnam{\c&H00FFFFFF&} and Laos.
+Dialogue: 0,0:01:07.09,0:01:07.43,Cap,,0,0,0,,North Vietnam {\c&H0030C2F2&}and{\c&H00FFFFFF&} Laos.
+Dialogue: 0,0:01:07.43,0:01:08.12,Cap,,0,0,0,,North Vietnam and {\c&H0030C2F2&}Laos.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.33,0:01:08.39,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} Thai bases were closer
+Dialogue: 0,0:01:08.39,0:01:08.69,Cap,,0,0,0,,The {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} bases were closer
+Dialogue: 0,0:01:08.69,0:01:09.03,Cap,,0,0,0,,The Thai {\c&H0030C2F2&}bases{\c&H00FFFFFF&} were closer
+Dialogue: 0,0:01:09.03,0:01:09.31,Cap,,0,0,0,,The Thai bases {\c&H0030C2F2&}were{\c&H00FFFFFF&} closer
+Dialogue: 0,0:01:09.31,0:01:09.69,Cap,,0,0,0,,The Thai bases were {\c&H0030C2F2&}closer{\c&H00FFFFFF&}
+Dialogue: 0,0:01:09.69,0:01:09.93,Cap,,0,0,0,,{\c&H0030C2F2&}to{\c&H00FFFFFF&} the targets than most
+Dialogue: 0,0:01:09.93,0:01:10.13,Cap,,0,0,0,,to {\c&H0030C2F2&}the{\c&H00FFFFFF&} targets than most
+Dialogue: 0,0:01:10.13,0:01:10.51,Cap,,0,0,0,,to the {\c&H0030C2F2&}targets{\c&H00FFFFFF&} than most
+Dialogue: 0,0:01:10.51,0:01:10.79,Cap,,0,0,0,,to the targets {\c&H0030C2F2&}than{\c&H00FFFFFF&} most
+Dialogue: 0,0:01:10.79,0:01:11.09,Cap,,0,0,0,,to the targets than {\c&H0030C2F2&}most{\c&H00FFFFFF&}
+Dialogue: 0,0:01:11.09,0:01:11.49,Cap,,0,0,0,,{\c&H0030C2F2&}bases{\c&H00FFFFFF&} in South Vietnam.
+Dialogue: 0,0:01:11.49,0:01:11.83,Cap,,0,0,0,,bases {\c&H0030C2F2&}in{\c&H00FFFFFF&} South Vietnam.
+Dialogue: 0,0:01:11.83,0:01:12.11,Cap,,0,0,0,,bases in {\c&H0030C2F2&}South{\c&H00FFFFFF&} Vietnam.
+Dialogue: 0,0:01:12.11,0:01:12.71,Cap,,0,0,0,,bases in South {\c&H0030C2F2&}Vietnam.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:12.71,0:01:13.31,Cap,,0,0,0,,{\c&H0030C2F2&}And{\c&H00FFFFFF&} the Americans there,
+Dialogue: 0,0:01:13.31,0:01:13.47,Cap,,0,0,0,,And {\c&H0030C2F2&}the{\c&H00FFFFFF&} Americans there,
+Dialogue: 0,0:01:13.47,0:01:13.95,Cap,,0,0,0,,And the {\c&H0030C2F2&}Americans{\c&H00FFFFFF&} there,
+Dialogue: 0,0:01:13.95,0:01:14.61,Cap,,0,0,0,,And the Americans {\c&H0030C2F2&}there,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:14.61,0:01:14.79,Cap,,0,0,0,,{\c&H0030C2F2&}in{\c&H00FFFFFF&} the report's words,
+Dialogue: 0,0:01:14.79,0:01:14.95,Cap,,0,0,0,,in {\c&H0030C2F2&}the{\c&H00FFFFFF&} report's words,
+Dialogue: 0,0:01:14.95,0:01:15.51,Cap,,0,0,0,,in the {\c&H0030C2F2&}report's{\c&H00FFFFFF&} words,
+Dialogue: 0,0:01:15.51,0:01:16.18,Cap,,0,0,0,,in the report's {\c&H0030C2F2&}words,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:16.33,0:01:16.85,Cap,,0,0,0,,{\c&H0030C2F2&}"enjoyed{\c&H00FFFFFF&} relative immunity
+Dialogue: 0,0:01:16.85,0:01:17.47,Cap,,0,0,0,,"enjoyed {\c&H0030C2F2&}relative{\c&H00FFFFFF&} immunity
+Dialogue: 0,0:01:17.47,0:01:18.07,Cap,,0,0,0,,"enjoyed relative {\c&H0030C2F2&}immunity{\c&H00FFFFFF&}
+Dialogue: 0,0:01:18.07,0:01:18.43,Cap,,0,0,0,,{\c&H0030C2F2&}from{\c&H00FFFFFF&} enemy attacks."
+Dialogue: 0,0:01:18.43,0:01:18.81,Cap,,0,0,0,,from {\c&H0030C2F2&}enemy{\c&H00FFFFFF&} attacks."
+Dialogue: 0,0:01:18.81,0:01:19.75,Cap,,0,0,0,,from enemy {\c&H0030C2F2&}attacks."{\c&H00FFFFFF&}
+Dialogue: 0,0:01:19.75,0:01:19.99,Cap,,0,0,0,,{\c&H0030C2F2&}But{\c&H00FFFFFF&} the bases were not
+Dialogue: 0,0:01:19.99,0:01:20.19,Cap,,0,0,0,,But {\c&H0030C2F2&}the{\c&H00FFFFFF&} bases were not
+Dialogue: 0,0:01:20.19,0:01:20.53,Cap,,0,0,0,,But the {\c&H0030C2F2&}bases{\c&H00FFFFFF&} were not
+Dialogue: 0,0:01:20.53,0:01:20.81,Cap,,0,0,0,,But the bases {\c&H0030C2F2&}were{\c&H00FFFFFF&} not
+Dialogue: 0,0:01:20.81,0:01:21.11,Cap,,0,0,0,,But the bases were {\c&H0030C2F2&}not{\c&H00FFFFFF&}
+Dialogue: 0,0:01:21.11,0:01:21.37,Cap,,0,0,0,,{\c&H0030C2F2&}theirs{\c&H00FFFFFF&} to defend.
+Dialogue: 0,0:01:21.37,0:01:21.67,Cap,,0,0,0,,theirs {\c&H0030C2F2&}to{\c&H00FFFFFF&} defend.
+Dialogue: 0,0:01:21.67,0:01:22.48,Cap,,0,0,0,,theirs to {\c&H0030C2F2&}defend.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:22.55,0:01:22.81,Cap,,0,0,0,,{\c&H0030C2F2&}Under{\c&H00FFFFFF&} the agreements
+Dialogue: 0,0:01:22.81,0:01:23.07,Cap,,0,0,0,,Under {\c&H0030C2F2&}the{\c&H00FFFFFF&} agreements
+Dialogue: 0,0:01:23.07,0:01:23.49,Cap,,0,0,0,,Under the {\c&H0030C2F2&}agreements{\c&H00FFFFFF&}
+Dialogue: 0,0:01:23.49,0:01:23.99,Cap,,0,0,0,,{\c&H0030C2F2&}between{\c&H00FFFFFF&} the two countries,
+Dialogue: 0,0:01:23.99,0:01:24.19,Cap,,0,0,0,,between {\c&H0030C2F2&}the{\c&H00FFFFFF&} two countries,
+Dialogue: 0,0:01:24.19,0:01:24.41,Cap,,0,0,0,,between the {\c&H0030C2F2&}two{\c&H00FFFFFF&} countries,
+Dialogue: 0,0:01:24.41,0:01:25.32,Cap,,0,0,0,,between the two {\c&H0030C2F2&}countries,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:25.45,0:01:25.87,Cap,,0,0,0,,{\c&H0030C2F2&}defending{\c&H00FFFFFF&} them
+Dialogue: 0,0:01:25.87,0:01:26.27,Cap,,0,0,0,,defending {\c&H0030C2F2&}them{\c&H00FFFFFF&}
+Dialogue: 0,0:01:26.27,0:01:26.83,Cap,,0,0,0,,{\c&H0030C2F2&}belonged{\c&H00FFFFFF&} to Thailand.
+Dialogue: 0,0:01:26.83,0:01:27.15,Cap,,0,0,0,,belonged {\c&H0030C2F2&}to{\c&H00FFFFFF&} Thailand.
+Dialogue: 0,0:01:27.15,0:01:28.08,Cap,,0,0,0,,belonged to {\c&H0030C2F2&}Thailand.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:28.41,0:01:28.57,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} report gives the reason:
+Dialogue: 0,0:01:28.57,0:01:28.97,Cap,,0,0,0,,The {\c&H0030C2F2&}report{\c&H00FFFFFF&} gives the reason:
+Dialogue: 0,0:01:28.97,0:01:29.31,Cap,,0,0,0,,The report {\c&H0030C2F2&}gives{\c&H00FFFFFF&} the reason:
+Dialogue: 0,0:01:29.31,0:01:29.53,Cap,,0,0,0,,The report gives {\c&H0030C2F2&}the{\c&H00FFFFFF&} reason:
+Dialogue: 0,0:01:29.53,0:01:29.93,Cap,,0,0,0,,The report gives the {\c&H0030C2F2&}reason:{\c&H00FFFFFF&}
+Dialogue: 0,0:01:29.93,0:01:30.69,Cap,,0,0,0,,{\c&H0030C2F2&}"no{\c&H00FFFFFF&} foreign force could
+Dialogue: 0,0:01:30.69,0:01:31.15,Cap,,0,0,0,,"no {\c&H0030C2F2&}foreign{\c&H00FFFFFF&} force could
+Dialogue: 0,0:01:31.15,0:01:31.53,Cap,,0,0,0,,"no foreign {\c&H0030C2F2&}force{\c&H00FFFFFF&} could
+Dialogue: 0,0:01:31.53,0:01:31.75,Cap,,0,0,0,,"no foreign force {\c&H0030C2F2&}could{\c&H00FFFFFF&}
+Dialogue: 0,0:01:31.75,0:01:32.05,Cap,,0,0,0,,{\c&H0030C2F2&}bear{\c&H00FFFFFF&} arms on Thai soil."
+Dialogue: 0,0:01:32.05,0:01:32.49,Cap,,0,0,0,,bear {\c&H0030C2F2&}arms{\c&H00FFFFFF&} on Thai soil."
+Dialogue: 0,0:01:32.49,0:01:32.85,Cap,,0,0,0,,bear arms {\c&H0030C2F2&}on{\c&H00FFFFFF&} Thai soil."
+Dialogue: 0,0:01:32.85,0:01:33.09,Cap,,0,0,0,,bear arms on {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} soil."
+Dialogue: 0,0:01:33.09,0:01:33.96,Cap,,0,0,0,,bear arms on Thai {\c&H0030C2F2&}soil."{\c&H00FFFFFF&}
+Dialogue: 0,0:01:34.13,0:01:34.55,Cap,,0,0,0,,{\c&H0030C2F2&}American{\c&H00FFFFFF&} security police
+Dialogue: 0,0:01:34.55,0:01:35.05,Cap,,0,0,0,,American {\c&H0030C2F2&}security{\c&H00FFFFFF&} police
+Dialogue: 0,0:01:35.05,0:01:35.49,Cap,,0,0,0,,American security {\c&H0030C2F2&}police{\c&H00FFFFFF&}
+Dialogue: 0,0:01:35.49,0:01:35.85,Cap,,0,0,0,,{\c&H0030C2F2&}guarded{\c&H00FFFFFF&} the most important
+Dialogue: 0,0:01:35.85,0:01:36.09,Cap,,0,0,0,,guarded {\c&H0030C2F2&}the{\c&H00FFFFFF&} most important
+Dialogue: 0,0:01:36.09,0:01:36.33,Cap,,0,0,0,,guarded the {\c&H0030C2F2&}most{\c&H00FFFFFF&} important
+Dialogue: 0,0:01:36.33,0:01:36.83,Cap,,0,0,0,,guarded the most {\c&H0030C2F2&}important{\c&H00FFFFFF&}
+Dialogue: 0,0:01:36.83,0:01:37.41,Cap,,0,0,0,,{\c&H0030C2F2&}American{\c&H00FFFFFF&} aircraft and equipment,
+Dialogue: 0,0:01:37.41,0:01:37.91,Cap,,0,0,0,,American {\c&H0030C2F2&}aircraft{\c&H00FFFFFF&} and equipment,
+Dialogue: 0,0:01:37.91,0:01:38.21,Cap,,0,0,0,,American aircraft {\c&H0030C2F2&}and{\c&H00FFFFFF&} equipment,
+Dialogue: 0,0:01:38.21,0:01:38.65,Cap,,0,0,0,,American aircraft and {\c&H0030C2F2&}equipment,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:38.65,0:01:39.33,Cap,,0,0,0,,{\c&H0030C2F2&}inside{\c&H00FFFFFF&} the fence.
+Dialogue: 0,0:01:39.33,0:01:39.69,Cap,,0,0,0,,inside {\c&H0030C2F2&}the{\c&H00FFFFFF&} fence.
+Dialogue: 0,0:01:39.69,0:01:40.32,Cap,,0,0,0,,inside the {\c&H0030C2F2&}fence.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:40.59,0:01:40.97,Cap,,0,0,0,,{\c&H0030C2F2&}Outside{\c&H00FFFFFF&} it,
+Dialogue: 0,0:01:40.97,0:01:41.37,Cap,,0,0,0,,Outside {\c&H0030C2F2&}it,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:41.37,0:01:41.45,Cap,,0,0,0,,{\c&H0030C2F2&}they{\c&H00FFFFFF&} were not allowed to patrol.
+Dialogue: 0,0:01:41.45,0:01:41.57,Cap,,0,0,0,,they {\c&H0030C2F2&}were{\c&H00FFFFFF&} not allowed to patrol.
+Dialogue: 0,0:01:41.57,0:01:41.77,Cap,,0,0,0,,they were {\c&H0030C2F2&}not{\c&H00FFFFFF&} allowed to patrol.
+Dialogue: 0,0:01:41.77,0:01:42.09,Cap,,0,0,0,,they were not {\c&H0030C2F2&}allowed{\c&H00FFFFFF&} to patrol.
+Dialogue: 0,0:01:42.09,0:01:42.29,Cap,,0,0,0,,they were not allowed {\c&H0030C2F2&}to{\c&H00FFFFFF&} patrol.
+Dialogue: 0,0:01:42.29,0:01:43.08,Cap,,0,0,0,,they were not allowed to {\c&H0030C2F2&}patrol.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:43.63,0:01:43.85,Cap,,0,0,0,,{\c&H0030C2F2&}In{\c&H00FFFFFF&} 1966 alone,
+Dialogue: 0,0:01:43.85,0:01:44.69,Cap,,0,0,0,,In {\c&H0030C2F2&}1966{\c&H00FFFFFF&} alone,
+Dialogue: 0,0:01:44.69,0:01:45.82,Cap,,0,0,0,,In 1966 {\c&H0030C2F2&}alone,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:45.91,0:01:46.39,Cap,,0,0,0,,{\c&H0030C2F2&}American{\c&H00FFFFFF&} resources in Thailand
+Dialogue: 0,0:01:46.39,0:01:46.95,Cap,,0,0,0,,American {\c&H0030C2F2&}resources{\c&H00FFFFFF&} in Thailand
+Dialogue: 0,0:01:46.95,0:01:47.21,Cap,,0,0,0,,American resources {\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand
+Dialogue: 0,0:01:47.21,0:01:47.75,Cap,,0,0,0,,American resources in {\c&H0030C2F2&}Thailand{\c&H00FFFFFF&}
+Dialogue: 0,0:01:47.75,0:01:48.13,Cap,,0,0,0,,{\c&H0030C2F2&}grew{\c&H00FFFFFF&} by three hundred percent.
+Dialogue: 0,0:01:48.13,0:01:48.43,Cap,,0,0,0,,grew {\c&H0030C2F2&}by{\c&H00FFFFFF&} three hundred percent.
+Dialogue: 0,0:01:48.43,0:01:49.99,Cap,,0,0,0,,grew by three {\c&H0030C2F2&}hundred{\c&H00FFFFFF&} percent.
+Dialogue: 0,0:01:49.99,0:01:50.75,Cap,,0,0,0,,{\c&H0030C2F2&}Plans{\c&H00FFFFFF&} for fences,
+Dialogue: 0,0:01:50.75,0:01:51.05,Cap,,0,0,0,,Plans {\c&H0030C2F2&}for{\c&H00FFFFFF&} fences,
+Dialogue: 0,0:01:51.05,0:01:51.90,Cap,,0,0,0,,Plans for {\c&H0030C2F2&}fences,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:52.09,0:01:53.14,Cap,,0,0,0,,watch {\c&H0030C2F2&}towers,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:53.31,0:01:53.79,Cap,,0,0,0,,{\c&H0030C2F2&}bunkers{\c&H00FFFFFF&} and lights
+Dialogue: 0,0:01:53.79,0:01:54.09,Cap,,0,0,0,,bunkers {\c&H0030C2F2&}and{\c&H00FFFFFF&} lights
+Dialogue: 0,0:01:54.09,0:01:54.41,Cap,,0,0,0,,bunkers and {\c&H0030C2F2&}lights{\c&H00FFFFFF&}
+Dialogue: 0,0:01:54.41,0:01:54.85,Cap,,0,0,0,,{\c&H0030C2F2&}waited{\c&H00FFFFFF&} on money.
+Dialogue: 0,0:01:54.85,0:01:55.17,Cap,,0,0,0,,waited {\c&H0030C2F2&}on{\c&H00FFFFFF&} money.
+Dialogue: 0,0:01:55.17,0:01:55.51,Cap,,0,0,0,,waited on {\c&H0030C2F2&}money.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:55.51,0:01:56.03,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} latest request for that money,
+Dialogue: 0,0:01:56.03,0:01:56.39,Cap,,0,0,0,,The {\c&H0030C2F2&}latest{\c&H00FFFFFF&} request for that money,
+Dialogue: 0,0:01:56.39,0:01:56.89,Cap,,0,0,0,,The latest {\c&H0030C2F2&}request{\c&H00FFFFFF&} for that money,
+Dialogue: 0,0:01:56.89,0:01:57.17,Cap,,0,0,0,,The latest request {\c&H0030C2F2&}for{\c&H00FFFFFF&} that money,
+Dialogue: 0,0:01:57.17,0:01:57.35,Cap,,0,0,0,,The latest request for {\c&H0030C2F2&}that{\c&H00FFFFFF&} money,
+Dialogue: 0,0:01:57.35,0:01:57.73,Cap,,0,0,0,,The latest request for that {\c&H0030C2F2&}money,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:57.73,0:01:57.81,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} report found,
+Dialogue: 0,0:01:57.81,0:01:58.15,Cap,,0,0,0,,the {\c&H0030C2F2&}report{\c&H00FFFFFF&} found,
+Dialogue: 0,0:01:58.15,0:01:58.93,Cap,,0,0,0,,the report {\c&H0030C2F2&}found,{\c&H00FFFFFF&}
+Dialogue: 0,0:01:58.93,0:01:59.21,Cap,,0,0,0,,{\c&H0030C2F2&}had{\c&H00FFFFFF&} already been turned down.
+Dialogue: 0,0:01:59.21,0:01:59.71,Cap,,0,0,0,,had {\c&H0030C2F2&}already{\c&H00FFFFFF&} been turned down.
+Dialogue: 0,0:01:59.71,0:02:00.01,Cap,,0,0,0,,had already {\c&H0030C2F2&}been{\c&H00FFFFFF&} turned down.
+Dialogue: 0,0:02:00.01,0:02:00.27,Cap,,0,0,0,,had already been {\c&H0030C2F2&}turned{\c&H00FFFFFF&} down.
+Dialogue: 0,0:02:00.27,0:02:01.12,Cap,,0,0,0,,had already been turned {\c&H0030C2F2&}down.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:01.13,0:02:01.29,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} threat was growing.
+Dialogue: 0,0:02:01.29,0:02:01.59,Cap,,0,0,0,,The {\c&H0030C2F2&}threat{\c&H00FFFFFF&} was growing.
+Dialogue: 0,0:02:01.59,0:02:01.93,Cap,,0,0,0,,The threat {\c&H0030C2F2&}was{\c&H00FFFFFF&} growing.
+Dialogue: 0,0:02:01.93,0:02:02.68,Cap,,0,0,0,,The threat was {\c&H0030C2F2&}growing.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:02.77,0:02:02.85,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} report counted about
+Dialogue: 0,0:02:02.85,0:02:03.21,Cap,,0,0,0,,The {\c&H0030C2F2&}report{\c&H00FFFFFF&} counted about
+Dialogue: 0,0:02:03.21,0:02:03.61,Cap,,0,0,0,,The report {\c&H0030C2F2&}counted{\c&H00FFFFFF&} about
+Dialogue: 0,0:02:03.61,0:02:03.93,Cap,,0,0,0,,The report counted {\c&H0030C2F2&}about{\c&H00FFFFFF&}
+Dialogue: 0,0:02:03.93,0:02:04.35,Cap,,0,0,0,,{\c&H0030C2F2&}two{\c&H00FFFFFF&} thousand five hundred
+Dialogue: 0,0:02:04.35,0:02:05.41,Cap,,0,0,0,,two thousand five {\c&H0030C2F2&}hundred{\c&H00FFFFFF&}
+Dialogue: 0,0:02:05.41,0:02:06.11,Cap,,0,0,0,,{\c&H0030C2F2&}hard-core{\c&H00FFFFFF&} communist insurgents
+Dialogue: 0,0:02:06.11,0:02:06.79,Cap,,0,0,0,,hard-core {\c&H0030C2F2&}communist{\c&H00FFFFFF&} insurgents
+Dialogue: 0,0:02:06.79,0:02:07.41,Cap,,0,0,0,,hard-core communist {\c&H0030C2F2&}insurgents{\c&H00FFFFFF&}
+Dialogue: 0,0:02:07.41,0:02:07.71,Cap,,0,0,0,,{\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand, and thirteen
+Dialogue: 0,0:02:07.71,0:02:08.23,Cap,,0,0,0,,in {\c&H0030C2F2&}Thailand,{\c&H00FFFFFF&} and thirteen
+Dialogue: 0,0:02:08.23,0:02:08.81,Cap,,0,0,0,,in Thailand, {\c&H0030C2F2&}and{\c&H00FFFFFF&} thirteen
+Dialogue: 0,0:02:08.81,0:02:09.39,Cap,,0,0,0,,in Thailand, and {\c&H0030C2F2&}thirteen{\c&H00FFFFFF&}
+Dialogue: 0,0:02:09.39,0:02:10.01,Cap,,0,0,0,,{\c&H0030C2F2&}thousand{\c&H00FFFFFF&} sympathizers.
+Dialogue: 0,0:02:10.01,0:02:11.22,Cap,,0,0,0,,thousand {\c&H0030C2F2&}sympathizers.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:11.57,0:02:11.85,Cap,,0,0,0,,{\c&H0030C2F2&}Armed{\c&H00FFFFFF&} clashes inside
+Dialogue: 0,0:02:11.85,0:02:12.33,Cap,,0,0,0,,Armed {\c&H0030C2F2&}clashes{\c&H00FFFFFF&} inside
+Dialogue: 0,0:02:12.33,0:02:12.89,Cap,,0,0,0,,Armed clashes {\c&H0030C2F2&}inside{\c&H00FFFFFF&}
+Dialogue: 0,0:02:12.89,0:02:13.11,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} country rose from a hundred
+Dialogue: 0,0:02:13.11,0:02:13.45,Cap,,0,0,0,,the {\c&H0030C2F2&}country{\c&H00FFFFFF&} rose from a hundred
+Dialogue: 0,0:02:13.45,0:02:13.87,Cap,,0,0,0,,the country {\c&H0030C2F2&}rose{\c&H00FFFFFF&} from a hundred
+Dialogue: 0,0:02:13.87,0:02:14.17,Cap,,0,0,0,,the country rose {\c&H0030C2F2&}from{\c&H00FFFFFF&} a hundred
+Dialogue: 0,0:02:14.17,0:02:15.11,Cap,,0,0,0,,the country rose from a {\c&H0030C2F2&}hundred{\c&H00FFFFFF&}
+Dialogue: 0,0:02:15.11,0:02:15.16,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} fifty-four in 1966 to five
+Dialogue: 0,0:02:15.16,0:02:15.21,Cap,,0,0,0,,and {\c&H0030C2F2&}fifty-four{\c&H00FFFFFF&} in 1966 to five
+Dialogue: 0,0:02:15.21,0:02:15.71,Cap,,0,0,0,,and fifty-four {\c&H0030C2F2&}in{\c&H00FFFFFF&} 1966 to five
+Dialogue: 0,0:02:15.71,0:02:16.85,Cap,,0,0,0,,and fifty-four in {\c&H0030C2F2&}1966{\c&H00FFFFFF&} to five
+Dialogue: 0,0:02:16.85,0:02:17.73,Cap,,0,0,0,,and fifty-four in 1966 {\c&H0030C2F2&}to{\c&H00FFFFFF&} five
+Dialogue: 0,0:02:17.73,0:02:18.35,Cap,,0,0,0,,{\c&H0030C2F2&}hundred{\c&H00FFFFFF&} and five in 1967,
+Dialogue: 0,0:02:18.35,0:02:18.40,Cap,,0,0,0,,hundred {\c&H0030C2F2&}and{\c&H00FFFFFF&} five in 1967,
+Dialogue: 0,0:02:18.40,0:02:18.45,Cap,,0,0,0,,hundred and {\c&H0030C2F2&}five{\c&H00FFFFFF&} in 1967,
+Dialogue: 0,0:02:18.45,0:02:19.11,Cap,,0,0,0,,hundred and five {\c&H0030C2F2&}in{\c&H00FFFFFF&} 1967,
+Dialogue: 0,0:02:19.11,0:02:20.33,Cap,,0,0,0,,hundred and five in {\c&H0030C2F2&}1967,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:20.33,0:02:21.11,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} four hundred and twenty-eight
+Dialogue: 0,0:02:21.11,0:02:22.07,Cap,,0,0,0,,and four {\c&H0030C2F2&}hundred{\c&H00FFFFFF&} and twenty-eight
+Dialogue: 0,0:02:22.07,0:02:22.12,Cap,,0,0,0,,and four hundred {\c&H0030C2F2&}and{\c&H00FFFFFF&} twenty-eight
+Dialogue: 0,0:02:22.12,0:02:22.17,Cap,,0,0,0,,and four hundred and {\c&H0030C2F2&}twenty-eight{\c&H00FFFFFF&}
+Dialogue: 0,0:02:22.17,0:02:23.03,Cap,,0,0,0,,{\c&H0030C2F2&}in{\c&H00FFFFFF&} just the first half of 1968.
+Dialogue: 0,0:02:23.03,0:02:23.27,Cap,,0,0,0,,in {\c&H0030C2F2&}just{\c&H00FFFFFF&} the first half of 1968.
+Dialogue: 0,0:02:23.27,0:02:23.47,Cap,,0,0,0,,in just {\c&H0030C2F2&}the{\c&H00FFFFFF&} first half of 1968.
+Dialogue: 0,0:02:23.47,0:02:23.73,Cap,,0,0,0,,in just the {\c&H0030C2F2&}first{\c&H00FFFFFF&} half of 1968.
+Dialogue: 0,0:02:23.73,0:02:24.11,Cap,,0,0,0,,in just the first {\c&H0030C2F2&}half{\c&H00FFFFFF&} of 1968.
+Dialogue: 0,0:02:24.11,0:02:24.37,Cap,,0,0,0,,in just the first half {\c&H0030C2F2&}of{\c&H00FFFFFF&} 1968.
+Dialogue: 0,0:02:24.37,0:02:25.35,Cap,,0,0,0,,in just the first half of {\c&H0030C2F2&}1968.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:25.35,0:02:26.11,Cap,,0,0,0,,{\c&H0030C2F2&}And{\c&H00FFFFFF&} in late July 1968,
+Dialogue: 0,0:02:26.11,0:02:26.31,Cap,,0,0,0,,And {\c&H0030C2F2&}in{\c&H00FFFFFF&} late July 1968,
+Dialogue: 0,0:02:26.31,0:02:26.51,Cap,,0,0,0,,And in {\c&H0030C2F2&}late{\c&H00FFFFFF&} July 1968,
+Dialogue: 0,0:02:26.51,0:02:26.87,Cap,,0,0,0,,And in late {\c&H0030C2F2&}July{\c&H00FFFFFF&} 1968,
+Dialogue: 0,0:02:26.87,0:02:28.38,Cap,,0,0,0,,And in late July {\c&H0030C2F2&}1968,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:28.57,0:02:28.79,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} report says,
+Dialogue: 0,0:02:28.79,0:02:29.13,Cap,,0,0,0,,the {\c&H0030C2F2&}report{\c&H00FFFFFF&} says,
+Dialogue: 0,0:02:29.13,0:02:29.61,Cap,,0,0,0,,the report {\c&H0030C2F2&}says,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:29.61,0:02:30.17,Cap,,0,0,0,,{\c&H0030C2F2&}"there{\c&H00FFFFFF&} were no indications
+Dialogue: 0,0:02:30.17,0:02:30.35,Cap,,0,0,0,,"there {\c&H0030C2F2&}were{\c&H00FFFFFF&} no indications
+Dialogue: 0,0:02:30.35,0:02:30.57,Cap,,0,0,0,,"there were {\c&H0030C2F2&}no{\c&H00FFFFFF&} indications
+Dialogue: 0,0:02:30.57,0:02:31.25,Cap,,0,0,0,,"there were no {\c&H0030C2F2&}indications{\c&H00FFFFFF&}
+Dialogue: 0,0:02:31.25,0:02:31.57,Cap,,0,0,0,,{\c&H0030C2F2&}of{\c&H00FFFFFF&} an imminent attack
+Dialogue: 0,0:02:31.57,0:02:31.73,Cap,,0,0,0,,of {\c&H0030C2F2&}an{\c&H00FFFFFF&} imminent attack
+Dialogue: 0,0:02:31.73,0:02:32.13,Cap,,0,0,0,,of an {\c&H0030C2F2&}imminent{\c&H00FFFFFF&} attack
+Dialogue: 0,0:02:32.13,0:02:32.65,Cap,,0,0,0,,of an imminent {\c&H0030C2F2&}attack{\c&H00FFFFFF&}
+Dialogue: 0,0:02:32.65,0:02:32.99,Cap,,0,0,0,,{\c&H0030C2F2&}on{\c&H00FFFFFF&} any of the bases."
+Dialogue: 0,0:02:32.99,0:02:33.33,Cap,,0,0,0,,on {\c&H0030C2F2&}any{\c&H00FFFFFF&} of the bases."
+Dialogue: 0,0:02:33.33,0:02:33.51,Cap,,0,0,0,,on any {\c&H0030C2F2&}of{\c&H00FFFFFF&} the bases."
+Dialogue: 0,0:02:33.51,0:02:33.65,Cap,,0,0,0,,on any of {\c&H0030C2F2&}the{\c&H00FFFFFF&} bases."
+Dialogue: 0,0:02:33.65,0:02:34.34,Cap,,0,0,0,,on any of the {\c&H0030C2F2&}bases."{\c&H00FFFFFF&}
+Dialogue: 0,0:02:35.66,0:02:36.20,Cap,,0,0,0,,{\c&H0030C2F2&}What{\c&H00FFFFFF&} you're seeing now
+Dialogue: 0,0:02:36.20,0:02:36.52,Cap,,0,0,0,,What {\c&H0030C2F2&}you're{\c&H00FFFFFF&} seeing now
+Dialogue: 0,0:02:36.52,0:02:36.76,Cap,,0,0,0,,What you're {\c&H0030C2F2&}seeing{\c&H00FFFFFF&} now
+Dialogue: 0,0:02:36.76,0:02:37.16,Cap,,0,0,0,,What you're seeing {\c&H0030C2F2&}now{\c&H00FFFFFF&}
+Dialogue: 0,0:02:37.16,0:02:37.42,Cap,,0,0,0,,{\c&H0030C2F2&}is{\c&H00FFFFFF&} Air Force film shot
+Dialogue: 0,0:02:37.42,0:02:37.82,Cap,,0,0,0,,is {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force film shot
+Dialogue: 0,0:02:37.82,0:02:38.12,Cap,,0,0,0,,is Air {\c&H0030C2F2&}Force{\c&H00FFFFFF&} film shot
+Dialogue: 0,0:02:38.12,0:02:38.54,Cap,,0,0,0,,is Air Force {\c&H0030C2F2&}film{\c&H00FFFFFF&} shot
+Dialogue: 0,0:02:38.54,0:02:38.92,Cap,,0,0,0,,is Air Force film {\c&H0030C2F2&}shot{\c&H00FFFFFF&}
+Dialogue: 0,0:02:38.92,0:02:39.24,Cap,,0,0,0,,{\c&H0030C2F2&}at{\c&H00FFFFFF&} Udorn in August 1967,
+Dialogue: 0,0:02:39.24,0:02:39.62,Cap,,0,0,0,,at {\c&H0030C2F2&}Udorn{\c&H00FFFFFF&} in August 1967,
+Dialogue: 0,0:02:39.62,0:02:39.92,Cap,,0,0,0,,at Udorn {\c&H0030C2F2&}in{\c&H00FFFFFF&} August 1967,
+Dialogue: 0,0:02:39.92,0:02:40.30,Cap,,0,0,0,,at Udorn in {\c&H0030C2F2&}August{\c&H00FFFFFF&} 1967,
+Dialogue: 0,0:02:40.30,0:02:41.87,Cap,,0,0,0,,at Udorn in August {\c&H0030C2F2&}1967,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:42.06,0:02:42.46,Cap,,0,0,0,,{\c&H0030C2F2&}eleven{\c&H00FFFFFF&} months before the attack.
+Dialogue: 0,0:02:42.46,0:02:42.82,Cap,,0,0,0,,eleven {\c&H0030C2F2&}months{\c&H00FFFFFF&} before the attack.
+Dialogue: 0,0:02:42.82,0:02:43.22,Cap,,0,0,0,,eleven months {\c&H0030C2F2&}before{\c&H00FFFFFF&} the attack.
+Dialogue: 0,0:02:43.22,0:02:43.48,Cap,,0,0,0,,eleven months before {\c&H0030C2F2&}the{\c&H00FFFFFF&} attack.
+Dialogue: 0,0:02:43.48,0:02:44.31,Cap,,0,0,0,,eleven months before the {\c&H0030C2F2&}attack.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:44.58,0:02:45.10,Cap,,0,0,0,,{\c&H0030C2F2&}Reconnaissance{\c&H00FFFFFF&} crews ride
+Dialogue: 0,0:02:45.10,0:02:45.56,Cap,,0,0,0,,Reconnaissance {\c&H0030C2F2&}crews{\c&H00FFFFFF&} ride
+Dialogue: 0,0:02:45.56,0:02:45.90,Cap,,0,0,0,,Reconnaissance crews {\c&H0030C2F2&}ride{\c&H00FFFFFF&}
+Dialogue: 0,0:02:45.90,0:02:46.10,Cap,,0,0,0,,{\c&H0030C2F2&}out{\c&H00FFFFFF&} to their jets in the dark,
+Dialogue: 0,0:02:46.10,0:02:46.28,Cap,,0,0,0,,out {\c&H0030C2F2&}to{\c&H00FFFFFF&} their jets in the dark,
+Dialogue: 0,0:02:46.28,0:02:46.44,Cap,,0,0,0,,out to {\c&H0030C2F2&}their{\c&H00FFFFFF&} jets in the dark,
+Dialogue: 0,0:02:46.44,0:02:46.72,Cap,,0,0,0,,out to their {\c&H0030C2F2&}jets{\c&H00FFFFFF&} in the dark,
+Dialogue: 0,0:02:46.72,0:02:46.96,Cap,,0,0,0,,out to their jets {\c&H0030C2F2&}in{\c&H00FFFFFF&} the dark,
+Dialogue: 0,0:02:46.96,0:02:47.10,Cap,,0,0,0,,out to their jets in {\c&H0030C2F2&}the{\c&H00FFFFFF&} dark,
+Dialogue: 0,0:02:47.10,0:02:47.44,Cap,,0,0,0,,out to their jets in the {\c&H0030C2F2&}dark,{\c&H00FFFFFF&}
+Dialogue: 0,0:02:47.44,0:02:47.76,Cap,,0,0,0,,{\c&H0030C2F2&}in{\c&H00FFFFFF&} a flight-line van.
+Dialogue: 0,0:02:47.76,0:02:48.00,Cap,,0,0,0,,in {\c&H0030C2F2&}a{\c&H00FFFFFF&} flight-line van.
+Dialogue: 0,0:02:48.00,0:02:48.48,Cap,,0,0,0,,in a {\c&H0030C2F2&}flight-line{\c&H00FFFFFF&} van.
+Dialogue: 0,0:02:48.48,0:02:49.23,Cap,,0,0,0,,in a flight-line {\c&H0030C2F2&}van.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:49.46,0:02:49.62,Cap,,0,0,0,,{\c&H0030C2F2&}A{\c&H00FFFFFF&} crew chief waves a jet
+Dialogue: 0,0:02:49.62,0:02:49.78,Cap,,0,0,0,,A {\c&H0030C2F2&}crew{\c&H00FFFFFF&} chief waves a jet
+Dialogue: 0,0:02:49.78,0:02:50.12,Cap,,0,0,0,,A crew {\c&H0030C2F2&}chief{\c&H00FFFFFF&} waves a jet
+Dialogue: 0,0:02:50.12,0:02:50.50,Cap,,0,0,0,,A crew chief {\c&H0030C2F2&}waves{\c&H00FFFFFF&} a jet
+Dialogue: 0,0:02:50.50,0:02:50.68,Cap,,0,0,0,,A crew chief waves {\c&H0030C2F2&}a{\c&H00FFFFFF&} jet
+Dialogue: 0,0:02:50.68,0:02:50.90,Cap,,0,0,0,,A crew chief waves a {\c&H0030C2F2&}jet{\c&H00FFFFFF&}
+Dialogue: 0,0:02:50.90,0:02:51.16,Cap,,0,0,0,,{\c&H0030C2F2&}out{\c&H00FFFFFF&} with lighted wands.
+Dialogue: 0,0:02:51.16,0:02:51.34,Cap,,0,0,0,,out {\c&H0030C2F2&}with{\c&H00FFFFFF&} lighted wands.
+Dialogue: 0,0:02:51.34,0:02:51.86,Cap,,0,0,0,,out with {\c&H0030C2F2&}lighted{\c&H00FFFFFF&} wands.
+Dialogue: 0,0:02:51.86,0:02:52.69,Cap,,0,0,0,,out with lighted {\c&H0030C2F2&}wands.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:53.04,0:02:53.74,Cap,,0,0,0,,{\c&H0030C2F2&}RF-4{\c&H00FFFFFF&} and RF-101 reconnaissance
+Dialogue: 0,0:02:53.74,0:02:54.02,Cap,,0,0,0,,RF-4 {\c&H0030C2F2&}and{\c&H00FFFFFF&} RF-101 reconnaissance
+Dialogue: 0,0:02:54.02,0:02:55.10,Cap,,0,0,0,,RF-4 and {\c&H0030C2F2&}RF-101{\c&H00FFFFFF&} reconnaissance
+Dialogue: 0,0:02:55.10,0:02:55.74,Cap,,0,0,0,,RF-4 and RF-101 {\c&H0030C2F2&}reconnaissance{\c&H00FFFFFF&}
+Dialogue: 0,0:02:55.74,0:02:56.22,Cap,,0,0,0,,{\c&H0030C2F2&}jets{\c&H00FFFFFF&} take off, and land
+Dialogue: 0,0:02:56.22,0:02:56.54,Cap,,0,0,0,,jets {\c&H0030C2F2&}take{\c&H00FFFFFF&} off, and land
+Dialogue: 0,0:02:56.54,0:02:56.94,Cap,,0,0,0,,jets take {\c&H0030C2F2&}off,{\c&H00FFFFFF&} and land
+Dialogue: 0,0:02:56.94,0:02:57.54,Cap,,0,0,0,,jets take off, {\c&H0030C2F2&}and{\c&H00FFFFFF&} land
+Dialogue: 0,0:02:57.54,0:02:57.88,Cap,,0,0,0,,jets take off, and {\c&H0030C2F2&}land{\c&H00FFFFFF&}
+Dialogue: 0,0:02:57.88,0:02:58.12,Cap,,0,0,0,,{\c&H0030C2F2&}with{\c&H00FFFFFF&} their drag chutes out.
+Dialogue: 0,0:02:58.12,0:02:58.30,Cap,,0,0,0,,with {\c&H0030C2F2&}their{\c&H00FFFFFF&} drag chutes out.
+Dialogue: 0,0:02:58.30,0:02:58.64,Cap,,0,0,0,,with their {\c&H0030C2F2&}drag{\c&H00FFFFFF&} chutes out.
+Dialogue: 0,0:02:58.64,0:02:58.96,Cap,,0,0,0,,with their drag {\c&H0030C2F2&}chutes{\c&H00FFFFFF&} out.
+Dialogue: 0,0:02:58.96,0:02:59.52,Cap,,0,0,0,,with their drag chutes {\c&H0030C2F2&}out.{\c&H00FFFFFF&}
+Dialogue: 0,0:02:59.52,0:03:00.34,Cap,,0,0,0,,{\c&H0030C2F2&}Udorn{\c&H00FFFFFF&} was home
+Dialogue: 0,0:03:00.34,0:03:00.54,Cap,,0,0,0,,Udorn {\c&H0030C2F2&}was{\c&H00FFFFFF&} home
+Dialogue: 0,0:03:00.54,0:03:00.74,Cap,,0,0,0,,Udorn was {\c&H0030C2F2&}home{\c&H00FFFFFF&}
+Dialogue: 0,0:03:00.74,0:03:00.92,Cap,,0,0,0,,{\c&H0030C2F2&}to{\c&H00FFFFFF&} the Air Force's 432nd Wing.
+Dialogue: 0,0:03:00.92,0:03:01.10,Cap,,0,0,0,,to {\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force's 432nd Wing.
+Dialogue: 0,0:03:01.10,0:03:01.28,Cap,,0,0,0,,to the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force's 432nd Wing.
+Dialogue: 0,0:03:01.28,0:03:01.98,Cap,,0,0,0,,to the Air {\c&H0030C2F2&}Force's{\c&H00FFFFFF&} 432nd Wing.
+Dialogue: 0,0:03:01.98,0:03:03.00,Cap,,0,0,0,,to the Air Force's {\c&H0030C2F2&}432nd{\c&H00FFFFFF&} Wing.
+Dialogue: 0,0:03:03.00,0:03:03.55,Cap,,0,0,0,,to the Air Force's 432nd {\c&H0030C2F2&}Wing.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:03.86,0:03:03.98,Cap,,0,0,0,,{\c&H0030C2F2&}It{\c&H00FFFFFF&} also kept a small
+Dialogue: 0,0:03:03.98,0:03:04.24,Cap,,0,0,0,,It {\c&H0030C2F2&}also{\c&H00FFFFFF&} kept a small
+Dialogue: 0,0:03:04.24,0:03:04.50,Cap,,0,0,0,,It also {\c&H0030C2F2&}kept{\c&H00FFFFFF&} a small
+Dialogue: 0,0:03:04.50,0:03:04.68,Cap,,0,0,0,,It also kept {\c&H0030C2F2&}a{\c&H00FFFFFF&} small
+Dialogue: 0,0:03:04.68,0:03:05.00,Cap,,0,0,0,,It also kept a {\c&H0030C2F2&}small{\c&H00FFFFFF&}
+Dialogue: 0,0:03:05.00,0:03:05.44,Cap,,0,0,0,,{\c&H0030C2F2&}rescue{\c&H00FFFFFF&} helicopter,
+Dialogue: 0,0:03:05.44,0:03:06.49,Cap,,0,0,0,,rescue {\c&H0030C2F2&}helicopter,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:06.60,0:03:06.70,Cap,,0,0,0,,{\c&H0030C2F2&}an{\c&H00FFFFFF&} HH-43,
+Dialogue: 0,0:03:06.70,0:03:08.09,Cap,,0,0,0,,an {\c&H0030C2F2&}HH-43,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:08.22,0:03:08.36,Cap,,0,0,0,,{\c&H0030C2F2&}ready{\c&H00FFFFFF&} on the base.
+Dialogue: 0,0:03:08.36,0:03:08.58,Cap,,0,0,0,,ready {\c&H0030C2F2&}on{\c&H00FFFFFF&} the base.
+Dialogue: 0,0:03:08.58,0:03:08.70,Cap,,0,0,0,,ready on {\c&H0030C2F2&}the{\c&H00FFFFFF&} base.
+Dialogue: 0,0:03:08.70,0:03:09.41,Cap,,0,0,0,,ready on the {\c&H0030C2F2&}base.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:09.76,0:03:09.96,Cap,,0,0,0,,{\c&H0030C2F2&}That{\c&H00FFFFFF&} helicopter will
+Dialogue: 0,0:03:09.96,0:03:10.52,Cap,,0,0,0,,That {\c&H0030C2F2&}helicopter{\c&H00FFFFFF&} will
+Dialogue: 0,0:03:10.52,0:03:10.76,Cap,,0,0,0,,That helicopter {\c&H0030C2F2&}will{\c&H00FFFFFF&}
+Dialogue: 0,0:03:10.76,0:03:11.12,Cap,,0,0,0,,{\c&H0030C2F2&}matter{\c&H00FFFFFF&} later in this story.
+Dialogue: 0,0:03:11.12,0:03:11.50,Cap,,0,0,0,,matter {\c&H0030C2F2&}later{\c&H00FFFFFF&} in this story.
+Dialogue: 0,0:03:11.50,0:03:11.72,Cap,,0,0,0,,matter later {\c&H0030C2F2&}in{\c&H00FFFFFF&} this story.
+Dialogue: 0,0:03:11.72,0:03:11.88,Cap,,0,0,0,,matter later in {\c&H0030C2F2&}this{\c&H00FFFFFF&} story.
+Dialogue: 0,0:03:11.88,0:03:12.69,Cap,,0,0,0,,matter later in this {\c&H0030C2F2&}story.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:12.82,0:03:12.92,Cap,,0,0,0,,{\c&H0030C2F2&}None{\c&H00FFFFFF&} of this film
+Dialogue: 0,0:03:12.92,0:03:13.10,Cap,,0,0,0,,None {\c&H0030C2F2&}of{\c&H00FFFFFF&} this film
+Dialogue: 0,0:03:13.10,0:03:13.26,Cap,,0,0,0,,None of {\c&H0030C2F2&}this{\c&H00FFFFFF&} film
+Dialogue: 0,0:03:13.26,0:03:13.56,Cap,,0,0,0,,None of this {\c&H0030C2F2&}film{\c&H00FFFFFF&}
+Dialogue: 0,0:03:13.56,0:03:13.92,Cap,,0,0,0,,{\c&H0030C2F2&}shows{\c&H00FFFFFF&} the attack.
+Dialogue: 0,0:03:13.92,0:03:14.14,Cap,,0,0,0,,shows {\c&H0030C2F2&}the{\c&H00FFFFFF&} attack.
+Dialogue: 0,0:03:14.14,0:03:14.91,Cap,,0,0,0,,shows the {\c&H0030C2F2&}attack.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:15.16,0:03:15.34,Cap,,0,0,0,,{\c&H0030C2F2&}No{\c&H00FFFFFF&} film of that night is known.
+Dialogue: 0,0:03:15.34,0:03:15.68,Cap,,0,0,0,,No {\c&H0030C2F2&}film{\c&H00FFFFFF&} of that night is known.
+Dialogue: 0,0:03:15.68,0:03:15.86,Cap,,0,0,0,,No film {\c&H0030C2F2&}of{\c&H00FFFFFF&} that night is known.
+Dialogue: 0,0:03:15.86,0:03:16.06,Cap,,0,0,0,,No film of {\c&H0030C2F2&}that{\c&H00FFFFFF&} night is known.
+Dialogue: 0,0:03:16.06,0:03:16.32,Cap,,0,0,0,,No film of that {\c&H0030C2F2&}night{\c&H00FFFFFF&} is known.
+Dialogue: 0,0:03:16.32,0:03:16.52,Cap,,0,0,0,,No film of that night {\c&H0030C2F2&}is{\c&H00FFFFFF&} known.
+Dialogue: 0,0:03:16.52,0:03:17.23,Cap,,0,0,0,,No film of that night is {\c&H0030C2F2&}known.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:17.56,0:03:17.76,Cap,,0,0,0,,{\c&H0030C2F2&}For{\c&H00FFFFFF&} the night itself,
+Dialogue: 0,0:03:17.76,0:03:17.90,Cap,,0,0,0,,For {\c&H0030C2F2&}the{\c&H00FFFFFF&} night itself,
+Dialogue: 0,0:03:17.90,0:03:18.06,Cap,,0,0,0,,For the {\c&H0030C2F2&}night{\c&H00FFFFFF&} itself,
+Dialogue: 0,0:03:18.06,0:03:18.82,Cap,,0,0,0,,For the night {\c&H0030C2F2&}itself,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:18.82,0:03:18.92,Cap,,0,0,0,,{\c&H0030C2F2&}we{\c&H00FFFFFF&} have the report.
+Dialogue: 0,0:03:18.92,0:03:19.12,Cap,,0,0,0,,we {\c&H0030C2F2&}have{\c&H00FFFFFF&} the report.
+Dialogue: 0,0:03:19.12,0:03:19.28,Cap,,0,0,0,,we have {\c&H0030C2F2&}the{\c&H00FFFFFF&} report.
+Dialogue: 0,0:03:19.28,0:03:19.99,Cap,,0,0,0,,we have the {\c&H0030C2F2&}report.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:21.10,0:03:21.50,Cap,,0,0,0,,{\c&H0030C2F2&}On{\c&H00FFFFFF&} the night of 26 July,
+Dialogue: 0,0:03:21.50,0:03:21.62,Cap,,0,0,0,,On {\c&H0030C2F2&}the{\c&H00FFFFFF&} night of 26 July,
+Dialogue: 0,0:03:21.62,0:03:21.84,Cap,,0,0,0,,On the {\c&H0030C2F2&}night{\c&H00FFFFFF&} of 26 July,
+Dialogue: 0,0:03:21.84,0:03:22.20,Cap,,0,0,0,,On the night {\c&H0030C2F2&}of{\c&H00FFFFFF&} 26 July,
+Dialogue: 0,0:03:22.20,0:03:23.10,Cap,,0,0,0,,On the night of {\c&H0030C2F2&}26{\c&H00FFFFFF&} July,
+Dialogue: 0,0:03:23.10,0:03:23.85,Cap,,0,0,0,,On the night of 26 {\c&H0030C2F2&}July,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:24.32,0:03:24.54,Cap,,0,0,0,,{\c&H0030C2F2&}one{\c&H00FFFFFF&} corner of Udorn
+Dialogue: 0,0:03:24.54,0:03:24.96,Cap,,0,0,0,,one {\c&H0030C2F2&}corner{\c&H00FFFFFF&} of Udorn
+Dialogue: 0,0:03:24.96,0:03:25.24,Cap,,0,0,0,,one corner {\c&H0030C2F2&}of{\c&H00FFFFFF&} Udorn
+Dialogue: 0,0:03:25.24,0:03:25.66,Cap,,0,0,0,,one corner of {\c&H0030C2F2&}Udorn{\c&H00FFFFFF&}
+Dialogue: 0,0:03:25.66,0:03:25.98,Cap,,0,0,0,,{\c&H0030C2F2&}mattered{\c&H00FFFFFF&} more than usual.
+Dialogue: 0,0:03:25.98,0:03:26.30,Cap,,0,0,0,,mattered {\c&H0030C2F2&}more{\c&H00FFFFFF&} than usual.
+Dialogue: 0,0:03:26.30,0:03:26.54,Cap,,0,0,0,,mattered more {\c&H0030C2F2&}than{\c&H00FFFFFF&} usual.
+Dialogue: 0,0:03:26.54,0:03:27.35,Cap,,0,0,0,,mattered more than {\c&H0030C2F2&}usual.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:27.74,0:03:27.86,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} north-northwest
+Dialogue: 0,0:03:27.86,0:03:28.80,Cap,,0,0,0,,The {\c&H0030C2F2&}north-northwest{\c&H00FFFFFF&}
+Dialogue: 0,0:03:28.80,0:03:29.22,Cap,,0,0,0,,{\c&H0030C2F2&}corner{\c&H00FFFFFF&} of the base was,
+Dialogue: 0,0:03:29.22,0:03:29.48,Cap,,0,0,0,,corner {\c&H0030C2F2&}of{\c&H00FFFFFF&} the base was,
+Dialogue: 0,0:03:29.48,0:03:29.68,Cap,,0,0,0,,corner of {\c&H0030C2F2&}the{\c&H00FFFFFF&} base was,
+Dialogue: 0,0:03:29.68,0:03:29.86,Cap,,0,0,0,,corner of the {\c&H0030C2F2&}base{\c&H00FFFFFF&} was,
+Dialogue: 0,0:03:29.86,0:03:30.69,Cap,,0,0,0,,corner of the base {\c&H0030C2F2&}was,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:30.76,0:03:31.00,Cap,,0,0,0,,{\c&H0030C2F2&}in{\c&H00FFFFFF&} the report's words,
+Dialogue: 0,0:03:31.00,0:03:31.30,Cap,,0,0,0,,in {\c&H0030C2F2&}the{\c&H00FFFFFF&} report's words,
+Dialogue: 0,0:03:31.30,0:03:31.72,Cap,,0,0,0,,in the {\c&H0030C2F2&}report's{\c&H00FFFFFF&} words,
+Dialogue: 0,0:03:31.72,0:03:32.35,Cap,,0,0,0,,in the report's {\c&H0030C2F2&}words,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:32.68,0:03:33.69,Cap,,0,0,0,,{\c&H0030C2F2&}"unfenced,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:33.92,0:03:34.58,Cap,,0,0,0,,{\c&H0030C2F2&}unrevetted,{\c&H00FFFFFF&} and darkened."
+Dialogue: 0,0:03:34.58,0:03:35.28,Cap,,0,0,0,,unrevetted, {\c&H0030C2F2&}and{\c&H00FFFFFF&} darkened."
+Dialogue: 0,0:03:35.28,0:03:36.07,Cap,,0,0,0,,unrevetted, and {\c&H0030C2F2&}darkened."{\c&H00FFFFFF&}
+Dialogue: 0,0:03:36.18,0:03:36.36,Cap,,0,0,0,,{\c&H0030C2F2&}On{\c&H00FFFFFF&} most nights it had a few
+Dialogue: 0,0:03:36.36,0:03:36.68,Cap,,0,0,0,,On {\c&H0030C2F2&}most{\c&H00FFFFFF&} nights it had a few
+Dialogue: 0,0:03:36.68,0:03:37.00,Cap,,0,0,0,,On most {\c&H0030C2F2&}nights{\c&H00FFFFFF&} it had a few
+Dialogue: 0,0:03:37.00,0:03:37.16,Cap,,0,0,0,,On most nights {\c&H0030C2F2&}it{\c&H00FFFFFF&} had a few
+Dialogue: 0,0:03:37.16,0:03:37.32,Cap,,0,0,0,,On most nights it {\c&H0030C2F2&}had{\c&H00FFFFFF&} a few
+Dialogue: 0,0:03:37.32,0:03:37.48,Cap,,0,0,0,,On most nights it had {\c&H0030C2F2&}a{\c&H00FFFFFF&} few
+Dialogue: 0,0:03:37.48,0:03:37.66,Cap,,0,0,0,,On most nights it had a {\c&H0030C2F2&}few{\c&H00FFFFFF&}
+Dialogue: 0,0:03:37.66,0:03:38.20,Cap,,0,0,0,,{\c&H0030C2F2&}sentries{\c&H00FFFFFF&} with radios, and a patrol
+Dialogue: 0,0:03:38.20,0:03:38.46,Cap,,0,0,0,,sentries {\c&H0030C2F2&}with{\c&H00FFFFFF&} radios, and a patrol
+Dialogue: 0,0:03:38.46,0:03:38.94,Cap,,0,0,0,,sentries with {\c&H0030C2F2&}radios,{\c&H00FFFFFF&} and a patrol
+Dialogue: 0,0:03:38.94,0:03:39.64,Cap,,0,0,0,,sentries with radios, {\c&H0030C2F2&}and{\c&H00FFFFFF&} a patrol
+Dialogue: 0,0:03:39.64,0:03:39.78,Cap,,0,0,0,,sentries with radios, and {\c&H0030C2F2&}a{\c&H00FFFFFF&} patrol
+Dialogue: 0,0:03:39.78,0:03:40.14,Cap,,0,0,0,,sentries with radios, and a {\c&H0030C2F2&}patrol{\c&H00FFFFFF&}
+Dialogue: 0,0:03:40.14,0:03:40.42,Cap,,0,0,0,,{\c&H0030C2F2&}on{\c&H00FFFFFF&} the perimeter road.
+Dialogue: 0,0:03:40.42,0:03:40.60,Cap,,0,0,0,,on {\c&H0030C2F2&}the{\c&H00FFFFFF&} perimeter road.
+Dialogue: 0,0:03:40.60,0:03:40.94,Cap,,0,0,0,,on the {\c&H0030C2F2&}perimeter{\c&H00FFFFFF&} road.
+Dialogue: 0,0:03:40.94,0:03:41.75,Cap,,0,0,0,,on the perimeter {\c&H0030C2F2&}road.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:41.94,0:03:42.20,Cap,,0,0,0,,{\c&H0030C2F2&}That{\c&H00FFFFFF&} night, a C-141 Starlifter
+Dialogue: 0,0:03:42.20,0:03:42.88,Cap,,0,0,0,,That {\c&H0030C2F2&}night,{\c&H00FFFFFF&} a C-141 Starlifter
+Dialogue: 0,0:03:42.88,0:03:42.92,Cap,,0,0,0,,That night, {\c&H0030C2F2&}a{\c&H00FFFFFF&} C-141 Starlifter
+Dialogue: 0,0:03:42.92,0:03:44.00,Cap,,0,0,0,,That night, a {\c&H0030C2F2&}C-141{\c&H00FFFFFF&} Starlifter
+Dialogue: 0,0:03:44.00,0:03:44.84,Cap,,0,0,0,,That night, a C-141 {\c&H0030C2F2&}Starlifter{\c&H00FFFFFF&}
+Dialogue: 0,0:03:44.84,0:03:45.14,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} parked there, on a special
+Dialogue: 0,0:03:45.14,0:03:45.44,Cap,,0,0,0,,was {\c&H0030C2F2&}parked{\c&H00FFFFFF&} there, on a special
+Dialogue: 0,0:03:45.44,0:03:45.80,Cap,,0,0,0,,was parked {\c&H0030C2F2&}there,{\c&H00FFFFFF&} on a special
+Dialogue: 0,0:03:45.80,0:03:46.30,Cap,,0,0,0,,was parked there, {\c&H0030C2F2&}on{\c&H00FFFFFF&} a special
+Dialogue: 0,0:03:46.30,0:03:46.56,Cap,,0,0,0,,was parked there, on {\c&H0030C2F2&}a{\c&H00FFFFFF&} special
+Dialogue: 0,0:03:46.56,0:03:46.88,Cap,,0,0,0,,was parked there, on a {\c&H0030C2F2&}special{\c&H00FFFFFF&}
+Dialogue: 0,0:03:46.88,0:03:47.24,Cap,,0,0,0,,{\c&H0030C2F2&}mission{\c&H00FFFFFF&} called Sentinel Echo.
+Dialogue: 0,0:03:47.24,0:03:47.64,Cap,,0,0,0,,mission {\c&H0030C2F2&}called{\c&H00FFFFFF&} Sentinel Echo.
+Dialogue: 0,0:03:47.64,0:03:48.20,Cap,,0,0,0,,mission called {\c&H0030C2F2&}Sentinel{\c&H00FFFFFF&} Echo.
+Dialogue: 0,0:03:48.20,0:03:48.60,Cap,,0,0,0,,mission called Sentinel {\c&H0030C2F2&}Echo.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:48.60,0:03:49.66,Cap,,0,0,0,,{\c&H0030C2F2&}North{\c&H00FFFFFF&} Vietnam had been promising
+Dialogue: 0,0:03:49.66,0:03:50.20,Cap,,0,0,0,,North {\c&H0030C2F2&}Vietnam{\c&H00FFFFFF&} had been promising
+Dialogue: 0,0:03:50.20,0:03:50.56,Cap,,0,0,0,,North Vietnam {\c&H0030C2F2&}had{\c&H00FFFFFF&} been promising
+Dialogue: 0,0:03:50.56,0:03:50.74,Cap,,0,0,0,,North Vietnam had {\c&H0030C2F2&}been{\c&H00FFFFFF&} promising
+Dialogue: 0,0:03:50.74,0:03:51.24,Cap,,0,0,0,,North Vietnam had been {\c&H0030C2F2&}promising{\c&H00FFFFFF&}
+Dialogue: 0,0:03:51.24,0:03:51.56,Cap,,0,0,0,,{\c&H0030C2F2&}to{\c&H00FFFFFF&} release three captured
+Dialogue: 0,0:03:51.56,0:03:51.90,Cap,,0,0,0,,to {\c&H0030C2F2&}release{\c&H00FFFFFF&} three captured
+Dialogue: 0,0:03:51.90,0:03:52.30,Cap,,0,0,0,,to release {\c&H0030C2F2&}three{\c&H00FFFFFF&} captured
+Dialogue: 0,0:03:52.30,0:03:52.86,Cap,,0,0,0,,to release three {\c&H0030C2F2&}captured{\c&H00FFFFFF&}
+Dialogue: 0,0:03:52.86,0:03:53.36,Cap,,0,0,0,,{\c&H0030C2F2&}American{\c&H00FFFFFF&} pilots.
+Dialogue: 0,0:03:53.36,0:03:54.21,Cap,,0,0,0,,American {\c&H0030C2F2&}pilots.{\c&H00FFFFFF&}
+Dialogue: 0,0:03:54.60,0:03:54.78,Cap,,0,0,0,,{\c&H0030C2F2&}If{\c&H00FFFFFF&} they chose to fly
+Dialogue: 0,0:03:54.78,0:03:54.96,Cap,,0,0,0,,If {\c&H0030C2F2&}they{\c&H00FFFFFF&} chose to fly
+Dialogue: 0,0:03:54.96,0:03:55.24,Cap,,0,0,0,,If they {\c&H0030C2F2&}chose{\c&H00FFFFFF&} to fly
+Dialogue: 0,0:03:55.24,0:03:55.50,Cap,,0,0,0,,If they chose {\c&H0030C2F2&}to{\c&H00FFFFFF&} fly
+Dialogue: 0,0:03:55.50,0:03:55.74,Cap,,0,0,0,,If they chose to {\c&H0030C2F2&}fly{\c&H00FFFFFF&}
+Dialogue: 0,0:03:55.74,0:03:56.00,Cap,,0,0,0,,{\c&H0030C2F2&}home{\c&H00FFFFFF&} with the Air Force,
+Dialogue: 0,0:03:56.00,0:03:56.20,Cap,,0,0,0,,home {\c&H0030C2F2&}with{\c&H00FFFFFF&} the Air Force,
+Dialogue: 0,0:03:56.20,0:03:56.38,Cap,,0,0,0,,home with {\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force,
+Dialogue: 0,0:03:56.38,0:03:56.62,Cap,,0,0,0,,home with the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force,
+Dialogue: 0,0:03:56.62,0:03:57.23,Cap,,0,0,0,,home with the Air {\c&H0030C2F2&}Force,{\c&H00FFFFFF&}
+Dialogue: 0,0:03:57.28,0:03:57.50,Cap,,0,0,0,,{\c&H0030C2F2&}they{\c&H00FFFFFF&} would reach Udorn at about
+Dialogue: 0,0:03:57.50,0:03:57.66,Cap,,0,0,0,,they {\c&H0030C2F2&}would{\c&H00FFFFFF&} reach Udorn at about
+Dialogue: 0,0:03:57.66,0:03:57.94,Cap,,0,0,0,,they would {\c&H0030C2F2&}reach{\c&H00FFFFFF&} Udorn at about
+Dialogue: 0,0:03:57.94,0:03:58.54,Cap,,0,0,0,,they would reach {\c&H0030C2F2&}Udorn{\c&H00FFFFFF&} at about
+Dialogue: 0,0:03:58.54,0:03:58.74,Cap,,0,0,0,,they would reach Udorn {\c&H0030C2F2&}at{\c&H00FFFFFF&} about
+Dialogue: 0,0:03:58.74,0:03:59.02,Cap,,0,0,0,,they would reach Udorn at {\c&H0030C2F2&}about{\c&H00FFFFFF&}
+Dialogue: 0,0:03:59.02,0:03:59.36,Cap,,0,0,0,,{\c&H0030C2F2&}half{\c&H00FFFFFF&} past ten that night.
+Dialogue: 0,0:03:59.36,0:03:59.72,Cap,,0,0,0,,half {\c&H0030C2F2&}past{\c&H00FFFFFF&} ten that night.
+Dialogue: 0,0:03:59.72,0:04:00.04,Cap,,0,0,0,,half past {\c&H0030C2F2&}ten{\c&H00FFFFFF&} that night.
+Dialogue: 0,0:04:00.04,0:04:00.30,Cap,,0,0,0,,half past ten {\c&H0030C2F2&}that{\c&H00FFFFFF&} night.
+Dialogue: 0,0:04:00.30,0:04:01.03,Cap,,0,0,0,,half past ten that {\c&H0030C2F2&}night.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:01.12,0:04:01.38,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} never left Hanoi that night.
+Dialogue: 0,0:04:01.38,0:04:01.76,Cap,,0,0,0,,They {\c&H0030C2F2&}never{\c&H00FFFFFF&} left Hanoi that night.
+Dialogue: 0,0:04:01.76,0:04:02.14,Cap,,0,0,0,,They never {\c&H0030C2F2&}left{\c&H00FFFFFF&} Hanoi that night.
+Dialogue: 0,0:04:02.14,0:04:02.60,Cap,,0,0,0,,They never left {\c&H0030C2F2&}Hanoi{\c&H00FFFFFF&} that night.
+Dialogue: 0,0:04:02.60,0:04:02.82,Cap,,0,0,0,,They never left Hanoi {\c&H0030C2F2&}that{\c&H00FFFFFF&} night.
+Dialogue: 0,0:04:02.82,0:04:03.57,Cap,,0,0,0,,They never left Hanoi that {\c&H0030C2F2&}night.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:03.74,0:04:03.90,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} report says they were not
+Dialogue: 0,0:04:03.90,0:04:04.22,Cap,,0,0,0,,The {\c&H0030C2F2&}report{\c&H00FFFFFF&} says they were not
+Dialogue: 0,0:04:04.22,0:04:04.56,Cap,,0,0,0,,The report {\c&H0030C2F2&}says{\c&H00FFFFFF&} they were not
+Dialogue: 0,0:04:04.56,0:04:04.76,Cap,,0,0,0,,The report says {\c&H0030C2F2&}they{\c&H00FFFFFF&} were not
+Dialogue: 0,0:04:04.76,0:04:04.94,Cap,,0,0,0,,The report says they {\c&H0030C2F2&}were{\c&H00FFFFFF&} not
+Dialogue: 0,0:04:04.94,0:04:05.14,Cap,,0,0,0,,The report says they were {\c&H0030C2F2&}not{\c&H00FFFFFF&}
+Dialogue: 0,0:04:05.14,0:04:05.60,Cap,,0,0,0,,{\c&H0030C2F2&}released{\c&H00FFFFFF&} until several days later.
+Dialogue: 0,0:04:05.60,0:04:05.98,Cap,,0,0,0,,released {\c&H0030C2F2&}until{\c&H00FFFFFF&} several days later.
+Dialogue: 0,0:04:05.98,0:04:06.42,Cap,,0,0,0,,released until {\c&H0030C2F2&}several{\c&H00FFFFFF&} days later.
+Dialogue: 0,0:04:06.42,0:04:06.74,Cap,,0,0,0,,released until several {\c&H0030C2F2&}days{\c&H00FFFFFF&} later.
+Dialogue: 0,0:04:06.74,0:04:07.28,Cap,,0,0,0,,released until several days {\c&H0030C2F2&}later.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:07.28,0:04:07.68,Cap,,0,0,0,,{\c&H0030C2F2&}But{\c&H00FFFFFF&} the mission
+Dialogue: 0,0:04:07.68,0:04:07.88,Cap,,0,0,0,,But {\c&H0030C2F2&}the{\c&H00FFFFFF&} mission
+Dialogue: 0,0:04:07.88,0:04:08.18,Cap,,0,0,0,,But the {\c&H0030C2F2&}mission{\c&H00FFFFFF&}
+Dialogue: 0,0:04:08.18,0:04:08.52,Cap,,0,0,0,,{\c&H0030C2F2&}brought{\c&H00FFFFFF&} extra guards:
+Dialogue: 0,0:04:08.52,0:04:09.02,Cap,,0,0,0,,brought {\c&H0030C2F2&}extra{\c&H00FFFFFF&} guards:
+Dialogue: 0,0:04:09.02,0:04:09.89,Cap,,0,0,0,,brought extra {\c&H0030C2F2&}guards:{\c&H00FFFFFF&}
+Dialogue: 0,0:04:10.00,0:04:10.20,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} sentry right at the aircraft,
+Dialogue: 0,0:04:10.20,0:04:10.52,Cap,,0,0,0,,a {\c&H0030C2F2&}sentry{\c&H00FFFFFF&} right at the aircraft,
+Dialogue: 0,0:04:10.52,0:04:10.76,Cap,,0,0,0,,a sentry {\c&H0030C2F2&}right{\c&H00FFFFFF&} at the aircraft,
+Dialogue: 0,0:04:10.76,0:04:10.94,Cap,,0,0,0,,a sentry right {\c&H0030C2F2&}at{\c&H00FFFFFF&} the aircraft,
+Dialogue: 0,0:04:10.94,0:04:11.10,Cap,,0,0,0,,a sentry right at {\c&H0030C2F2&}the{\c&H00FFFFFF&} aircraft,
+Dialogue: 0,0:04:11.10,0:04:11.95,Cap,,0,0,0,,a sentry right at the {\c&H0030C2F2&}aircraft,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:12.08,0:04:12.28,Cap,,0,0,0,,{\c&H0030C2F2&}more{\c&H00FFFFFF&} sentries between the taxiway
+Dialogue: 0,0:04:12.28,0:04:12.80,Cap,,0,0,0,,more {\c&H0030C2F2&}sentries{\c&H00FFFFFF&} between the taxiway
+Dialogue: 0,0:04:12.80,0:04:13.26,Cap,,0,0,0,,more sentries {\c&H0030C2F2&}between{\c&H00FFFFFF&} the taxiway
+Dialogue: 0,0:04:13.26,0:04:13.50,Cap,,0,0,0,,more sentries between {\c&H0030C2F2&}the{\c&H00FFFFFF&} taxiway
+Dialogue: 0,0:04:13.50,0:04:14.08,Cap,,0,0,0,,more sentries between the {\c&H0030C2F2&}taxiway{\c&H00FFFFFF&}
+Dialogue: 0,0:04:14.08,0:04:14.36,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} the fence line, and a quick
+Dialogue: 0,0:04:14.36,0:04:14.54,Cap,,0,0,0,,and {\c&H0030C2F2&}the{\c&H00FFFFFF&} fence line, and a quick
+Dialogue: 0,0:04:14.54,0:04:14.74,Cap,,0,0,0,,and the {\c&H0030C2F2&}fence{\c&H00FFFFFF&} line, and a quick
+Dialogue: 0,0:04:14.74,0:04:15.10,Cap,,0,0,0,,and the fence {\c&H0030C2F2&}line,{\c&H00FFFFFF&} and a quick
+Dialogue: 0,0:04:15.10,0:04:15.66,Cap,,0,0,0,,and the fence line, {\c&H0030C2F2&}and{\c&H00FFFFFF&} a quick
+Dialogue: 0,0:04:15.66,0:04:15.86,Cap,,0,0,0,,and the fence line, and {\c&H0030C2F2&}a{\c&H00FFFFFF&} quick
+Dialogue: 0,0:04:15.86,0:04:16.00,Cap,,0,0,0,,and the fence line, and a {\c&H0030C2F2&}quick{\c&H00FFFFFF&}
+Dialogue: 0,0:04:16.00,0:04:16.52,Cap,,0,0,0,,{\c&H0030C2F2&}reaction{\c&H00FFFFFF&} team close by.
+Dialogue: 0,0:04:16.52,0:04:16.94,Cap,,0,0,0,,reaction {\c&H0030C2F2&}team{\c&H00FFFFFF&} close by.
+Dialogue: 0,0:04:16.94,0:04:17.26,Cap,,0,0,0,,reaction team {\c&H0030C2F2&}close{\c&H00FFFFFF&} by.
+Dialogue: 0,0:04:17.26,0:04:18.05,Cap,,0,0,0,,reaction team close {\c&H0030C2F2&}by.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:18.26,0:04:18.38,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} sentry at the plane,
+Dialogue: 0,0:04:18.38,0:04:18.72,Cap,,0,0,0,,The {\c&H0030C2F2&}sentry{\c&H00FFFFFF&} at the plane,
+Dialogue: 0,0:04:18.72,0:04:18.90,Cap,,0,0,0,,The sentry {\c&H0030C2F2&}at{\c&H00FFFFFF&} the plane,
+Dialogue: 0,0:04:18.90,0:04:19.08,Cap,,0,0,0,,The sentry at {\c&H0030C2F2&}the{\c&H00FFFFFF&} plane,
+Dialogue: 0,0:04:19.08,0:04:19.42,Cap,,0,0,0,,The sentry at the {\c&H0030C2F2&}plane,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:19.42,0:04:19.92,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} half of the Americans
+Dialogue: 0,0:04:19.92,0:04:20.12,Cap,,0,0,0,,and {\c&H0030C2F2&}half{\c&H00FFFFFF&} of the Americans
+Dialogue: 0,0:04:20.12,0:04:20.34,Cap,,0,0,0,,and half {\c&H0030C2F2&}of{\c&H00FFFFFF&} the Americans
+Dialogue: 0,0:04:20.34,0:04:20.48,Cap,,0,0,0,,and half of {\c&H0030C2F2&}the{\c&H00FFFFFF&} Americans
+Dialogue: 0,0:04:20.48,0:04:20.94,Cap,,0,0,0,,and half of the {\c&H0030C2F2&}Americans{\c&H00FFFFFF&}
+Dialogue: 0,0:04:20.94,0:04:21.22,Cap,,0,0,0,,{\c&H0030C2F2&}on{\c&H00FFFFFF&} that team, were the only
+Dialogue: 0,0:04:21.22,0:04:21.44,Cap,,0,0,0,,on {\c&H0030C2F2&}that{\c&H00FFFFFF&} team, were the only
+Dialogue: 0,0:04:21.44,0:04:22.18,Cap,,0,0,0,,on that {\c&H0030C2F2&}team,{\c&H00FFFFFF&} were the only
+Dialogue: 0,0:04:22.18,0:04:22.44,Cap,,0,0,0,,on that team, {\c&H0030C2F2&}were{\c&H00FFFFFF&} the only
+Dialogue: 0,0:04:22.44,0:04:22.58,Cap,,0,0,0,,on that team, were {\c&H0030C2F2&}the{\c&H00FFFFFF&} only
+Dialogue: 0,0:04:22.58,0:04:22.96,Cap,,0,0,0,,on that team, were the {\c&H0030C2F2&}only{\c&H00FFFFFF&}
+Dialogue: 0,0:04:22.96,0:04:23.32,Cap,,0,0,0,,{\c&H0030C2F2&}armed{\c&H00FFFFFF&} Americans nearby.
+Dialogue: 0,0:04:23.32,0:04:23.92,Cap,,0,0,0,,armed {\c&H0030C2F2&}Americans{\c&H00FFFFFF&} nearby.
+Dialogue: 0,0:04:23.92,0:04:24.81,Cap,,0,0,0,,armed Americans {\c&H0030C2F2&}nearby.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:25.16,0:04:25.44,Cap,,0,0,0,,{\c&H0030C2F2&}Every{\c&H00FFFFFF&} other sentry
+Dialogue: 0,0:04:25.44,0:04:25.72,Cap,,0,0,0,,Every {\c&H0030C2F2&}other{\c&H00FFFFFF&} sentry
+Dialogue: 0,0:04:25.72,0:04:26.18,Cap,,0,0,0,,Every other {\c&H0030C2F2&}sentry{\c&H00FFFFFF&}
+Dialogue: 0,0:04:26.18,0:04:26.40,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} a Thai Security Guard.
+Dialogue: 0,0:04:26.40,0:04:26.66,Cap,,0,0,0,,was {\c&H0030C2F2&}a{\c&H00FFFFFF&} Thai Security Guard.
+Dialogue: 0,0:04:26.66,0:04:26.80,Cap,,0,0,0,,was a {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} Security Guard.
+Dialogue: 0,0:04:26.80,0:04:27.36,Cap,,0,0,0,,was a Thai {\c&H0030C2F2&}Security{\c&H00FFFFFF&} Guard.
+Dialogue: 0,0:04:27.36,0:04:28.12,Cap,,0,0,0,,was a Thai Security {\c&H0030C2F2&}Guard.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:28.12,0:04:28.30,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} Thai Security Guards
+Dialogue: 0,0:04:28.30,0:04:28.60,Cap,,0,0,0,,The {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} Security Guards
+Dialogue: 0,0:04:28.60,0:04:29.10,Cap,,0,0,0,,The Thai {\c&H0030C2F2&}Security{\c&H00FFFFFF&} Guards
+Dialogue: 0,0:04:29.10,0:04:29.52,Cap,,0,0,0,,The Thai Security {\c&H0030C2F2&}Guards{\c&H00FFFFFF&}
+Dialogue: 0,0:04:29.52,0:04:29.78,Cap,,0,0,0,,{\c&H0030C2F2&}were{\c&H00FFFFFF&} contract guards:
+Dialogue: 0,0:04:29.78,0:04:30.34,Cap,,0,0,0,,were {\c&H0030C2F2&}contract{\c&H00FFFFFF&} guards:
+Dialogue: 0,0:04:30.34,0:04:31.21,Cap,,0,0,0,,were contract {\c&H0030C2F2&}guards:{\c&H00FFFFFF&}
+Dialogue: 0,0:04:31.68,0:04:31.96,Cap,,0,0,0,,{\c&H0030C2F2&}Thais{\c&H00FFFFFF&} armed,
+Dialogue: 0,0:04:31.96,0:04:32.91,Cap,,0,0,0,,Thais {\c&H0030C2F2&}armed,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:33.02,0:04:33.32,Cap,,0,0,0,,{\c&H0030C2F2&}trained{\c&H00FFFFFF&} and paid
+Dialogue: 0,0:04:33.32,0:04:33.68,Cap,,0,0,0,,trained {\c&H0030C2F2&}and{\c&H00FFFFFF&} paid
+Dialogue: 0,0:04:33.68,0:04:33.84,Cap,,0,0,0,,trained and {\c&H0030C2F2&}paid{\c&H00FFFFFF&}
+Dialogue: 0,0:04:33.84,0:04:34.16,Cap,,0,0,0,,{\c&H0030C2F2&}for{\c&H00FFFFFF&} by the Americans, and under
+Dialogue: 0,0:04:34.16,0:04:34.40,Cap,,0,0,0,,for {\c&H0030C2F2&}by{\c&H00FFFFFF&} the Americans, and under
+Dialogue: 0,0:04:34.40,0:04:34.58,Cap,,0,0,0,,for by {\c&H0030C2F2&}the{\c&H00FFFFFF&} Americans, and under
+Dialogue: 0,0:04:34.58,0:04:35.18,Cap,,0,0,0,,for by the {\c&H0030C2F2&}Americans,{\c&H00FFFFFF&} and under
+Dialogue: 0,0:04:35.18,0:04:35.84,Cap,,0,0,0,,for by the Americans, {\c&H0030C2F2&}and{\c&H00FFFFFF&} under
+Dialogue: 0,0:04:35.84,0:04:36.08,Cap,,0,0,0,,for by the Americans, and {\c&H0030C2F2&}under{\c&H00FFFFFF&}
+Dialogue: 0,0:04:36.08,0:04:36.32,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} American base commander.
+Dialogue: 0,0:04:36.32,0:04:36.84,Cap,,0,0,0,,the {\c&H0030C2F2&}American{\c&H00FFFFFF&} base commander.
+Dialogue: 0,0:04:36.84,0:04:37.20,Cap,,0,0,0,,the American {\c&H0030C2F2&}base{\c&H00FFFFFF&} commander.
+Dialogue: 0,0:04:37.20,0:04:38.09,Cap,,0,0,0,,the American base {\c&H0030C2F2&}commander.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:38.44,0:04:38.62,Cap,,0,0,0,,{\c&H0030C2F2&}In{\c&H00FFFFFF&} a country where the number
+Dialogue: 0,0:04:38.62,0:04:38.84,Cap,,0,0,0,,In {\c&H0030C2F2&}a{\c&H00FFFFFF&} country where the number
+Dialogue: 0,0:04:38.84,0:04:39.12,Cap,,0,0,0,,In a {\c&H0030C2F2&}country{\c&H00FFFFFF&} where the number
+Dialogue: 0,0:04:39.12,0:04:39.36,Cap,,0,0,0,,In a country {\c&H0030C2F2&}where{\c&H00FFFFFF&} the number
+Dialogue: 0,0:04:39.36,0:04:39.54,Cap,,0,0,0,,In a country where {\c&H0030C2F2&}the{\c&H00FFFFFF&} number
+Dialogue: 0,0:04:39.54,0:04:39.80,Cap,,0,0,0,,In a country where the {\c&H0030C2F2&}number{\c&H00FFFFFF&}
+Dialogue: 0,0:04:39.80,0:04:40.04,Cap,,0,0,0,,{\c&H0030C2F2&}of{\c&H00FFFFFF&} Americans was strictly limited,
+Dialogue: 0,0:04:40.04,0:04:40.60,Cap,,0,0,0,,of {\c&H0030C2F2&}Americans{\c&H00FFFFFF&} was strictly limited,
+Dialogue: 0,0:04:40.60,0:04:40.84,Cap,,0,0,0,,of Americans {\c&H0030C2F2&}was{\c&H00FFFFFF&} strictly limited,
+Dialogue: 0,0:04:40.84,0:04:41.34,Cap,,0,0,0,,of Americans was {\c&H0030C2F2&}strictly{\c&H00FFFFFF&} limited,
+Dialogue: 0,0:04:41.34,0:04:42.23,Cap,,0,0,0,,of Americans was strictly {\c&H0030C2F2&}limited,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:42.44,0:04:42.52,Cap,,0,0,0,,{\c&H0030C2F2&}they{\c&H00FFFFFF&} freed Air Force men
+Dialogue: 0,0:04:42.52,0:04:42.94,Cap,,0,0,0,,they {\c&H0030C2F2&}freed{\c&H00FFFFFF&} Air Force men
+Dialogue: 0,0:04:42.94,0:04:43.24,Cap,,0,0,0,,they freed {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force men
+Dialogue: 0,0:04:43.24,0:04:43.58,Cap,,0,0,0,,they freed Air {\c&H0030C2F2&}Force{\c&H00FFFFFF&} men
+Dialogue: 0,0:04:43.58,0:04:43.92,Cap,,0,0,0,,they freed Air Force {\c&H0030C2F2&}men{\c&H00FFFFFF&}
+Dialogue: 0,0:04:43.92,0:04:44.18,Cap,,0,0,0,,{\c&H0030C2F2&}for{\c&H00FFFFFF&} other jobs.
+Dialogue: 0,0:04:44.18,0:04:44.46,Cap,,0,0,0,,for {\c&H0030C2F2&}other{\c&H00FFFFFF&} jobs.
+Dialogue: 0,0:04:44.46,0:04:45.41,Cap,,0,0,0,,for other {\c&H0030C2F2&}jobs.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:45.92,0:04:46.18,Cap,,0,0,0,,{\c&H0030C2F2&}Close{\c&H00FFFFFF&} by,
+Dialogue: 0,0:04:46.18,0:04:46.99,Cap,,0,0,0,,Close {\c&H0030C2F2&}by,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:47.02,0:04:47.30,Cap,,0,0,0,,{\c&H0030C2F2&}on{\c&H00FFFFFF&} a pad beside the taxiway,
+Dialogue: 0,0:04:47.30,0:04:47.52,Cap,,0,0,0,,on {\c&H0030C2F2&}a{\c&H00FFFFFF&} pad beside the taxiway,
+Dialogue: 0,0:04:47.52,0:04:47.76,Cap,,0,0,0,,on a {\c&H0030C2F2&}pad{\c&H00FFFFFF&} beside the taxiway,
+Dialogue: 0,0:04:47.76,0:04:48.16,Cap,,0,0,0,,on a pad {\c&H0030C2F2&}beside{\c&H00FFFFFF&} the taxiway,
+Dialogue: 0,0:04:48.16,0:04:48.46,Cap,,0,0,0,,on a pad beside {\c&H0030C2F2&}the{\c&H00FFFFFF&} taxiway,
+Dialogue: 0,0:04:48.46,0:04:49.53,Cap,,0,0,0,,on a pad beside the {\c&H0030C2F2&}taxiway,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:49.68,0:04:49.80,Cap,,0,0,0,,{\c&H0030C2F2&}sat{\c&H00FFFFFF&} two F-4 Phantoms,
+Dialogue: 0,0:04:49.80,0:04:50.18,Cap,,0,0,0,,sat {\c&H0030C2F2&}two{\c&H00FFFFFF&} F-4 Phantoms,
+Dialogue: 0,0:04:50.18,0:04:50.90,Cap,,0,0,0,,sat two {\c&H0030C2F2&}F-4{\c&H00FFFFFF&} Phantoms,
+Dialogue: 0,0:04:50.90,0:04:52.05,Cap,,0,0,0,,sat two F-4 {\c&H0030C2F2&}Phantoms,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:52.26,0:04:52.44,Cap,,0,0,0,,{\c&H0030C2F2&}down{\c&H00FFFFFF&} for maintenance.
+Dialogue: 0,0:04:52.44,0:04:52.70,Cap,,0,0,0,,down {\c&H0030C2F2&}for{\c&H00FFFFFF&} maintenance.
+Dialogue: 0,0:04:52.70,0:04:53.49,Cap,,0,0,0,,down for {\c&H0030C2F2&}maintenance.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:55.12,0:04:55.52,Cap,,0,0,0,,{\c&H0030C2F2&}At{\c&H00FFFFFF&} twenty-five past ten,
+Dialogue: 0,0:04:55.52,0:04:56.08,Cap,,0,0,0,,At {\c&H0030C2F2&}twenty-five{\c&H00FFFFFF&} past ten,
+Dialogue: 0,0:04:56.08,0:04:56.43,Cap,,0,0,0,,At twenty-five {\c&H0030C2F2&}past{\c&H00FFFFFF&} ten,
+Dialogue: 0,0:04:56.43,0:04:56.93,Cap,,0,0,0,,At twenty-five past {\c&H0030C2F2&}ten,{\c&H00FFFFFF&}
+Dialogue: 0,0:04:56.93,0:04:57.00,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} shooting started.
+Dialogue: 0,0:04:57.00,0:04:57.32,Cap,,0,0,0,,the {\c&H0030C2F2&}shooting{\c&H00FFFFFF&} started.
+Dialogue: 0,0:04:57.32,0:04:58.22,Cap,,0,0,0,,the shooting {\c&H0030C2F2&}started.{\c&H00FFFFFF&}
+Dialogue: 0,0:04:58.52,0:04:58.88,Cap,,0,0,0,,{\c&H0030C2F2&}Automatic{\c&H00FFFFFF&} fire came from just
+Dialogue: 0,0:04:58.88,0:04:59.32,Cap,,0,0,0,,Automatic {\c&H0030C2F2&}fire{\c&H00FFFFFF&} came from just
+Dialogue: 0,0:04:59.32,0:04:59.69,Cap,,0,0,0,,Automatic fire {\c&H0030C2F2&}came{\c&H00FFFFFF&} from just
+Dialogue: 0,0:04:59.69,0:04:59.96,Cap,,0,0,0,,Automatic fire came {\c&H0030C2F2&}from{\c&H00FFFFFF&} just
+Dialogue: 0,0:04:59.96,0:05:00.20,Cap,,0,0,0,,Automatic fire came from {\c&H0030C2F2&}just{\c&H00FFFFFF&}
+Dialogue: 0,0:05:00.20,0:05:00.64,Cap,,0,0,0,,{\c&H0030C2F2&}outside{\c&H00FFFFFF&} the perimeter.
+Dialogue: 0,0:05:00.64,0:05:00.90,Cap,,0,0,0,,outside {\c&H0030C2F2&}the{\c&H00FFFFFF&} perimeter.
+Dialogue: 0,0:05:00.90,0:05:01.68,Cap,,0,0,0,,outside the {\c&H0030C2F2&}perimeter.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:02.05,0:05:02.14,Cap,,0,0,0,,{\c&H0030C2F2&}Then{\c&H00FFFFFF&} it came from two or more
+Dialogue: 0,0:05:02.14,0:05:02.26,Cap,,0,0,0,,Then {\c&H0030C2F2&}it{\c&H00FFFFFF&} came from two or more
+Dialogue: 0,0:05:02.26,0:05:02.46,Cap,,0,0,0,,Then it {\c&H0030C2F2&}came{\c&H00FFFFFF&} from two or more
+Dialogue: 0,0:05:02.46,0:05:02.69,Cap,,0,0,0,,Then it came {\c&H0030C2F2&}from{\c&H00FFFFFF&} two or more
+Dialogue: 0,0:05:02.69,0:05:02.90,Cap,,0,0,0,,Then it came from {\c&H0030C2F2&}two{\c&H00FFFFFF&} or more
+Dialogue: 0,0:05:02.90,0:05:03.08,Cap,,0,0,0,,Then it came from two {\c&H0030C2F2&}or{\c&H00FFFFFF&} more
+Dialogue: 0,0:05:03.08,0:05:03.25,Cap,,0,0,0,,Then it came from two or {\c&H0030C2F2&}more{\c&H00FFFFFF&}
+Dialogue: 0,0:05:03.25,0:05:03.79,Cap,,0,0,0,,{\c&H0030C2F2&}positions{\c&H00FFFFFF&} along the taxiway,
+Dialogue: 0,0:05:03.79,0:05:04.12,Cap,,0,0,0,,positions {\c&H0030C2F2&}along{\c&H00FFFFFF&} the taxiway,
+Dialogue: 0,0:05:04.12,0:05:04.38,Cap,,0,0,0,,positions along {\c&H0030C2F2&}the{\c&H00FFFFFF&} taxiway,
+Dialogue: 0,0:05:04.38,0:05:04.94,Cap,,0,0,0,,positions along the {\c&H0030C2F2&}taxiway,{\c&H00FFFFFF&}
+Dialogue: 0,0:05:04.94,0:05:05.56,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} from the far
+Dialogue: 0,0:05:05.56,0:05:05.73,Cap,,0,0,0,,and {\c&H0030C2F2&}from{\c&H00FFFFFF&} the far
+Dialogue: 0,0:05:05.73,0:05:05.90,Cap,,0,0,0,,and from {\c&H0030C2F2&}the{\c&H00FFFFFF&} far
+Dialogue: 0,0:05:05.90,0:05:06.14,Cap,,0,0,0,,and from the {\c&H0030C2F2&}far{\c&H00FFFFFF&}
+Dialogue: 0,0:05:06.14,0:05:06.49,Cap,,0,0,0,,{\c&H0030C2F2&}side{\c&H00FFFFFF&} of the runway.
+Dialogue: 0,0:05:06.49,0:05:06.64,Cap,,0,0,0,,side {\c&H0030C2F2&}of{\c&H00FFFFFF&} the runway.
+Dialogue: 0,0:05:06.64,0:05:06.79,Cap,,0,0,0,,side of {\c&H0030C2F2&}the{\c&H00FFFFFF&} runway.
+Dialogue: 0,0:05:06.79,0:05:07.50,Cap,,0,0,0,,side of the {\c&H0030C2F2&}runway.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:08.11,0:05:08.43,Cap,,0,0,0,,{\c&H0030C2F2&}Intelligence{\c&H00FFFFFF&} officers later
+Dialogue: 0,0:05:08.43,0:05:08.90,Cap,,0,0,0,,Intelligence {\c&H0030C2F2&}officers{\c&H00FFFFFF&} later
+Dialogue: 0,0:05:08.90,0:05:09.25,Cap,,0,0,0,,Intelligence officers {\c&H0030C2F2&}later{\c&H00FFFFFF&}
+Dialogue: 0,0:05:09.25,0:05:09.82,Cap,,0,0,0,,{\c&H0030C2F2&}estimated{\c&H00FFFFFF&} the attackers
+Dialogue: 0,0:05:09.82,0:05:10.08,Cap,,0,0,0,,estimated {\c&H0030C2F2&}the{\c&H00FFFFFF&} attackers
+Dialogue: 0,0:05:10.08,0:05:10.50,Cap,,0,0,0,,estimated the {\c&H0030C2F2&}attackers{\c&H00FFFFFF&}
+Dialogue: 0,0:05:10.50,0:05:10.87,Cap,,0,0,0,,{\c&H0030C2F2&}at{\c&H00FFFFFF&} eight to ten.
+Dialogue: 0,0:05:10.87,0:05:11.05,Cap,,0,0,0,,at {\c&H0030C2F2&}eight{\c&H00FFFFFF&} to ten.
+Dialogue: 0,0:05:11.05,0:05:11.25,Cap,,0,0,0,,at eight {\c&H0030C2F2&}to{\c&H00FFFFFF&} ten.
+Dialogue: 0,0:05:11.25,0:05:11.90,Cap,,0,0,0,,at eight to {\c&H0030C2F2&}ten.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:12.14,0:05:12.31,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} security police and the local
+Dialogue: 0,0:05:12.31,0:05:12.76,Cap,,0,0,0,,The {\c&H0030C2F2&}security{\c&H00FFFFFF&} police and the local
+Dialogue: 0,0:05:12.76,0:05:13.23,Cap,,0,0,0,,The security {\c&H0030C2F2&}police{\c&H00FFFFFF&} and the local
+Dialogue: 0,0:05:13.23,0:05:13.49,Cap,,0,0,0,,The security police {\c&H0030C2F2&}and{\c&H00FFFFFF&} the local
+Dialogue: 0,0:05:13.49,0:05:13.69,Cap,,0,0,0,,The security police and {\c&H0030C2F2&}the{\c&H00FFFFFF&} local
+Dialogue: 0,0:05:13.69,0:05:13.96,Cap,,0,0,0,,The security police and the {\c&H0030C2F2&}local{\c&H00FFFFFF&}
+Dialogue: 0,0:05:13.96,0:05:14.26,Cap,,0,0,0,,{\c&H0030C2F2&}Thai{\c&H00FFFFFF&} police thought there
+Dialogue: 0,0:05:14.26,0:05:14.81,Cap,,0,0,0,,Thai {\c&H0030C2F2&}police{\c&H00FFFFFF&} thought there
+Dialogue: 0,0:05:14.81,0:05:15.49,Cap,,0,0,0,,Thai police {\c&H0030C2F2&}thought{\c&H00FFFFFF&} there
+Dialogue: 0,0:05:15.49,0:05:15.70,Cap,,0,0,0,,Thai police thought {\c&H0030C2F2&}there{\c&H00FFFFFF&}
+Dialogue: 0,0:05:15.70,0:05:15.88,Cap,,0,0,0,,{\c&H0030C2F2&}were{\c&H00FFFFFF&} up to twenty-five.
+Dialogue: 0,0:05:15.88,0:05:16.05,Cap,,0,0,0,,were {\c&H0030C2F2&}up{\c&H00FFFFFF&} to twenty-five.
+Dialogue: 0,0:05:16.05,0:05:16.32,Cap,,0,0,0,,were up {\c&H0030C2F2&}to{\c&H00FFFFFF&} twenty-five.
+Dialogue: 0,0:05:16.32,0:05:17.46,Cap,,0,0,0,,were up to {\c&H0030C2F2&}twenty-five.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:17.69,0:05:18.06,Cap,,0,0,0,,{\c&H0030C2F2&}Five{\c&H00FFFFFF&} men were standing
+Dialogue: 0,0:05:18.06,0:05:18.38,Cap,,0,0,0,,Five {\c&H0030C2F2&}men{\c&H00FFFFFF&} were standing
+Dialogue: 0,0:05:18.38,0:05:18.62,Cap,,0,0,0,,Five men {\c&H0030C2F2&}were{\c&H00FFFFFF&} standing
+Dialogue: 0,0:05:18.62,0:05:19.06,Cap,,0,0,0,,Five men were {\c&H0030C2F2&}standing{\c&H00FFFFFF&}
+Dialogue: 0,0:05:19.06,0:05:19.35,Cap,,0,0,0,,{\c&H0030C2F2&}by{\c&H00FFFFFF&} a maintenance truck off
+Dialogue: 0,0:05:19.35,0:05:19.56,Cap,,0,0,0,,by {\c&H0030C2F2&}a{\c&H00FFFFFF&} maintenance truck off
+Dialogue: 0,0:05:19.56,0:05:19.90,Cap,,0,0,0,,by a {\c&H0030C2F2&}maintenance{\c&H00FFFFFF&} truck off
+Dialogue: 0,0:05:19.90,0:05:20.37,Cap,,0,0,0,,by a maintenance {\c&H0030C2F2&}truck{\c&H00FFFFFF&} off
+Dialogue: 0,0:05:20.37,0:05:20.73,Cap,,0,0,0,,by a maintenance truck {\c&H0030C2F2&}off{\c&H00FFFFFF&}
+Dialogue: 0,0:05:20.73,0:05:20.94,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} C-141's left wing: the sentry,
+Dialogue: 0,0:05:20.94,0:05:22.23,Cap,,0,0,0,,the {\c&H0030C2F2&}C-141's{\c&H00FFFFFF&} left wing: the sentry,
+Dialogue: 0,0:05:22.23,0:05:22.37,Cap,,0,0,0,,the C-141's {\c&H0030C2F2&}left{\c&H00FFFFFF&} wing: the sentry,
+Dialogue: 0,0:05:22.37,0:05:22.73,Cap,,0,0,0,,the C-141's left {\c&H0030C2F2&}wing:{\c&H00FFFFFF&} the sentry,
+Dialogue: 0,0:05:22.73,0:05:23.25,Cap,,0,0,0,,the C-141's left wing: {\c&H0030C2F2&}the{\c&H00FFFFFF&} sentry,
+Dialogue: 0,0:05:23.25,0:05:24.14,Cap,,0,0,0,,the C-141's left wing: the {\c&H0030C2F2&}sentry,{\c&H00FFFFFF&}
+Dialogue: 0,0:05:24.31,0:05:24.52,Cap,,0,0,0,,{\c&H0030C2F2&}three{\c&H00FFFFFF&} maintenance men,
+Dialogue: 0,0:05:24.52,0:05:24.99,Cap,,0,0,0,,three {\c&H0030C2F2&}maintenance{\c&H00FFFFFF&} men,
+Dialogue: 0,0:05:24.99,0:05:25.40,Cap,,0,0,0,,three maintenance {\c&H0030C2F2&}men,{\c&H00FFFFFF&}
+Dialogue: 0,0:05:25.40,0:05:25.96,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} a member of the medical crew.
+Dialogue: 0,0:05:25.96,0:05:26.12,Cap,,0,0,0,,and {\c&H0030C2F2&}a{\c&H00FFFFFF&} member of the medical crew.
+Dialogue: 0,0:05:26.12,0:05:26.37,Cap,,0,0,0,,and a {\c&H0030C2F2&}member{\c&H00FFFFFF&} of the medical crew.
+Dialogue: 0,0:05:26.37,0:05:26.58,Cap,,0,0,0,,and a member {\c&H0030C2F2&}of{\c&H00FFFFFF&} the medical crew.
+Dialogue: 0,0:05:26.58,0:05:26.73,Cap,,0,0,0,,and a member of {\c&H0030C2F2&}the{\c&H00FFFFFF&} medical crew.
+Dialogue: 0,0:05:26.73,0:05:27.00,Cap,,0,0,0,,and a member of the {\c&H0030C2F2&}medical{\c&H00FFFFFF&} crew.
+Dialogue: 0,0:05:27.00,0:05:27.75,Cap,,0,0,0,,and a member of the medical {\c&H0030C2F2&}crew.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:27.93,0:05:28.08,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} knew they were under
+Dialogue: 0,0:05:28.08,0:05:28.32,Cap,,0,0,0,,They {\c&H0030C2F2&}knew{\c&H00FFFFFF&} they were under
+Dialogue: 0,0:05:28.32,0:05:28.55,Cap,,0,0,0,,They knew {\c&H0030C2F2&}they{\c&H00FFFFFF&} were under
+Dialogue: 0,0:05:28.55,0:05:28.73,Cap,,0,0,0,,They knew they {\c&H0030C2F2&}were{\c&H00FFFFFF&} under
+Dialogue: 0,0:05:28.73,0:05:28.94,Cap,,0,0,0,,They knew they were {\c&H0030C2F2&}under{\c&H00FFFFFF&}
+Dialogue: 0,0:05:28.94,0:05:29.43,Cap,,0,0,0,,{\c&H0030C2F2&}attack{\c&H00FFFFFF&} when tracer
+Dialogue: 0,0:05:29.43,0:05:29.70,Cap,,0,0,0,,attack {\c&H0030C2F2&}when{\c&H00FFFFFF&} tracer
+Dialogue: 0,0:05:29.70,0:05:30.14,Cap,,0,0,0,,attack when {\c&H0030C2F2&}tracer{\c&H00FFFFFF&}
+Dialogue: 0,0:05:30.14,0:05:30.46,Cap,,0,0,0,,{\c&H0030C2F2&}bullets{\c&H00FFFFFF&} passed overhead.
+Dialogue: 0,0:05:30.46,0:05:30.94,Cap,,0,0,0,,bullets {\c&H0030C2F2&}passed{\c&H00FFFFFF&} overhead.
+Dialogue: 0,0:05:30.94,0:05:31.80,Cap,,0,0,0,,bullets passed {\c&H0030C2F2&}overhead.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:32.20,0:05:32.82,Cap,,0,0,0,,{\c&H0030C2F2&}Then,{\c&H00FFFFFF&} the report says,
+Dialogue: 0,0:05:32.82,0:05:32.93,Cap,,0,0,0,,Then, {\c&H0030C2F2&}the{\c&H00FFFFFF&} report says,
+Dialogue: 0,0:05:32.93,0:05:33.25,Cap,,0,0,0,,Then, the {\c&H0030C2F2&}report{\c&H00FFFFFF&} says,
+Dialogue: 0,0:05:33.25,0:05:34.12,Cap,,0,0,0,,Then, the report {\c&H0030C2F2&}says,{\c&H00FFFFFF&}
+Dialogue: 0,0:05:34.43,0:05:34.79,Cap,,0,0,0,,{\c&H0030C2F2&}"tracers{\c&H00FFFFFF&} were flying through
+Dialogue: 0,0:05:34.79,0:05:35.05,Cap,,0,0,0,,"tracers {\c&H0030C2F2&}were{\c&H00FFFFFF&} flying through
+Dialogue: 0,0:05:35.05,0:05:35.50,Cap,,0,0,0,,"tracers were {\c&H0030C2F2&}flying{\c&H00FFFFFF&} through
+Dialogue: 0,0:05:35.50,0:05:35.81,Cap,,0,0,0,,"tracers were flying {\c&H0030C2F2&}through{\c&H00FFFFFF&}
+Dialogue: 0,0:05:35.81,0:05:36.23,Cap,,0,0,0,,{\c&H0030C2F2&}air{\c&H00FFFFFF&} from several directions."
+Dialogue: 0,0:05:36.23,0:05:36.50,Cap,,0,0,0,,air {\c&H0030C2F2&}from{\c&H00FFFFFF&} several directions."
+Dialogue: 0,0:05:36.50,0:05:36.90,Cap,,0,0,0,,air from {\c&H0030C2F2&}several{\c&H00FFFFFF&} directions."
+Dialogue: 0,0:05:36.90,0:05:37.88,Cap,,0,0,0,,air from several {\c&H0030C2F2&}directions."{\c&H00FFFFFF&}
+Dialogue: 0,0:05:38.26,0:05:38.43,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} switched off the truck's
+Dialogue: 0,0:05:38.43,0:05:38.81,Cap,,0,0,0,,They {\c&H0030C2F2&}switched{\c&H00FFFFFF&} off the truck's
+Dialogue: 0,0:05:38.81,0:05:39.11,Cap,,0,0,0,,They switched {\c&H0030C2F2&}off{\c&H00FFFFFF&} the truck's
+Dialogue: 0,0:05:39.11,0:05:39.35,Cap,,0,0,0,,They switched off {\c&H0030C2F2&}the{\c&H00FFFFFF&} truck's
+Dialogue: 0,0:05:39.35,0:05:39.69,Cap,,0,0,0,,They switched off the {\c&H0030C2F2&}truck's{\c&H00FFFFFF&}
+Dialogue: 0,0:05:39.69,0:05:40.05,Cap,,0,0,0,,{\c&H0030C2F2&}headlights,{\c&H00FFFFFF&} and tried to swing
+Dialogue: 0,0:05:40.05,0:05:40.75,Cap,,0,0,0,,headlights, {\c&H0030C2F2&}and{\c&H00FFFFFF&} tried to swing
+Dialogue: 0,0:05:40.75,0:05:41.02,Cap,,0,0,0,,headlights, and {\c&H0030C2F2&}tried{\c&H00FFFFFF&} to swing
+Dialogue: 0,0:05:41.02,0:05:41.23,Cap,,0,0,0,,headlights, and tried {\c&H0030C2F2&}to{\c&H00FFFFFF&} swing
+Dialogue: 0,0:05:41.23,0:05:41.52,Cap,,0,0,0,,headlights, and tried to {\c&H0030C2F2&}swing{\c&H00FFFFFF&}
+Dialogue: 0,0:05:41.52,0:05:41.76,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} floodlight toward the attackers.
+Dialogue: 0,0:05:41.76,0:05:42.26,Cap,,0,0,0,,a {\c&H0030C2F2&}floodlight{\c&H00FFFFFF&} toward the attackers.
+Dialogue: 0,0:05:42.26,0:05:42.55,Cap,,0,0,0,,a floodlight {\c&H0030C2F2&}toward{\c&H00FFFFFF&} the attackers.
+Dialogue: 0,0:05:42.55,0:05:42.76,Cap,,0,0,0,,a floodlight toward {\c&H0030C2F2&}the{\c&H00FFFFFF&} attackers.
+Dialogue: 0,0:05:42.76,0:05:43.62,Cap,,0,0,0,,a floodlight toward the {\c&H0030C2F2&}attackers.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:44.02,0:05:44.14,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} bulbs were shot out.
+Dialogue: 0,0:05:44.14,0:05:44.52,Cap,,0,0,0,,The {\c&H0030C2F2&}bulbs{\c&H00FFFFFF&} were shot out.
+Dialogue: 0,0:05:44.52,0:05:44.76,Cap,,0,0,0,,The bulbs {\c&H0030C2F2&}were{\c&H00FFFFFF&} shot out.
+Dialogue: 0,0:05:44.76,0:05:45.05,Cap,,0,0,0,,The bulbs were {\c&H0030C2F2&}shot{\c&H00FFFFFF&} out.
+Dialogue: 0,0:05:45.05,0:05:45.86,Cap,,0,0,0,,The bulbs were shot {\c&H0030C2F2&}out.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:45.93,0:05:46.14,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} radioed the maintenance shop.
+Dialogue: 0,0:05:46.14,0:05:46.70,Cap,,0,0,0,,They {\c&H0030C2F2&}radioed{\c&H00FFFFFF&} the maintenance shop.
+Dialogue: 0,0:05:46.70,0:05:46.81,Cap,,0,0,0,,They radioed {\c&H0030C2F2&}the{\c&H00FFFFFF&} maintenance shop.
+Dialogue: 0,0:05:46.81,0:05:47.19,Cap,,0,0,0,,They radioed the {\c&H0030C2F2&}maintenance{\c&H00FFFFFF&} shop.
+Dialogue: 0,0:05:47.19,0:05:47.98,Cap,,0,0,0,,They radioed the maintenance {\c&H0030C2F2&}shop.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:48.14,0:05:48.31,Cap,,0,0,0,,{\c&H0030C2F2&}No{\c&H00FFFFFF&} one answered.
+Dialogue: 0,0:05:48.31,0:05:48.50,Cap,,0,0,0,,No {\c&H0030C2F2&}one{\c&H00FFFFFF&} answered.
+Dialogue: 0,0:05:48.50,0:05:49.24,Cap,,0,0,0,,No one {\c&H0030C2F2&}answered.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:50.46,0:05:50.88,Cap,,0,0,0,,{\c&H0030C2F2&}For{\c&H00FFFFFF&} about twenty minutes,
+Dialogue: 0,0:05:50.88,0:05:51.16,Cap,,0,0,0,,For {\c&H0030C2F2&}about{\c&H00FFFFFF&} twenty minutes,
+Dialogue: 0,0:05:51.16,0:05:51.50,Cap,,0,0,0,,For about {\c&H0030C2F2&}twenty{\c&H00FFFFFF&} minutes,
+Dialogue: 0,0:05:51.50,0:05:52.14,Cap,,0,0,0,,For about twenty {\c&H0030C2F2&}minutes,{\c&H00FFFFFF&}
+Dialogue: 0,0:05:52.14,0:05:52.22,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} attackers
+Dialogue: 0,0:05:52.22,0:05:52.70,Cap,,0,0,0,,the {\c&H0030C2F2&}attackers{\c&H00FFFFFF&}
+Dialogue: 0,0:05:52.70,0:05:53.08,Cap,,0,0,0,,{\c&H0030C2F2&}were{\c&H00FFFFFF&} among the aircraft.
+Dialogue: 0,0:05:53.08,0:05:53.32,Cap,,0,0,0,,were {\c&H0030C2F2&}among{\c&H00FFFFFF&} the aircraft.
+Dialogue: 0,0:05:53.32,0:05:53.56,Cap,,0,0,0,,were among {\c&H0030C2F2&}the{\c&H00FFFFFF&} aircraft.
+Dialogue: 0,0:05:53.56,0:05:54.47,Cap,,0,0,0,,were among the {\c&H0030C2F2&}aircraft.{\c&H00FFFFFF&}
+Dialogue: 0,0:05:54.90,0:05:55.58,Cap,,0,0,0,,{\c&H0030C2F2&}Eyewitnesses{\c&H00FFFFFF&} counted
+Dialogue: 0,0:05:55.58,0:05:55.84,Cap,,0,0,0,,Eyewitnesses {\c&H0030C2F2&}counted{\c&H00FFFFFF&}
+Dialogue: 0,0:05:55.84,0:05:56.36,Cap,,0,0,0,,{\c&H0030C2F2&}three{\c&H00FFFFFF&} within grenade-throwing
+Dialogue: 0,0:05:56.36,0:05:56.84,Cap,,0,0,0,,three {\c&H0030C2F2&}within{\c&H00FFFFFF&} grenade-throwing
+Dialogue: 0,0:05:56.84,0:05:57.72,Cap,,0,0,0,,three within {\c&H0030C2F2&}grenade-throwing{\c&H00FFFFFF&}
+Dialogue: 0,0:05:57.72,0:05:58.22,Cap,,0,0,0,,{\c&H0030C2F2&}distance{\c&H00FFFFFF&} of the C-141.
+Dialogue: 0,0:05:58.22,0:05:58.48,Cap,,0,0,0,,distance {\c&H0030C2F2&}of{\c&H00FFFFFF&} the C-141.
+Dialogue: 0,0:05:58.48,0:05:58.66,Cap,,0,0,0,,distance of {\c&H0030C2F2&}the{\c&H00FFFFFF&} C-141.
+Dialogue: 0,0:05:58.66,0:05:59.81,Cap,,0,0,0,,distance of the {\c&H0030C2F2&}C-141.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:00.18,0:06:00.40,Cap,,0,0,0,,{\c&H0030C2F2&}Other{\c&H00FFFFFF&} evidence put three more
+Dialogue: 0,0:06:00.40,0:06:00.80,Cap,,0,0,0,,Other {\c&H0030C2F2&}evidence{\c&H00FFFFFF&} put three more
+Dialogue: 0,0:06:00.80,0:06:01.14,Cap,,0,0,0,,Other evidence {\c&H0030C2F2&}put{\c&H00FFFFFF&} three more
+Dialogue: 0,0:06:01.14,0:06:01.52,Cap,,0,0,0,,Other evidence put {\c&H0030C2F2&}three{\c&H00FFFFFF&} more
+Dialogue: 0,0:06:01.52,0:06:01.88,Cap,,0,0,0,,Other evidence put three {\c&H0030C2F2&}more{\c&H00FFFFFF&}
+Dialogue: 0,0:06:01.88,0:06:02.24,Cap,,0,0,0,,{\c&H0030C2F2&}within{\c&H00FFFFFF&} thirty yards.
+Dialogue: 0,0:06:02.24,0:06:02.66,Cap,,0,0,0,,within {\c&H0030C2F2&}thirty{\c&H00FFFFFF&} yards.
+Dialogue: 0,0:06:02.66,0:06:03.49,Cap,,0,0,0,,within thirty {\c&H0030C2F2&}yards.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:03.82,0:06:04.00,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} sentry fired at one area,
+Dialogue: 0,0:06:04.00,0:06:04.40,Cap,,0,0,0,,The {\c&H0030C2F2&}sentry{\c&H00FFFFFF&} fired at one area,
+Dialogue: 0,0:06:04.40,0:06:04.74,Cap,,0,0,0,,The sentry {\c&H0030C2F2&}fired{\c&H00FFFFFF&} at one area,
+Dialogue: 0,0:06:04.74,0:06:04.92,Cap,,0,0,0,,The sentry fired {\c&H0030C2F2&}at{\c&H00FFFFFF&} one area,
+Dialogue: 0,0:06:04.92,0:06:05.20,Cap,,0,0,0,,The sentry fired at {\c&H0030C2F2&}one{\c&H00FFFFFF&} area,
+Dialogue: 0,0:06:05.20,0:06:05.82,Cap,,0,0,0,,The sentry fired at one {\c&H0030C2F2&}area,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:05.82,0:06:06.12,Cap,,0,0,0,,{\c&H0030C2F2&}then{\c&H00FFFFFF&} the other.
+Dialogue: 0,0:06:06.12,0:06:06.28,Cap,,0,0,0,,then {\c&H0030C2F2&}the{\c&H00FFFFFF&} other.
+Dialogue: 0,0:06:06.28,0:06:06.93,Cap,,0,0,0,,then the {\c&H0030C2F2&}other.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:07.02,0:06:07.28,Cap,,0,0,0,,{\c&H0030C2F2&}One{\c&H00FFFFFF&} attacker reached the plane,
+Dialogue: 0,0:06:07.28,0:06:07.72,Cap,,0,0,0,,One {\c&H0030C2F2&}attacker{\c&H00FFFFFF&} reached the plane,
+Dialogue: 0,0:06:07.72,0:06:08.10,Cap,,0,0,0,,One attacker {\c&H0030C2F2&}reached{\c&H00FFFFFF&} the plane,
+Dialogue: 0,0:06:08.10,0:06:08.34,Cap,,0,0,0,,One attacker reached {\c&H0030C2F2&}the{\c&H00FFFFFF&} plane,
+Dialogue: 0,0:06:08.34,0:06:08.64,Cap,,0,0,0,,One attacker reached the {\c&H0030C2F2&}plane,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:08.64,0:06:09.18,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} was killed just
+Dialogue: 0,0:06:09.18,0:06:09.38,Cap,,0,0,0,,and {\c&H0030C2F2&}was{\c&H00FFFFFF&} killed just
+Dialogue: 0,0:06:09.38,0:06:09.74,Cap,,0,0,0,,and was {\c&H0030C2F2&}killed{\c&H00FFFFFF&} just
+Dialogue: 0,0:06:09.74,0:06:10.08,Cap,,0,0,0,,and was killed {\c&H0030C2F2&}just{\c&H00FFFFFF&}
+Dialogue: 0,0:06:10.08,0:06:10.34,Cap,,0,0,0,,{\c&H0030C2F2&}under{\c&H00FFFFFF&} its tail.
+Dialogue: 0,0:06:10.34,0:06:10.58,Cap,,0,0,0,,under {\c&H0030C2F2&}its{\c&H00FFFFFF&} tail.
+Dialogue: 0,0:06:10.58,0:06:11.29,Cap,,0,0,0,,under its {\c&H0030C2F2&}tail.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:11.40,0:06:11.60,Cap,,0,0,0,,{\c&H0030C2F2&}A{\c&H00FFFFFF&} second was killed
+Dialogue: 0,0:06:11.60,0:06:11.88,Cap,,0,0,0,,A {\c&H0030C2F2&}second{\c&H00FFFFFF&} was killed
+Dialogue: 0,0:06:11.88,0:06:12.08,Cap,,0,0,0,,A second {\c&H0030C2F2&}was{\c&H00FFFFFF&} killed
+Dialogue: 0,0:06:12.08,0:06:12.42,Cap,,0,0,0,,A second was {\c&H0030C2F2&}killed{\c&H00FFFFFF&}
+Dialogue: 0,0:06:12.42,0:06:12.68,Cap,,0,0,0,,{\c&H0030C2F2&}about{\c&H00FFFFFF&} twenty yards away.
+Dialogue: 0,0:06:12.68,0:06:13.06,Cap,,0,0,0,,about {\c&H0030C2F2&}twenty{\c&H00FFFFFF&} yards away.
+Dialogue: 0,0:06:13.06,0:06:13.36,Cap,,0,0,0,,about twenty {\c&H0030C2F2&}yards{\c&H00FFFFFF&} away.
+Dialogue: 0,0:06:13.36,0:06:14.18,Cap,,0,0,0,,about twenty yards {\c&H0030C2F2&}away.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:14.18,0:06:14.42,Cap,,0,0,0,,{\c&H0030C2F2&}Both{\c&H00FFFFFF&} by the same Air Force sentry.
+Dialogue: 0,0:06:14.42,0:06:14.68,Cap,,0,0,0,,Both {\c&H0030C2F2&}by{\c&H00FFFFFF&} the same Air Force sentry.
+Dialogue: 0,0:06:14.68,0:06:14.90,Cap,,0,0,0,,Both by {\c&H0030C2F2&}the{\c&H00FFFFFF&} same Air Force sentry.
+Dialogue: 0,0:06:14.90,0:06:15.18,Cap,,0,0,0,,Both by the {\c&H0030C2F2&}same{\c&H00FFFFFF&} Air Force sentry.
+Dialogue: 0,0:06:15.18,0:06:15.46,Cap,,0,0,0,,Both by the same {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force sentry.
+Dialogue: 0,0:06:15.46,0:06:15.68,Cap,,0,0,0,,Both by the same Air {\c&H0030C2F2&}Force{\c&H00FFFFFF&} sentry.
+Dialogue: 0,0:06:15.68,0:06:16.56,Cap,,0,0,0,,Both by the same Air Force {\c&H0030C2F2&}sentry.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:16.56,0:06:16.78,Cap,,0,0,0,,{\c&H0030C2F2&}A{\c&H00FFFFFF&} third came across the runway.
+Dialogue: 0,0:06:16.78,0:06:17.10,Cap,,0,0,0,,A {\c&H0030C2F2&}third{\c&H00FFFFFF&} came across the runway.
+Dialogue: 0,0:06:17.10,0:06:17.42,Cap,,0,0,0,,A third {\c&H0030C2F2&}came{\c&H00FFFFFF&} across the runway.
+Dialogue: 0,0:06:17.42,0:06:17.80,Cap,,0,0,0,,A third came {\c&H0030C2F2&}across{\c&H00FFFFFF&} the runway.
+Dialogue: 0,0:06:17.80,0:06:18.04,Cap,,0,0,0,,A third came across {\c&H0030C2F2&}the{\c&H00FFFFFF&} runway.
+Dialogue: 0,0:06:18.04,0:06:18.42,Cap,,0,0,0,,A third came across the {\c&H0030C2F2&}runway.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:18.42,0:06:18.98,Cap,,0,0,0,,{\c&H0030C2F2&}He{\c&H00FFFFFF&} fired into two vehicles
+Dialogue: 0,0:06:18.98,0:06:19.34,Cap,,0,0,0,,He {\c&H0030C2F2&}fired{\c&H00FFFFFF&} into two vehicles
+Dialogue: 0,0:06:19.34,0:06:19.62,Cap,,0,0,0,,He fired {\c&H0030C2F2&}into{\c&H00FFFFFF&} two vehicles
+Dialogue: 0,0:06:19.62,0:06:19.94,Cap,,0,0,0,,He fired into {\c&H0030C2F2&}two{\c&H00FFFFFF&} vehicles
+Dialogue: 0,0:06:19.94,0:06:20.34,Cap,,0,0,0,,He fired into two {\c&H0030C2F2&}vehicles{\c&H00FFFFFF&}
+Dialogue: 0,0:06:20.34,0:06:20.68,Cap,,0,0,0,,{\c&H0030C2F2&}by{\c&H00FFFFFF&} the wing.
+Dialogue: 0,0:06:20.68,0:06:20.88,Cap,,0,0,0,,by {\c&H0030C2F2&}the{\c&H00FFFFFF&} wing.
+Dialogue: 0,0:06:20.88,0:06:21.51,Cap,,0,0,0,,by the {\c&H0030C2F2&}wing.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:21.64,0:06:21.70,Cap,,0,0,0,,{\c&H0030C2F2&}He{\c&H00FFFFFF&} threw a charge under the C-141,
+Dialogue: 0,0:06:21.70,0:06:21.92,Cap,,0,0,0,,He {\c&H0030C2F2&}threw{\c&H00FFFFFF&} a charge under the C-141,
+Dialogue: 0,0:06:21.92,0:06:22.10,Cap,,0,0,0,,He threw {\c&H0030C2F2&}a{\c&H00FFFFFF&} charge under the C-141,
+Dialogue: 0,0:06:22.10,0:06:22.50,Cap,,0,0,0,,He threw a {\c&H0030C2F2&}charge{\c&H00FFFFFF&} under the C-141,
+Dialogue: 0,0:06:22.50,0:06:22.78,Cap,,0,0,0,,He threw a charge {\c&H0030C2F2&}under{\c&H00FFFFFF&} the C-141,
+Dialogue: 0,0:06:22.78,0:06:23.04,Cap,,0,0,0,,He threw a charge under {\c&H0030C2F2&}the{\c&H00FFFFFF&} C-141,
+Dialogue: 0,0:06:23.04,0:06:23.74,Cap,,0,0,0,,He threw a charge under the {\c&H0030C2F2&}C-141,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:23.74,0:06:24.54,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} another onto a power unit.
+Dialogue: 0,0:06:24.54,0:06:24.92,Cap,,0,0,0,,and {\c&H0030C2F2&}another{\c&H00FFFFFF&} onto a power unit.
+Dialogue: 0,0:06:24.92,0:06:25.24,Cap,,0,0,0,,and another {\c&H0030C2F2&}onto{\c&H00FFFFFF&} a power unit.
+Dialogue: 0,0:06:25.24,0:06:25.52,Cap,,0,0,0,,and another onto {\c&H0030C2F2&}a{\c&H00FFFFFF&} power unit.
+Dialogue: 0,0:06:25.52,0:06:25.76,Cap,,0,0,0,,and another onto a {\c&H0030C2F2&}power{\c&H00FFFFFF&} unit.
+Dialogue: 0,0:06:25.76,0:06:26.51,Cap,,0,0,0,,and another onto a power {\c&H0030C2F2&}unit.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:26.80,0:06:26.98,Cap,,0,0,0,,{\c&H0030C2F2&}Fuel{\c&H00FFFFFF&} was pouring from the plane's
+Dialogue: 0,0:06:26.98,0:06:27.30,Cap,,0,0,0,,Fuel {\c&H0030C2F2&}was{\c&H00FFFFFF&} pouring from the plane's
+Dialogue: 0,0:06:27.30,0:06:27.78,Cap,,0,0,0,,Fuel was {\c&H0030C2F2&}pouring{\c&H00FFFFFF&} from the plane's
+Dialogue: 0,0:06:27.78,0:06:28.12,Cap,,0,0,0,,Fuel was pouring {\c&H0030C2F2&}from{\c&H00FFFFFF&} the plane's
+Dialogue: 0,0:06:28.12,0:06:28.36,Cap,,0,0,0,,Fuel was pouring from {\c&H0030C2F2&}the{\c&H00FFFFFF&} plane's
+Dialogue: 0,0:06:28.36,0:06:28.92,Cap,,0,0,0,,Fuel was pouring from the {\c&H0030C2F2&}plane's{\c&H00FFFFFF&}
+Dialogue: 0,0:06:28.92,0:06:29.34,Cap,,0,0,0,,{\c&H0030C2F2&}damaged{\c&H00FFFFFF&} number two engine,
+Dialogue: 0,0:06:29.34,0:06:29.64,Cap,,0,0,0,,damaged {\c&H0030C2F2&}number{\c&H00FFFFFF&} two engine,
+Dialogue: 0,0:06:29.64,0:06:29.96,Cap,,0,0,0,,damaged number {\c&H0030C2F2&}two{\c&H00FFFFFF&} engine,
+Dialogue: 0,0:06:29.96,0:06:30.34,Cap,,0,0,0,,damaged number two {\c&H0030C2F2&}engine,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:30.34,0:06:30.88,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} the first blast set it alight.
+Dialogue: 0,0:06:30.88,0:06:31.06,Cap,,0,0,0,,and {\c&H0030C2F2&}the{\c&H00FFFFFF&} first blast set it alight.
+Dialogue: 0,0:06:31.06,0:06:31.40,Cap,,0,0,0,,and the {\c&H0030C2F2&}first{\c&H00FFFFFF&} blast set it alight.
+Dialogue: 0,0:06:31.40,0:06:31.96,Cap,,0,0,0,,and the first {\c&H0030C2F2&}blast{\c&H00FFFFFF&} set it alight.
+Dialogue: 0,0:06:31.96,0:06:32.28,Cap,,0,0,0,,and the first blast {\c&H0030C2F2&}set{\c&H00FFFFFF&} it alight.
+Dialogue: 0,0:06:32.28,0:06:32.42,Cap,,0,0,0,,and the first blast set {\c&H0030C2F2&}it{\c&H00FFFFFF&} alight.
+Dialogue: 0,0:06:32.42,0:06:33.22,Cap,,0,0,0,,and the first blast set it {\c&H0030C2F2&}alight.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:33.22,0:06:33.32,Cap,,0,0,0,,{\c&H0030C2F2&}He{\c&H00FFFFFF&} threw a charge into the back
+Dialogue: 0,0:06:33.32,0:06:33.54,Cap,,0,0,0,,He {\c&H0030C2F2&}threw{\c&H00FFFFFF&} a charge into the back
+Dialogue: 0,0:06:33.54,0:06:33.72,Cap,,0,0,0,,He threw {\c&H0030C2F2&}a{\c&H00FFFFFF&} charge into the back
+Dialogue: 0,0:06:33.72,0:06:34.20,Cap,,0,0,0,,He threw a {\c&H0030C2F2&}charge{\c&H00FFFFFF&} into the back
+Dialogue: 0,0:06:34.20,0:06:34.42,Cap,,0,0,0,,He threw a charge {\c&H0030C2F2&}into{\c&H00FFFFFF&} the back
+Dialogue: 0,0:06:34.42,0:06:34.68,Cap,,0,0,0,,He threw a charge into {\c&H0030C2F2&}the{\c&H00FFFFFF&} back
+Dialogue: 0,0:06:34.68,0:06:34.86,Cap,,0,0,0,,He threw a charge into the {\c&H0030C2F2&}back{\c&H00FFFFFF&}
+Dialogue: 0,0:06:34.86,0:06:35.02,Cap,,0,0,0,,{\c&H0030C2F2&}of{\c&H00FFFFFF&} a security truck.
+Dialogue: 0,0:06:35.02,0:06:35.20,Cap,,0,0,0,,of {\c&H0030C2F2&}a{\c&H00FFFFFF&} security truck.
+Dialogue: 0,0:06:35.20,0:06:35.64,Cap,,0,0,0,,of a {\c&H0030C2F2&}security{\c&H00FFFFFF&} truck.
+Dialogue: 0,0:06:35.64,0:06:36.42,Cap,,0,0,0,,of a security {\c&H0030C2F2&}truck.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:36.42,0:06:36.76,Cap,,0,0,0,,{\c&H0030C2F2&}Then{\c&H00FFFFFF&} he ran to the Phantoms,
+Dialogue: 0,0:06:36.76,0:06:36.94,Cap,,0,0,0,,Then {\c&H0030C2F2&}he{\c&H00FFFFFF&} ran to the Phantoms,
+Dialogue: 0,0:06:36.94,0:06:37.20,Cap,,0,0,0,,Then he {\c&H0030C2F2&}ran{\c&H00FFFFFF&} to the Phantoms,
+Dialogue: 0,0:06:37.20,0:06:37.40,Cap,,0,0,0,,Then he ran {\c&H0030C2F2&}to{\c&H00FFFFFF&} the Phantoms,
+Dialogue: 0,0:06:37.40,0:06:37.64,Cap,,0,0,0,,Then he ran to {\c&H0030C2F2&}the{\c&H00FFFFFF&} Phantoms,
+Dialogue: 0,0:06:37.64,0:06:38.12,Cap,,0,0,0,,Then he ran to the {\c&H0030C2F2&}Phantoms,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:38.12,0:06:38.66,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} threw something
+Dialogue: 0,0:06:38.66,0:06:38.92,Cap,,0,0,0,,and {\c&H0030C2F2&}threw{\c&H00FFFFFF&} something
+Dialogue: 0,0:06:38.92,0:06:39.32,Cap,,0,0,0,,and threw {\c&H0030C2F2&}something{\c&H00FFFFFF&}
+Dialogue: 0,0:06:39.32,0:06:39.62,Cap,,0,0,0,,{\c&H0030C2F2&}into{\c&H00FFFFFF&} one's tailpipe.
+Dialogue: 0,0:06:39.62,0:06:40.08,Cap,,0,0,0,,into {\c&H0030C2F2&}one's{\c&H00FFFFFF&} tailpipe.
+Dialogue: 0,0:06:40.08,0:06:40.93,Cap,,0,0,0,,into one's {\c&H0030C2F2&}tailpipe.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:40.98,0:06:41.30,Cap,,0,0,0,,{\c&H0030C2F2&}Then{\c&H00FFFFFF&} again.
+Dialogue: 0,0:06:41.30,0:06:42.09,Cap,,0,0,0,,Then {\c&H0030C2F2&}again.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:42.26,0:06:42.44,Cap,,0,0,0,,{\c&H0030C2F2&}On{\c&H00FFFFFF&} the second try,
+Dialogue: 0,0:06:42.44,0:06:42.60,Cap,,0,0,0,,On {\c&H0030C2F2&}the{\c&H00FFFFFF&} second try,
+Dialogue: 0,0:06:42.60,0:06:42.92,Cap,,0,0,0,,On the {\c&H0030C2F2&}second{\c&H00FFFFFF&} try,
+Dialogue: 0,0:06:42.92,0:06:43.73,Cap,,0,0,0,,On the second {\c&H0030C2F2&}try,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:43.86,0:06:44.22,Cap,,0,0,0,,{\c&H0030C2F2&}flames{\c&H00FFFFFF&} shot from the exhaust.
+Dialogue: 0,0:06:44.22,0:06:44.62,Cap,,0,0,0,,flames {\c&H0030C2F2&}shot{\c&H00FFFFFF&} from the exhaust.
+Dialogue: 0,0:06:44.62,0:06:44.94,Cap,,0,0,0,,flames shot {\c&H0030C2F2&}from{\c&H00FFFFFF&} the exhaust.
+Dialogue: 0,0:06:44.94,0:06:45.12,Cap,,0,0,0,,flames shot from {\c&H0030C2F2&}the{\c&H00FFFFFF&} exhaust.
+Dialogue: 0,0:06:45.12,0:06:45.66,Cap,,0,0,0,,flames shot from the {\c&H0030C2F2&}exhaust.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:45.66,0:06:46.34,Cap,,0,0,0,,{\c&H0030C2F2&}He{\c&H00FFFFFF&} ran into the grass,
+Dialogue: 0,0:06:46.34,0:06:46.62,Cap,,0,0,0,,He {\c&H0030C2F2&}ran{\c&H00FFFFFF&} into the grass,
+Dialogue: 0,0:06:46.62,0:06:46.86,Cap,,0,0,0,,He ran {\c&H0030C2F2&}into{\c&H00FFFFFF&} the grass,
+Dialogue: 0,0:06:46.86,0:06:47.02,Cap,,0,0,0,,He ran into {\c&H0030C2F2&}the{\c&H00FFFFFF&} grass,
+Dialogue: 0,0:06:47.02,0:06:47.50,Cap,,0,0,0,,He ran into the {\c&H0030C2F2&}grass,{\c&H00FFFFFF&}
+Dialogue: 0,0:06:47.50,0:06:47.96,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} was gone.
+Dialogue: 0,0:06:47.96,0:06:48.16,Cap,,0,0,0,,and {\c&H0030C2F2&}was{\c&H00FFFFFF&} gone.
+Dialogue: 0,0:06:48.16,0:06:48.87,Cap,,0,0,0,,and was {\c&H0030C2F2&}gone.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:50.13,0:06:50.50,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} C-141's medical and flight
+Dialogue: 0,0:06:50.50,0:06:52.00,Cap,,0,0,0,,The {\c&H0030C2F2&}C-141's{\c&H00FFFFFF&} medical and flight
+Dialogue: 0,0:06:52.00,0:06:52.21,Cap,,0,0,0,,The C-141's {\c&H0030C2F2&}medical{\c&H00FFFFFF&} and flight
+Dialogue: 0,0:06:52.21,0:06:52.50,Cap,,0,0,0,,The C-141's medical {\c&H0030C2F2&}and{\c&H00FFFFFF&} flight
+Dialogue: 0,0:06:52.50,0:06:52.77,Cap,,0,0,0,,The C-141's medical and {\c&H0030C2F2&}flight{\c&H00FFFFFF&}
+Dialogue: 0,0:06:52.77,0:06:53.07,Cap,,0,0,0,,{\c&H0030C2F2&}crews{\c&H00FFFFFF&} were still aboard.
+Dialogue: 0,0:06:53.07,0:06:53.38,Cap,,0,0,0,,crews {\c&H0030C2F2&}were{\c&H00FFFFFF&} still aboard.
+Dialogue: 0,0:06:53.38,0:06:53.63,Cap,,0,0,0,,crews were {\c&H0030C2F2&}still{\c&H00FFFFFF&} aboard.
+Dialogue: 0,0:06:53.63,0:06:54.39,Cap,,0,0,0,,crews were still {\c&H0030C2F2&}aboard.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:54.56,0:06:54.71,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} medic made his way
+Dialogue: 0,0:06:54.71,0:06:54.92,Cap,,0,0,0,,The {\c&H0030C2F2&}medic{\c&H00FFFFFF&} made his way
+Dialogue: 0,0:06:54.92,0:06:55.15,Cap,,0,0,0,,The medic {\c&H0030C2F2&}made{\c&H00FFFFFF&} his way
+Dialogue: 0,0:06:55.15,0:06:55.33,Cap,,0,0,0,,The medic made {\c&H0030C2F2&}his{\c&H00FFFFFF&} way
+Dialogue: 0,0:06:55.33,0:06:55.56,Cap,,0,0,0,,The medic made his {\c&H0030C2F2&}way{\c&H00FFFFFF&}
+Dialogue: 0,0:06:55.56,0:06:55.69,Cap,,0,0,0,,{\c&H0030C2F2&}to{\c&H00FFFFFF&} the plane, and called them out.
+Dialogue: 0,0:06:55.69,0:06:55.88,Cap,,0,0,0,,to {\c&H0030C2F2&}the{\c&H00FFFFFF&} plane, and called them out.
+Dialogue: 0,0:06:55.88,0:06:56.24,Cap,,0,0,0,,to the {\c&H0030C2F2&}plane,{\c&H00FFFFFF&} and called them out.
+Dialogue: 0,0:06:56.24,0:06:56.71,Cap,,0,0,0,,to the plane, {\c&H0030C2F2&}and{\c&H00FFFFFF&} called them out.
+Dialogue: 0,0:06:56.71,0:06:57.00,Cap,,0,0,0,,to the plane, and {\c&H0030C2F2&}called{\c&H00FFFFFF&} them out.
+Dialogue: 0,0:06:57.00,0:06:57.19,Cap,,0,0,0,,to the plane, and called {\c&H0030C2F2&}them{\c&H00FFFFFF&} out.
+Dialogue: 0,0:06:57.19,0:06:57.87,Cap,,0,0,0,,to the plane, and called them {\c&H0030C2F2&}out.{\c&H00FFFFFF&}
+Dialogue: 0,0:06:57.98,0:06:58.07,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} ran for the cover
+Dialogue: 0,0:06:58.07,0:06:58.31,Cap,,0,0,0,,They {\c&H0030C2F2&}ran{\c&H00FFFFFF&} for the cover
+Dialogue: 0,0:06:58.31,0:06:58.54,Cap,,0,0,0,,They ran {\c&H0030C2F2&}for{\c&H00FFFFFF&} the cover
+Dialogue: 0,0:06:58.54,0:06:58.68,Cap,,0,0,0,,They ran for {\c&H0030C2F2&}the{\c&H00FFFFFF&} cover
+Dialogue: 0,0:06:58.68,0:06:58.89,Cap,,0,0,0,,They ran for the {\c&H0030C2F2&}cover{\c&H00FFFFFF&}
+Dialogue: 0,0:06:58.89,0:06:59.10,Cap,,0,0,0,,{\c&H0030C2F2&}of{\c&H00FFFFFF&} the grass.
+Dialogue: 0,0:06:59.10,0:06:59.21,Cap,,0,0,0,,of {\c&H0030C2F2&}the{\c&H00FFFFFF&} grass.
+Dialogue: 0,0:06:59.21,0:06:59.99,Cap,,0,0,0,,of the {\c&H0030C2F2&}grass.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:00.13,0:07:00.30,Cap,,0,0,0,,{\c&H0030C2F2&}On{\c&H00FFFFFF&} the way,
+Dialogue: 0,0:07:00.30,0:07:00.51,Cap,,0,0,0,,On {\c&H0030C2F2&}the{\c&H00FFFFFF&} way,
+Dialogue: 0,0:07:00.51,0:07:01.12,Cap,,0,0,0,,On the {\c&H0030C2F2&}way,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:01.31,0:07:01.44,Cap,,0,0,0,,{\c&H0030C2F2&}two{\c&H00FFFFFF&} were hit.
+Dialogue: 0,0:07:01.44,0:07:01.71,Cap,,0,0,0,,two {\c&H0030C2F2&}were{\c&H00FFFFFF&} hit.
+Dialogue: 0,0:07:01.71,0:07:02.39,Cap,,0,0,0,,two were {\c&H0030C2F2&}hit.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:02.48,0:07:02.65,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} pilot was badly
+Dialogue: 0,0:07:02.65,0:07:02.92,Cap,,0,0,0,,The {\c&H0030C2F2&}pilot{\c&H00FFFFFF&} was badly
+Dialogue: 0,0:07:02.92,0:07:03.19,Cap,,0,0,0,,The pilot {\c&H0030C2F2&}was{\c&H00FFFFFF&} badly
+Dialogue: 0,0:07:03.19,0:07:03.56,Cap,,0,0,0,,The pilot was {\c&H0030C2F2&}badly{\c&H00FFFFFF&}
+Dialogue: 0,0:07:03.56,0:07:03.92,Cap,,0,0,0,,{\c&H0030C2F2&}wounded{\c&H00FFFFFF&} in both hands.
+Dialogue: 0,0:07:03.92,0:07:04.18,Cap,,0,0,0,,wounded {\c&H0030C2F2&}in{\c&H00FFFFFF&} both hands.
+Dialogue: 0,0:07:04.18,0:07:04.36,Cap,,0,0,0,,wounded in {\c&H0030C2F2&}both{\c&H00FFFFFF&} hands.
+Dialogue: 0,0:07:04.36,0:07:05.25,Cap,,0,0,0,,wounded in both {\c&H0030C2F2&}hands.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:05.36,0:07:05.69,Cap,,0,0,0,,{\c&H0030C2F2&}Another{\c&H00FFFFFF&} airman was wounded,
+Dialogue: 0,0:07:05.69,0:07:06.07,Cap,,0,0,0,,Another {\c&H0030C2F2&}airman{\c&H00FFFFFF&} was wounded,
+Dialogue: 0,0:07:06.07,0:07:06.30,Cap,,0,0,0,,Another airman {\c&H0030C2F2&}was{\c&H00FFFFFF&} wounded,
+Dialogue: 0,0:07:06.30,0:07:06.65,Cap,,0,0,0,,Another airman was {\c&H0030C2F2&}wounded,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:06.65,0:07:07.12,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} died several days later.
+Dialogue: 0,0:07:07.12,0:07:07.44,Cap,,0,0,0,,and {\c&H0030C2F2&}died{\c&H00FFFFFF&} several days later.
+Dialogue: 0,0:07:07.44,0:07:07.81,Cap,,0,0,0,,and died {\c&H0030C2F2&}several{\c&H00FFFFFF&} days later.
+Dialogue: 0,0:07:07.81,0:07:08.13,Cap,,0,0,0,,and died several {\c&H0030C2F2&}days{\c&H00FFFFFF&} later.
+Dialogue: 0,0:07:08.13,0:07:08.89,Cap,,0,0,0,,and died several days {\c&H0030C2F2&}later.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:09.04,0:07:09.18,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} number two engine was burning.
+Dialogue: 0,0:07:09.18,0:07:09.45,Cap,,0,0,0,,The {\c&H0030C2F2&}number{\c&H00FFFFFF&} two engine was burning.
+Dialogue: 0,0:07:09.45,0:07:09.81,Cap,,0,0,0,,The number {\c&H0030C2F2&}two{\c&H00FFFFFF&} engine was burning.
+Dialogue: 0,0:07:09.81,0:07:10.25,Cap,,0,0,0,,The number two {\c&H0030C2F2&}engine{\c&H00FFFFFF&} was burning.
+Dialogue: 0,0:07:10.25,0:07:10.56,Cap,,0,0,0,,The number two engine {\c&H0030C2F2&}was{\c&H00FFFFFF&} burning.
+Dialogue: 0,0:07:10.56,0:07:11.29,Cap,,0,0,0,,The number two engine was {\c&H0030C2F2&}burning.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:11.51,0:07:11.77,Cap,,0,0,0,,{\c&H0030C2F2&}A{\c&H00FFFFFF&} rescue helicopter, an HH-43
+Dialogue: 0,0:07:11.77,0:07:12.13,Cap,,0,0,0,,A {\c&H0030C2F2&}rescue{\c&H00FFFFFF&} helicopter, an HH-43
+Dialogue: 0,0:07:12.13,0:07:13.21,Cap,,0,0,0,,A rescue {\c&H0030C2F2&}helicopter,{\c&H00FFFFFF&} an HH-43
+Dialogue: 0,0:07:13.21,0:07:13.36,Cap,,0,0,0,,A rescue helicopter, {\c&H0030C2F2&}an{\c&H00FFFFFF&} HH-43
+Dialogue: 0,0:07:13.36,0:07:14.83,Cap,,0,0,0,,A rescue helicopter, an {\c&H0030C2F2&}HH-43{\c&H00FFFFFF&}
+Dialogue: 0,0:07:15.18,0:07:15.38,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} crews called "Pedro,"
+Dialogue: 0,0:07:15.38,0:07:15.69,Cap,,0,0,0,,the {\c&H0030C2F2&}crews{\c&H00FFFFFF&} called "Pedro,"
+Dialogue: 0,0:07:15.69,0:07:16.18,Cap,,0,0,0,,the crews {\c&H0030C2F2&}called{\c&H00FFFFFF&} "Pedro,"
+Dialogue: 0,0:07:16.18,0:07:17.11,Cap,,0,0,0,,the crews called {\c&H0030C2F2&}"Pedro,"{\c&H00FFFFFF&}
+Dialogue: 0,0:07:17.31,0:07:17.54,Cap,,0,0,0,,{\c&H0030C2F2&}flew{\c&H00FFFFFF&} straight to the scene
+Dialogue: 0,0:07:17.54,0:07:17.94,Cap,,0,0,0,,flew {\c&H0030C2F2&}straight{\c&H00FFFFFF&} to the scene
+Dialogue: 0,0:07:17.94,0:07:18.18,Cap,,0,0,0,,flew straight {\c&H0030C2F2&}to{\c&H00FFFFFF&} the scene
+Dialogue: 0,0:07:18.18,0:07:18.36,Cap,,0,0,0,,flew straight to {\c&H0030C2F2&}the{\c&H00FFFFFF&} scene
+Dialogue: 0,0:07:18.36,0:07:18.63,Cap,,0,0,0,,flew straight to the {\c&H0030C2F2&}scene{\c&H00FFFFFF&}
+Dialogue: 0,0:07:18.63,0:07:18.81,Cap,,0,0,0,,{\c&H0030C2F2&}with{\c&H00FFFFFF&} a fire kit.
+Dialogue: 0,0:07:18.81,0:07:19.01,Cap,,0,0,0,,with {\c&H0030C2F2&}a{\c&H00FFFFFF&} fire kit.
+Dialogue: 0,0:07:19.01,0:07:19.24,Cap,,0,0,0,,with a {\c&H0030C2F2&}fire{\c&H00FFFFFF&} kit.
+Dialogue: 0,0:07:19.24,0:07:19.56,Cap,,0,0,0,,with a fire {\c&H0030C2F2&}kit.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:19.56,0:07:20.12,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} helicopter was hit,
+Dialogue: 0,0:07:20.12,0:07:20.62,Cap,,0,0,0,,The {\c&H0030C2F2&}helicopter{\c&H00FFFFFF&} was hit,
+Dialogue: 0,0:07:20.62,0:07:20.95,Cap,,0,0,0,,The helicopter {\c&H0030C2F2&}was{\c&H00FFFFFF&} hit,
+Dialogue: 0,0:07:20.95,0:07:21.25,Cap,,0,0,0,,The helicopter was {\c&H0030C2F2&}hit,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:21.25,0:07:21.98,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} gunfire tore its hose.
+Dialogue: 0,0:07:21.98,0:07:22.51,Cap,,0,0,0,,and {\c&H0030C2F2&}gunfire{\c&H00FFFFFF&} tore its hose.
+Dialogue: 0,0:07:22.51,0:07:22.92,Cap,,0,0,0,,and gunfire {\c&H0030C2F2&}tore{\c&H00FFFFFF&} its hose.
+Dialogue: 0,0:07:22.92,0:07:23.07,Cap,,0,0,0,,and gunfire tore {\c&H0030C2F2&}its{\c&H00FFFFFF&} hose.
+Dialogue: 0,0:07:23.07,0:07:23.87,Cap,,0,0,0,,and gunfire tore its {\c&H0030C2F2&}hose.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:24.13,0:07:24.19,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} crew stayed.
+Dialogue: 0,0:07:24.19,0:07:24.44,Cap,,0,0,0,,The {\c&H0030C2F2&}crew{\c&H00FFFFFF&} stayed.
+Dialogue: 0,0:07:24.44,0:07:25.31,Cap,,0,0,0,,The crew {\c&H0030C2F2&}stayed.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:25.54,0:07:25.74,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} held the fire down
+Dialogue: 0,0:07:25.74,0:07:25.95,Cap,,0,0,0,,They {\c&H0030C2F2&}held{\c&H00FFFFFF&} the fire down
+Dialogue: 0,0:07:25.95,0:07:26.15,Cap,,0,0,0,,They held {\c&H0030C2F2&}the{\c&H00FFFFFF&} fire down
+Dialogue: 0,0:07:26.15,0:07:26.42,Cap,,0,0,0,,They held the {\c&H0030C2F2&}fire{\c&H00FFFFFF&} down
+Dialogue: 0,0:07:26.42,0:07:26.77,Cap,,0,0,0,,They held the fire {\c&H0030C2F2&}down{\c&H00FFFFFF&}
+Dialogue: 0,0:07:26.77,0:07:27.00,Cap,,0,0,0,,{\c&H0030C2F2&}with{\c&H00FFFFFF&} the blast of the rotor
+Dialogue: 0,0:07:27.00,0:07:27.13,Cap,,0,0,0,,with {\c&H0030C2F2&}the{\c&H00FFFFFF&} blast of the rotor
+Dialogue: 0,0:07:27.13,0:07:27.56,Cap,,0,0,0,,with the {\c&H0030C2F2&}blast{\c&H00FFFFFF&} of the rotor
+Dialogue: 0,0:07:27.56,0:07:27.74,Cap,,0,0,0,,with the blast {\c&H0030C2F2&}of{\c&H00FFFFFF&} the rotor
+Dialogue: 0,0:07:27.74,0:07:27.94,Cap,,0,0,0,,with the blast of {\c&H0030C2F2&}the{\c&H00FFFFFF&} rotor
+Dialogue: 0,0:07:27.94,0:07:28.18,Cap,,0,0,0,,with the blast of the {\c&H0030C2F2&}rotor{\c&H00FFFFFF&}
+Dialogue: 0,0:07:28.18,0:07:28.44,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} a trickle of foam,
+Dialogue: 0,0:07:28.44,0:07:28.63,Cap,,0,0,0,,and {\c&H0030C2F2&}a{\c&H00FFFFFF&} trickle of foam,
+Dialogue: 0,0:07:28.63,0:07:28.83,Cap,,0,0,0,,and a {\c&H0030C2F2&}trickle{\c&H00FFFFFF&} of foam,
+Dialogue: 0,0:07:28.83,0:07:29.06,Cap,,0,0,0,,and a trickle {\c&H0030C2F2&}of{\c&H00FFFFFF&} foam,
+Dialogue: 0,0:07:29.06,0:07:29.51,Cap,,0,0,0,,and a trickle of {\c&H0030C2F2&}foam,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:29.51,0:07:30.31,Cap,,0,0,0,,{\c&H0030C2F2&}until{\c&H00FFFFFF&} the fire trucks arrived.
+Dialogue: 0,0:07:30.31,0:07:30.57,Cap,,0,0,0,,until {\c&H0030C2F2&}the{\c&H00FFFFFF&} fire trucks arrived.
+Dialogue: 0,0:07:30.57,0:07:30.83,Cap,,0,0,0,,until the {\c&H0030C2F2&}fire{\c&H00FFFFFF&} trucks arrived.
+Dialogue: 0,0:07:30.83,0:07:31.15,Cap,,0,0,0,,until the fire {\c&H0030C2F2&}trucks{\c&H00FFFFFF&} arrived.
+Dialogue: 0,0:07:31.15,0:07:32.00,Cap,,0,0,0,,until the fire trucks {\c&H0030C2F2&}arrived.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:33.22,0:07:33.74,Cap,,0,0,0,,{\c&H0030C2F2&}Within{\c&H00FFFFFF&} two minutes of the first
+Dialogue: 0,0:07:33.74,0:07:34.12,Cap,,0,0,0,,Within {\c&H0030C2F2&}two{\c&H00FFFFFF&} minutes of the first
+Dialogue: 0,0:07:34.12,0:07:34.42,Cap,,0,0,0,,Within two {\c&H0030C2F2&}minutes{\c&H00FFFFFF&} of the first
+Dialogue: 0,0:07:34.42,0:07:34.66,Cap,,0,0,0,,Within two minutes {\c&H0030C2F2&}of{\c&H00FFFFFF&} the first
+Dialogue: 0,0:07:34.66,0:07:34.78,Cap,,0,0,0,,Within two minutes of {\c&H0030C2F2&}the{\c&H00FFFFFF&} first
+Dialogue: 0,0:07:34.78,0:07:35.10,Cap,,0,0,0,,Within two minutes of the {\c&H0030C2F2&}first{\c&H00FFFFFF&}
+Dialogue: 0,0:07:35.10,0:07:36.02,Cap,,0,0,0,,{\c&H0030C2F2&}shots,{\c&H00FFFFFF&} a joint American and Thai
+Dialogue: 0,0:07:36.02,0:07:36.20,Cap,,0,0,0,,shots, {\c&H0030C2F2&}a{\c&H00FFFFFF&} joint American and Thai
+Dialogue: 0,0:07:36.20,0:07:36.40,Cap,,0,0,0,,shots, a {\c&H0030C2F2&}joint{\c&H00FFFFFF&} American and Thai
+Dialogue: 0,0:07:36.40,0:07:36.96,Cap,,0,0,0,,shots, a joint {\c&H0030C2F2&}American{\c&H00FFFFFF&} and Thai
+Dialogue: 0,0:07:36.96,0:07:37.28,Cap,,0,0,0,,shots, a joint American {\c&H0030C2F2&}and{\c&H00FFFFFF&} Thai
+Dialogue: 0,0:07:37.28,0:07:37.46,Cap,,0,0,0,,shots, a joint American and {\c&H0030C2F2&}Thai{\c&H00FFFFFF&}
+Dialogue: 0,0:07:37.46,0:07:37.80,Cap,,0,0,0,,{\c&H0030C2F2&}alert{\c&H00FFFFFF&} team, posted for the C-141,
+Dialogue: 0,0:07:37.80,0:07:38.66,Cap,,0,0,0,,alert {\c&H0030C2F2&}team,{\c&H00FFFFFF&} posted for the C-141,
+Dialogue: 0,0:07:38.66,0:07:38.88,Cap,,0,0,0,,alert team, {\c&H0030C2F2&}posted{\c&H00FFFFFF&} for the C-141,
+Dialogue: 0,0:07:38.88,0:07:39.16,Cap,,0,0,0,,alert team, posted {\c&H0030C2F2&}for{\c&H00FFFFFF&} the C-141,
+Dialogue: 0,0:07:39.16,0:07:39.32,Cap,,0,0,0,,alert team, posted for {\c&H0030C2F2&}the{\c&H00FFFFFF&} C-141,
+Dialogue: 0,0:07:39.32,0:07:40.51,Cap,,0,0,0,,alert team, posted for the {\c&H0030C2F2&}C-141,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:40.86,0:07:41.00,Cap,,0,0,0,,{\c&H0030C2F2&}came{\c&H00FFFFFF&} off the taxiway
+Dialogue: 0,0:07:41.00,0:07:41.24,Cap,,0,0,0,,came {\c&H0030C2F2&}off{\c&H00FFFFFF&} the taxiway
+Dialogue: 0,0:07:41.24,0:07:41.46,Cap,,0,0,0,,came off {\c&H0030C2F2&}the{\c&H00FFFFFF&} taxiway
+Dialogue: 0,0:07:41.46,0:07:42.02,Cap,,0,0,0,,came off the {\c&H0030C2F2&}taxiway{\c&H00FFFFFF&}
+Dialogue: 0,0:07:42.02,0:07:42.30,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} returned fire.
+Dialogue: 0,0:07:42.30,0:07:42.74,Cap,,0,0,0,,and {\c&H0030C2F2&}returned{\c&H00FFFFFF&} fire.
+Dialogue: 0,0:07:42.74,0:07:43.53,Cap,,0,0,0,,and returned {\c&H0030C2F2&}fire.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:43.54,0:07:43.82,Cap,,0,0,0,,{\c&H0030C2F2&}Within{\c&H00FFFFFF&} ten minutes,
+Dialogue: 0,0:07:43.82,0:07:44.16,Cap,,0,0,0,,Within {\c&H0030C2F2&}ten{\c&H00FFFFFF&} minutes,
+Dialogue: 0,0:07:44.16,0:07:44.93,Cap,,0,0,0,,Within ten {\c&H0030C2F2&}minutes,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:45.10,0:07:45.34,Cap,,0,0,0,,{\c&H0030C2F2&}more{\c&H00FFFFFF&} teams had blocked off
+Dialogue: 0,0:07:45.34,0:07:45.68,Cap,,0,0,0,,more {\c&H0030C2F2&}teams{\c&H00FFFFFF&} had blocked off
+Dialogue: 0,0:07:45.68,0:07:45.90,Cap,,0,0,0,,more teams {\c&H0030C2F2&}had{\c&H00FFFFFF&} blocked off
+Dialogue: 0,0:07:45.90,0:07:46.24,Cap,,0,0,0,,more teams had {\c&H0030C2F2&}blocked{\c&H00FFFFFF&} off
+Dialogue: 0,0:07:46.24,0:07:46.56,Cap,,0,0,0,,more teams had blocked {\c&H0030C2F2&}off{\c&H00FFFFFF&}
+Dialogue: 0,0:07:46.56,0:07:46.76,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} north end of the base,
+Dialogue: 0,0:07:46.76,0:07:46.98,Cap,,0,0,0,,the {\c&H0030C2F2&}north{\c&H00FFFFFF&} end of the base,
+Dialogue: 0,0:07:46.98,0:07:47.20,Cap,,0,0,0,,the north {\c&H0030C2F2&}end{\c&H00FFFFFF&} of the base,
+Dialogue: 0,0:07:47.20,0:07:47.40,Cap,,0,0,0,,the north end {\c&H0030C2F2&}of{\c&H00FFFFFF&} the base,
+Dialogue: 0,0:07:47.40,0:07:47.54,Cap,,0,0,0,,the north end of {\c&H0030C2F2&}the{\c&H00FFFFFF&} base,
+Dialogue: 0,0:07:47.54,0:07:47.84,Cap,,0,0,0,,the north end of the {\c&H0030C2F2&}base,{\c&H00FFFFFF&}
+Dialogue: 0,0:07:47.84,0:07:48.46,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} every off-duty security
+Dialogue: 0,0:07:48.46,0:07:48.84,Cap,,0,0,0,,and {\c&H0030C2F2&}every{\c&H00FFFFFF&} off-duty security
+Dialogue: 0,0:07:48.84,0:07:49.44,Cap,,0,0,0,,and every {\c&H0030C2F2&}off-duty{\c&H00FFFFFF&} security
+Dialogue: 0,0:07:49.44,0:07:50.06,Cap,,0,0,0,,and every off-duty {\c&H0030C2F2&}security{\c&H00FFFFFF&}
+Dialogue: 0,0:07:50.06,0:07:50.54,Cap,,0,0,0,,{\c&H0030C2F2&}policeman{\c&H00FFFFFF&} was called in.
+Dialogue: 0,0:07:50.54,0:07:50.82,Cap,,0,0,0,,policeman {\c&H0030C2F2&}was{\c&H00FFFFFF&} called in.
+Dialogue: 0,0:07:50.82,0:07:51.14,Cap,,0,0,0,,policeman was {\c&H0030C2F2&}called{\c&H00FFFFFF&} in.
+Dialogue: 0,0:07:51.14,0:07:51.87,Cap,,0,0,0,,policeman was called {\c&H0030C2F2&}in.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:51.98,0:07:52.42,Cap,,0,0,0,,{\c&H0030C2F2&}Central{\c&H00FFFFFF&} Security Control radioed
+Dialogue: 0,0:07:52.42,0:07:52.94,Cap,,0,0,0,,Central {\c&H0030C2F2&}Security{\c&H00FFFFFF&} Control radioed
+Dialogue: 0,0:07:52.94,0:07:53.58,Cap,,0,0,0,,Central Security {\c&H0030C2F2&}Control{\c&H00FFFFFF&} radioed
+Dialogue: 0,0:07:53.58,0:07:54.22,Cap,,0,0,0,,Central Security Control {\c&H0030C2F2&}radioed{\c&H00FFFFFF&}
+Dialogue: 0,0:07:54.22,0:07:54.34,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} attack to every team.
+Dialogue: 0,0:07:54.34,0:07:54.68,Cap,,0,0,0,,the {\c&H0030C2F2&}attack{\c&H00FFFFFF&} to every team.
+Dialogue: 0,0:07:54.68,0:07:54.94,Cap,,0,0,0,,the attack {\c&H0030C2F2&}to{\c&H00FFFFFF&} every team.
+Dialogue: 0,0:07:54.94,0:07:55.18,Cap,,0,0,0,,the attack to {\c&H0030C2F2&}every{\c&H00FFFFFF&} team.
+Dialogue: 0,0:07:55.18,0:07:55.97,Cap,,0,0,0,,the attack to every {\c&H0030C2F2&}team.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:56.04,0:07:56.30,Cap,,0,0,0,,{\c&H0030C2F2&}But{\c&H00FFFFFF&} it did not call the guards
+Dialogue: 0,0:07:56.30,0:07:56.44,Cap,,0,0,0,,But {\c&H0030C2F2&}it{\c&H00FFFFFF&} did not call the guards
+Dialogue: 0,0:07:56.44,0:07:56.60,Cap,,0,0,0,,But it {\c&H0030C2F2&}did{\c&H00FFFFFF&} not call the guards
+Dialogue: 0,0:07:56.60,0:07:56.80,Cap,,0,0,0,,But it did {\c&H0030C2F2&}not{\c&H00FFFFFF&} call the guards
+Dialogue: 0,0:07:56.80,0:07:57.08,Cap,,0,0,0,,But it did not {\c&H0030C2F2&}call{\c&H00FFFFFF&} the guards
+Dialogue: 0,0:07:57.08,0:07:57.32,Cap,,0,0,0,,But it did not call {\c&H0030C2F2&}the{\c&H00FFFFFF&} guards
+Dialogue: 0,0:07:57.32,0:07:57.64,Cap,,0,0,0,,But it did not call the {\c&H0030C2F2&}guards{\c&H00FFFFFF&}
+Dialogue: 0,0:07:57.64,0:07:57.86,Cap,,0,0,0,,{\c&H0030C2F2&}at{\c&H00FFFFFF&} their posts on the perimeter.
+Dialogue: 0,0:07:57.86,0:07:58.06,Cap,,0,0,0,,at {\c&H0030C2F2&}their{\c&H00FFFFFF&} posts on the perimeter.
+Dialogue: 0,0:07:58.06,0:07:58.40,Cap,,0,0,0,,at their {\c&H0030C2F2&}posts{\c&H00FFFFFF&} on the perimeter.
+Dialogue: 0,0:07:58.40,0:07:58.66,Cap,,0,0,0,,at their posts {\c&H0030C2F2&}on{\c&H00FFFFFF&} the perimeter.
+Dialogue: 0,0:07:58.66,0:07:58.80,Cap,,0,0,0,,at their posts on {\c&H0030C2F2&}the{\c&H00FFFFFF&} perimeter.
+Dialogue: 0,0:07:58.80,0:07:59.22,Cap,,0,0,0,,at their posts on the {\c&H0030C2F2&}perimeter.{\c&H00FFFFFF&}
+Dialogue: 0,0:07:59.22,0:07:59.96,Cap,,0,0,0,,{\c&H0030C2F2&}A{\c&H00FFFFFF&} call, it judged,
+Dialogue: 0,0:07:59.96,0:08:00.48,Cap,,0,0,0,,A {\c&H0030C2F2&}call,{\c&H00FFFFFF&} it judged,
+Dialogue: 0,0:08:00.48,0:08:00.54,Cap,,0,0,0,,A call, {\c&H0030C2F2&}it{\c&H00FFFFFF&} judged,
+Dialogue: 0,0:08:00.54,0:08:01.35,Cap,,0,0,0,,A call, it {\c&H0030C2F2&}judged,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:01.38,0:08:01.58,Cap,,0,0,0,,{\c&H0030C2F2&}could{\c&H00FFFFFF&} give their positions away,
+Dialogue: 0,0:08:01.58,0:08:01.80,Cap,,0,0,0,,could {\c&H0030C2F2&}give{\c&H00FFFFFF&} their positions away,
+Dialogue: 0,0:08:01.80,0:08:02.02,Cap,,0,0,0,,could give {\c&H0030C2F2&}their{\c&H00FFFFFF&} positions away,
+Dialogue: 0,0:08:02.02,0:08:02.48,Cap,,0,0,0,,could give their {\c&H0030C2F2&}positions{\c&H00FFFFFF&} away,
+Dialogue: 0,0:08:02.48,0:08:02.96,Cap,,0,0,0,,could give their positions {\c&H0030C2F2&}away,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:02.96,0:08:03.60,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} cost them their lives.
+Dialogue: 0,0:08:03.60,0:08:03.90,Cap,,0,0,0,,and {\c&H0030C2F2&}cost{\c&H00FFFFFF&} them their lives.
+Dialogue: 0,0:08:03.90,0:08:04.14,Cap,,0,0,0,,and cost {\c&H0030C2F2&}them{\c&H00FFFFFF&} their lives.
+Dialogue: 0,0:08:04.14,0:08:04.34,Cap,,0,0,0,,and cost them {\c&H0030C2F2&}their{\c&H00FFFFFF&} lives.
+Dialogue: 0,0:08:04.34,0:08:05.19,Cap,,0,0,0,,and cost them their {\c&H0030C2F2&}lives.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:05.38,0:08:05.52,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} base hospital's staff
+Dialogue: 0,0:08:05.52,0:08:05.76,Cap,,0,0,0,,The {\c&H0030C2F2&}base{\c&H00FFFFFF&} hospital's staff
+Dialogue: 0,0:08:05.76,0:08:06.18,Cap,,0,0,0,,The base {\c&H0030C2F2&}hospital's{\c&H00FFFFFF&} staff
+Dialogue: 0,0:08:06.18,0:08:06.66,Cap,,0,0,0,,The base hospital's {\c&H0030C2F2&}staff{\c&H00FFFFFF&}
+Dialogue: 0,0:08:06.66,0:08:06.98,Cap,,0,0,0,,{\c&H0030C2F2&}came{\c&H00FFFFFF&} for the wounded.
+Dialogue: 0,0:08:06.98,0:08:07.20,Cap,,0,0,0,,came {\c&H0030C2F2&}for{\c&H00FFFFFF&} the wounded.
+Dialogue: 0,0:08:07.20,0:08:07.36,Cap,,0,0,0,,came for {\c&H0030C2F2&}the{\c&H00FFFFFF&} wounded.
+Dialogue: 0,0:08:07.36,0:08:08.05,Cap,,0,0,0,,came for the {\c&H0030C2F2&}wounded.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:08.38,0:08:08.62,Cap,,0,0,0,,{\c&H0030C2F2&}As{\c&H00FFFFFF&} the attackers fell
+Dialogue: 0,0:08:08.62,0:08:08.80,Cap,,0,0,0,,As {\c&H0030C2F2&}the{\c&H00FFFFFF&} attackers fell
+Dialogue: 0,0:08:08.80,0:08:09.30,Cap,,0,0,0,,As the {\c&H0030C2F2&}attackers{\c&H00FFFFFF&} fell
+Dialogue: 0,0:08:09.30,0:08:09.66,Cap,,0,0,0,,As the attackers {\c&H0030C2F2&}fell{\c&H00FFFFFF&}
+Dialogue: 0,0:08:09.66,0:08:10.00,Cap,,0,0,0,,{\c&H0030C2F2&}back{\c&H00FFFFFF&} toward the perimeter,
+Dialogue: 0,0:08:10.00,0:08:10.26,Cap,,0,0,0,,back {\c&H0030C2F2&}toward{\c&H00FFFFFF&} the perimeter,
+Dialogue: 0,0:08:10.26,0:08:10.46,Cap,,0,0,0,,back toward {\c&H0030C2F2&}the{\c&H00FFFFFF&} perimeter,
+Dialogue: 0,0:08:10.46,0:08:11.23,Cap,,0,0,0,,back toward the {\c&H0030C2F2&}perimeter,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:11.34,0:08:11.58,Cap,,0,0,0,,{\c&H0030C2F2&}some{\c&H00FFFFFF&} of them turned and fired
+Dialogue: 0,0:08:11.58,0:08:11.74,Cap,,0,0,0,,some {\c&H0030C2F2&}of{\c&H00FFFFFF&} them turned and fired
+Dialogue: 0,0:08:11.74,0:08:11.90,Cap,,0,0,0,,some of {\c&H0030C2F2&}them{\c&H00FFFFFF&} turned and fired
+Dialogue: 0,0:08:11.90,0:08:12.34,Cap,,0,0,0,,some of them {\c&H0030C2F2&}turned{\c&H00FFFFFF&} and fired
+Dialogue: 0,0:08:12.34,0:08:12.64,Cap,,0,0,0,,some of them turned {\c&H0030C2F2&}and{\c&H00FFFFFF&} fired
+Dialogue: 0,0:08:12.64,0:08:12.94,Cap,,0,0,0,,some of them turned and {\c&H0030C2F2&}fired{\c&H00FFFFFF&}
+Dialogue: 0,0:08:12.94,0:08:13.28,Cap,,0,0,0,,{\c&H0030C2F2&}one{\c&H00FFFFFF&} last volley, pinning down
+Dialogue: 0,0:08:13.28,0:08:13.70,Cap,,0,0,0,,one {\c&H0030C2F2&}last{\c&H00FFFFFF&} volley, pinning down
+Dialogue: 0,0:08:13.70,0:08:14.60,Cap,,0,0,0,,one last {\c&H0030C2F2&}volley,{\c&H00FFFFFF&} pinning down
+Dialogue: 0,0:08:14.60,0:08:14.94,Cap,,0,0,0,,one last volley, {\c&H0030C2F2&}pinning{\c&H00FFFFFF&} down
+Dialogue: 0,0:08:14.94,0:08:15.14,Cap,,0,0,0,,one last volley, pinning {\c&H0030C2F2&}down{\c&H00FFFFFF&}
+Dialogue: 0,0:08:15.14,0:08:15.38,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} team that was chasing them.
+Dialogue: 0,0:08:15.38,0:08:15.62,Cap,,0,0,0,,a {\c&H0030C2F2&}team{\c&H00FFFFFF&} that was chasing them.
+Dialogue: 0,0:08:15.62,0:08:15.82,Cap,,0,0,0,,a team {\c&H0030C2F2&}that{\c&H00FFFFFF&} was chasing them.
+Dialogue: 0,0:08:15.82,0:08:16.00,Cap,,0,0,0,,a team that {\c&H0030C2F2&}was{\c&H00FFFFFF&} chasing them.
+Dialogue: 0,0:08:16.00,0:08:16.38,Cap,,0,0,0,,a team that was {\c&H0030C2F2&}chasing{\c&H00FFFFFF&} them.
+Dialogue: 0,0:08:16.38,0:08:17.07,Cap,,0,0,0,,a team that was chasing {\c&H0030C2F2&}them.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:17.28,0:08:17.46,Cap,,0,0,0,,{\c&H0030C2F2&}Then{\c&H00FFFFFF&} another team arrived,
+Dialogue: 0,0:08:17.46,0:08:17.80,Cap,,0,0,0,,Then {\c&H0030C2F2&}another{\c&H00FFFFFF&} team arrived,
+Dialogue: 0,0:08:17.80,0:08:18.06,Cap,,0,0,0,,Then another {\c&H0030C2F2&}team{\c&H00FFFFFF&} arrived,
+Dialogue: 0,0:08:18.06,0:08:18.58,Cap,,0,0,0,,Then another team {\c&H0030C2F2&}arrived,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:18.58,0:08:19.10,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} they kept withdrawing.
+Dialogue: 0,0:08:19.10,0:08:19.24,Cap,,0,0,0,,and {\c&H0030C2F2&}they{\c&H00FFFFFF&} kept withdrawing.
+Dialogue: 0,0:08:19.24,0:08:19.54,Cap,,0,0,0,,and they {\c&H0030C2F2&}kept{\c&H00FFFFFF&} withdrawing.
+Dialogue: 0,0:08:19.54,0:08:20.49,Cap,,0,0,0,,and they kept {\c&H0030C2F2&}withdrawing.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:20.78,0:08:20.96,Cap,,0,0,0,,{\c&H0030C2F2&}An{\c&H00FFFFFF&} hour after the first shots,
+Dialogue: 0,0:08:20.96,0:08:21.30,Cap,,0,0,0,,An {\c&H0030C2F2&}hour{\c&H00FFFFFF&} after the first shots,
+Dialogue: 0,0:08:21.30,0:08:21.66,Cap,,0,0,0,,An hour {\c&H0030C2F2&}after{\c&H00FFFFFF&} the first shots,
+Dialogue: 0,0:08:21.66,0:08:21.84,Cap,,0,0,0,,An hour after {\c&H0030C2F2&}the{\c&H00FFFFFF&} first shots,
+Dialogue: 0,0:08:21.84,0:08:22.08,Cap,,0,0,0,,An hour after the {\c&H0030C2F2&}first{\c&H00FFFFFF&} shots,
+Dialogue: 0,0:08:22.08,0:08:22.89,Cap,,0,0,0,,An hour after the first {\c&H0030C2F2&}shots,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:22.98,0:08:23.12,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} C-130 flareship
+Dialogue: 0,0:08:23.12,0:08:23.94,Cap,,0,0,0,,a {\c&H0030C2F2&}C-130{\c&H00FFFFFF&} flareship
+Dialogue: 0,0:08:23.94,0:08:24.56,Cap,,0,0,0,,a C-130 {\c&H0030C2F2&}flareship{\c&H00FFFFFF&}
+Dialogue: 0,0:08:24.56,0:08:25.02,Cap,,0,0,0,,{\c&H0030C2F2&}arrived{\c&H00FFFFFF&} from Korat,
+Dialogue: 0,0:08:25.02,0:08:25.38,Cap,,0,0,0,,arrived {\c&H0030C2F2&}from{\c&H00FFFFFF&} Korat,
+Dialogue: 0,0:08:25.38,0:08:25.80,Cap,,0,0,0,,arrived from {\c&H0030C2F2&}Korat,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:25.80,0:08:26.42,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} began dropping flares.
+Dialogue: 0,0:08:26.42,0:08:26.74,Cap,,0,0,0,,and {\c&H0030C2F2&}began{\c&H00FFFFFF&} dropping flares.
+Dialogue: 0,0:08:26.74,0:08:27.24,Cap,,0,0,0,,and began {\c&H0030C2F2&}dropping{\c&H00FFFFFF&} flares.
+Dialogue: 0,0:08:27.24,0:08:27.82,Cap,,0,0,0,,and began dropping {\c&H0030C2F2&}flares.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:27.82,0:08:28.58,Cap,,0,0,0,,{\c&H0030C2F2&}It{\c&H00FFFFFF&} kept dropping them until dawn.
+Dialogue: 0,0:08:28.58,0:08:28.88,Cap,,0,0,0,,It {\c&H0030C2F2&}kept{\c&H00FFFFFF&} dropping them until dawn.
+Dialogue: 0,0:08:28.88,0:08:29.32,Cap,,0,0,0,,It kept {\c&H0030C2F2&}dropping{\c&H00FFFFFF&} them until dawn.
+Dialogue: 0,0:08:29.32,0:08:29.56,Cap,,0,0,0,,It kept dropping {\c&H0030C2F2&}them{\c&H00FFFFFF&} until dawn.
+Dialogue: 0,0:08:29.56,0:08:29.84,Cap,,0,0,0,,It kept dropping them {\c&H0030C2F2&}until{\c&H00FFFFFF&} dawn.
+Dialogue: 0,0:08:29.84,0:08:30.65,Cap,,0,0,0,,It kept dropping them until {\c&H0030C2F2&}dawn.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:31.89,0:08:32.25,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} rest of the night was waiting.
+Dialogue: 0,0:08:32.25,0:08:32.59,Cap,,0,0,0,,The {\c&H0030C2F2&}rest{\c&H00FFFFFF&} of the night was waiting.
+Dialogue: 0,0:08:32.59,0:08:32.81,Cap,,0,0,0,,The rest {\c&H0030C2F2&}of{\c&H00FFFFFF&} the night was waiting.
+Dialogue: 0,0:08:32.81,0:08:32.89,Cap,,0,0,0,,The rest of {\c&H0030C2F2&}the{\c&H00FFFFFF&} night was waiting.
+Dialogue: 0,0:08:32.89,0:08:33.15,Cap,,0,0,0,,The rest of the {\c&H0030C2F2&}night{\c&H00FFFFFF&} was waiting.
+Dialogue: 0,0:08:33.15,0:08:33.45,Cap,,0,0,0,,The rest of the night {\c&H0030C2F2&}was{\c&H00FFFFFF&} waiting.
+Dialogue: 0,0:08:33.45,0:08:34.30,Cap,,0,0,0,,The rest of the night was {\c&H0030C2F2&}waiting.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:34.55,0:08:34.81,Cap,,0,0,0,,{\c&H0030C2F2&}Teams{\c&H00FFFFFF&} answered reports of sniper
+Dialogue: 0,0:08:34.81,0:08:35.33,Cap,,0,0,0,,Teams {\c&H0030C2F2&}answered{\c&H00FFFFFF&} reports of sniper
+Dialogue: 0,0:08:35.33,0:08:35.89,Cap,,0,0,0,,Teams answered {\c&H0030C2F2&}reports{\c&H00FFFFFF&} of sniper
+Dialogue: 0,0:08:35.89,0:08:36.13,Cap,,0,0,0,,Teams answered reports {\c&H0030C2F2&}of{\c&H00FFFFFF&} sniper
+Dialogue: 0,0:08:36.13,0:08:36.53,Cap,,0,0,0,,Teams answered reports of {\c&H0030C2F2&}sniper{\c&H00FFFFFF&}
+Dialogue: 0,0:08:36.53,0:08:37.03,Cap,,0,0,0,,{\c&H0030C2F2&}fire,{\c&H00FFFFFF&} and of men trying to get in.
+Dialogue: 0,0:08:37.03,0:08:37.69,Cap,,0,0,0,,fire, {\c&H0030C2F2&}and{\c&H00FFFFFF&} of men trying to get in.
+Dialogue: 0,0:08:37.69,0:08:37.83,Cap,,0,0,0,,fire, and {\c&H0030C2F2&}of{\c&H00FFFFFF&} men trying to get in.
+Dialogue: 0,0:08:37.83,0:08:38.13,Cap,,0,0,0,,fire, and of {\c&H0030C2F2&}men{\c&H00FFFFFF&} trying to get in.
+Dialogue: 0,0:08:38.13,0:08:38.55,Cap,,0,0,0,,fire, and of men {\c&H0030C2F2&}trying{\c&H00FFFFFF&} to get in.
+Dialogue: 0,0:08:38.55,0:08:38.77,Cap,,0,0,0,,fire, and of men trying {\c&H0030C2F2&}to{\c&H00FFFFFF&} get in.
+Dialogue: 0,0:08:38.77,0:08:38.93,Cap,,0,0,0,,fire, and of men trying to {\c&H0030C2F2&}get{\c&H00FFFFFF&} in.
+Dialogue: 0,0:08:38.93,0:08:39.62,Cap,,0,0,0,,fire, and of men trying to get {\c&H0030C2F2&}in.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:39.77,0:08:39.95,Cap,,0,0,0,,{\c&H0030C2F2&}At{\c&H00FFFFFF&} five past two,
+Dialogue: 0,0:08:39.95,0:08:40.37,Cap,,0,0,0,,At {\c&H0030C2F2&}five{\c&H00FFFFFF&} past two,
+Dialogue: 0,0:08:40.37,0:08:40.69,Cap,,0,0,0,,At five {\c&H0030C2F2&}past{\c&H00FFFFFF&} two,
+Dialogue: 0,0:08:40.69,0:08:41.07,Cap,,0,0,0,,At five past {\c&H0030C2F2&}two,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:41.07,0:08:41.69,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} again at half past two,
+Dialogue: 0,0:08:41.69,0:08:42.07,Cap,,0,0,0,,and {\c&H0030C2F2&}again{\c&H00FFFFFF&} at half past two,
+Dialogue: 0,0:08:42.07,0:08:42.47,Cap,,0,0,0,,and again {\c&H0030C2F2&}at{\c&H00FFFFFF&} half past two,
+Dialogue: 0,0:08:42.47,0:08:42.77,Cap,,0,0,0,,and again at {\c&H0030C2F2&}half{\c&H00FFFFFF&} past two,
+Dialogue: 0,0:08:42.77,0:08:43.13,Cap,,0,0,0,,and again at half {\c&H0030C2F2&}past{\c&H00FFFFFF&} two,
+Dialogue: 0,0:08:43.13,0:08:43.90,Cap,,0,0,0,,and again at half past {\c&H0030C2F2&}two,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:43.97,0:08:44.31,Cap,,0,0,0,,{\c&H0030C2F2&}shots{\c&H00FFFFFF&} were reported near
+Dialogue: 0,0:08:44.31,0:08:44.55,Cap,,0,0,0,,shots {\c&H0030C2F2&}were{\c&H00FFFFFF&} reported near
+Dialogue: 0,0:08:44.55,0:08:45.07,Cap,,0,0,0,,shots were {\c&H0030C2F2&}reported{\c&H00FFFFFF&} near
+Dialogue: 0,0:08:45.07,0:08:45.35,Cap,,0,0,0,,shots were reported {\c&H0030C2F2&}near{\c&H00FFFFFF&}
+Dialogue: 0,0:08:45.35,0:08:45.61,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} road to the napalm
+Dialogue: 0,0:08:45.61,0:08:45.87,Cap,,0,0,0,,the {\c&H0030C2F2&}road{\c&H00FFFFFF&} to the napalm
+Dialogue: 0,0:08:45.87,0:08:46.11,Cap,,0,0,0,,the road {\c&H0030C2F2&}to{\c&H00FFFFFF&} the napalm
+Dialogue: 0,0:08:46.11,0:08:46.33,Cap,,0,0,0,,the road to {\c&H0030C2F2&}the{\c&H00FFFFFF&} napalm
+Dialogue: 0,0:08:46.33,0:08:46.83,Cap,,0,0,0,,the road to the {\c&H0030C2F2&}napalm{\c&H00FFFFFF&}
+Dialogue: 0,0:08:46.83,0:08:47.13,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} munitions storage area.
+Dialogue: 0,0:08:47.13,0:08:47.59,Cap,,0,0,0,,and {\c&H0030C2F2&}munitions{\c&H00FFFFFF&} storage area.
+Dialogue: 0,0:08:47.59,0:08:48.17,Cap,,0,0,0,,and munitions {\c&H0030C2F2&}storage{\c&H00FFFFFF&} area.
+Dialogue: 0,0:08:48.17,0:08:49.06,Cap,,0,0,0,,and munitions storage {\c&H0030C2F2&}area.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:49.33,0:08:49.69,Cap,,0,0,0,,{\c&H0030C2F2&}Flares{\c&H00FFFFFF&} lit the dump
+Dialogue: 0,0:08:49.69,0:08:49.95,Cap,,0,0,0,,Flares {\c&H0030C2F2&}lit{\c&H00FFFFFF&} the dump
+Dialogue: 0,0:08:49.95,0:08:50.23,Cap,,0,0,0,,Flares lit {\c&H0030C2F2&}the{\c&H00FFFFFF&} dump
+Dialogue: 0,0:08:50.23,0:08:50.47,Cap,,0,0,0,,Flares lit the {\c&H0030C2F2&}dump{\c&H00FFFFFF&}
+Dialogue: 0,0:08:50.47,0:08:50.75,Cap,,0,0,0,,{\c&H0030C2F2&}while{\c&H00FFFFFF&} teams searched it.
+Dialogue: 0,0:08:50.75,0:08:51.17,Cap,,0,0,0,,while {\c&H0030C2F2&}teams{\c&H00FFFFFF&} searched it.
+Dialogue: 0,0:08:51.17,0:08:51.59,Cap,,0,0,0,,while teams {\c&H0030C2F2&}searched{\c&H00FFFFFF&} it.
+Dialogue: 0,0:08:51.59,0:08:52.28,Cap,,0,0,0,,while teams searched {\c&H0030C2F2&}it.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:52.29,0:08:52.45,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} found nothing.
+Dialogue: 0,0:08:52.45,0:08:52.77,Cap,,0,0,0,,They {\c&H0030C2F2&}found{\c&H00FFFFFF&} nothing.
+Dialogue: 0,0:08:52.77,0:08:53.52,Cap,,0,0,0,,They found {\c&H0030C2F2&}nothing.{\c&H00FFFFFF&}
+Dialogue: 0,0:08:53.73,0:08:53.95,Cap,,0,0,0,,{\c&H0030C2F2&}At{\c&H00FFFFFF&} seven in the morning
+Dialogue: 0,0:08:53.95,0:08:54.27,Cap,,0,0,0,,At {\c&H0030C2F2&}seven{\c&H00FFFFFF&} in the morning
+Dialogue: 0,0:08:54.27,0:08:54.45,Cap,,0,0,0,,At seven {\c&H0030C2F2&}in{\c&H00FFFFFF&} the morning
+Dialogue: 0,0:08:54.45,0:08:54.59,Cap,,0,0,0,,At seven in {\c&H0030C2F2&}the{\c&H00FFFFFF&} morning
+Dialogue: 0,0:08:54.59,0:08:54.89,Cap,,0,0,0,,At seven in the {\c&H0030C2F2&}morning{\c&H00FFFFFF&}
+Dialogue: 0,0:08:54.89,0:08:55.39,Cap,,0,0,0,,{\c&H0030C2F2&}on{\c&H00FFFFFF&} 27 July,
+Dialogue: 0,0:08:55.39,0:08:56.27,Cap,,0,0,0,,on {\c&H0030C2F2&}27{\c&H00FFFFFF&} July,
+Dialogue: 0,0:08:56.27,0:08:57.04,Cap,,0,0,0,,on 27 {\c&H0030C2F2&}July,{\c&H00FFFFFF&}
+Dialogue: 0,0:08:57.19,0:08:57.41,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} base was declared clear.
+Dialogue: 0,0:08:57.41,0:08:57.69,Cap,,0,0,0,,the {\c&H0030C2F2&}base{\c&H00FFFFFF&} was declared clear.
+Dialogue: 0,0:08:57.69,0:08:57.97,Cap,,0,0,0,,the base {\c&H0030C2F2&}was{\c&H00FFFFFF&} declared clear.
+Dialogue: 0,0:08:57.97,0:08:58.47,Cap,,0,0,0,,the base was {\c&H0030C2F2&}declared{\c&H00FFFFFF&} clear.
+Dialogue: 0,0:08:58.47,0:08:59.26,Cap,,0,0,0,,the base was declared {\c&H0030C2F2&}clear.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:00.98,0:09:01.34,Cap,,0,0,0,,{\c&H0030C2F2&}In{\c&H00FFFFFF&} the daylight sweep,
+Dialogue: 0,0:09:01.34,0:09:01.54,Cap,,0,0,0,,In {\c&H0030C2F2&}the{\c&H00FFFFFF&} daylight sweep,
+Dialogue: 0,0:09:01.54,0:09:01.84,Cap,,0,0,0,,In the {\c&H0030C2F2&}daylight{\c&H00FFFFFF&} sweep,
+Dialogue: 0,0:09:01.84,0:09:02.63,Cap,,0,0,0,,In the daylight {\c&H0030C2F2&}sweep,{\c&H00FFFFFF&}
+Dialogue: 0,0:09:02.78,0:09:02.88,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} searchers reached
+Dialogue: 0,0:09:02.88,0:09:03.32,Cap,,0,0,0,,the {\c&H0030C2F2&}searchers{\c&H00FFFFFF&} reached
+Dialogue: 0,0:09:03.32,0:09:03.72,Cap,,0,0,0,,the searchers {\c&H0030C2F2&}reached{\c&H00FFFFFF&}
+Dialogue: 0,0:09:03.72,0:09:03.98,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} base's northernmost corner.
+Dialogue: 0,0:09:03.98,0:09:04.56,Cap,,0,0,0,,the {\c&H0030C2F2&}base's{\c&H00FFFFFF&} northernmost corner.
+Dialogue: 0,0:09:04.56,0:09:05.16,Cap,,0,0,0,,the base's {\c&H0030C2F2&}northernmost{\c&H00FFFFFF&} corner.
+Dialogue: 0,0:09:05.16,0:09:06.01,Cap,,0,0,0,,the base's northernmost {\c&H0030C2F2&}corner.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:06.80,0:09:07.08,Cap,,0,0,0,,{\c&H0030C2F2&}There{\c&H00FFFFFF&} they found
+Dialogue: 0,0:09:07.08,0:09:07.32,Cap,,0,0,0,,There {\c&H0030C2F2&}they{\c&H00FFFFFF&} found
+Dialogue: 0,0:09:07.32,0:09:07.60,Cap,,0,0,0,,There they {\c&H0030C2F2&}found{\c&H00FFFFFF&}
+Dialogue: 0,0:09:07.60,0:09:07.84,Cap,,0,0,0,,{\c&H0030C2F2&}one{\c&H00FFFFFF&} of the Thai Security Guards.
+Dialogue: 0,0:09:07.84,0:09:08.02,Cap,,0,0,0,,one {\c&H0030C2F2&}of{\c&H00FFFFFF&} the Thai Security Guards.
+Dialogue: 0,0:09:08.02,0:09:08.18,Cap,,0,0,0,,one of {\c&H0030C2F2&}the{\c&H00FFFFFF&} Thai Security Guards.
+Dialogue: 0,0:09:08.18,0:09:08.38,Cap,,0,0,0,,one of the {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} Security Guards.
+Dialogue: 0,0:09:08.38,0:09:08.96,Cap,,0,0,0,,one of the Thai {\c&H0030C2F2&}Security{\c&H00FFFFFF&} Guards.
+Dialogue: 0,0:09:08.96,0:09:09.85,Cap,,0,0,0,,one of the Thai Security {\c&H0030C2F2&}Guards.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:10.46,0:09:10.74,Cap,,0,0,0,,{\c&H0030C2F2&}He{\c&H00FFFFFF&} had been killed by rifle
+Dialogue: 0,0:09:10.74,0:09:10.88,Cap,,0,0,0,,He {\c&H0030C2F2&}had{\c&H00FFFFFF&} been killed by rifle
+Dialogue: 0,0:09:10.88,0:09:11.04,Cap,,0,0,0,,He had {\c&H0030C2F2&}been{\c&H00FFFFFF&} killed by rifle
+Dialogue: 0,0:09:11.04,0:09:11.38,Cap,,0,0,0,,He had been {\c&H0030C2F2&}killed{\c&H00FFFFFF&} by rifle
+Dialogue: 0,0:09:11.38,0:09:11.68,Cap,,0,0,0,,He had been killed {\c&H0030C2F2&}by{\c&H00FFFFFF&} rifle
+Dialogue: 0,0:09:11.68,0:09:12.02,Cap,,0,0,0,,He had been killed by {\c&H0030C2F2&}rifle{\c&H00FFFFFF&}
+Dialogue: 0,0:09:12.02,0:09:12.40,Cap,,0,0,0,,{\c&H0030C2F2&}fire{\c&H00FFFFFF&} at the very start.
+Dialogue: 0,0:09:12.40,0:09:12.64,Cap,,0,0,0,,fire {\c&H0030C2F2&}at{\c&H00FFFFFF&} the very start.
+Dialogue: 0,0:09:12.64,0:09:12.78,Cap,,0,0,0,,fire at {\c&H0030C2F2&}the{\c&H00FFFFFF&} very start.
+Dialogue: 0,0:09:12.78,0:09:13.00,Cap,,0,0,0,,fire at the {\c&H0030C2F2&}very{\c&H00FFFFFF&} start.
+Dialogue: 0,0:09:13.00,0:09:13.87,Cap,,0,0,0,,fire at the very {\c&H0030C2F2&}start.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:14.48,0:09:14.66,Cap,,0,0,0,,{\c&H0030C2F2&}His{\c&H00FFFFFF&} radio was switched on,
+Dialogue: 0,0:09:14.66,0:09:15.06,Cap,,0,0,0,,His {\c&H0030C2F2&}radio{\c&H00FFFFFF&} was switched on,
+Dialogue: 0,0:09:15.06,0:09:15.32,Cap,,0,0,0,,His radio {\c&H0030C2F2&}was{\c&H00FFFFFF&} switched on,
+Dialogue: 0,0:09:15.32,0:09:15.64,Cap,,0,0,0,,His radio was {\c&H0030C2F2&}switched{\c&H00FFFFFF&} on,
+Dialogue: 0,0:09:15.64,0:09:16.10,Cap,,0,0,0,,His radio was switched {\c&H0030C2F2&}on,{\c&H00FFFFFF&}
+Dialogue: 0,0:09:16.10,0:09:16.48,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} set to transmit.
+Dialogue: 0,0:09:16.48,0:09:16.70,Cap,,0,0,0,,and {\c&H0030C2F2&}set{\c&H00FFFFFF&} to transmit.
+Dialogue: 0,0:09:16.70,0:09:16.98,Cap,,0,0,0,,and set {\c&H0030C2F2&}to{\c&H00FFFFFF&} transmit.
+Dialogue: 0,0:09:16.98,0:09:17.83,Cap,,0,0,0,,and set to {\c&H0030C2F2&}transmit.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:18.50,0:09:18.76,Cap,,0,0,0,,{\c&H0030C2F2&}His{\c&H00FFFFFF&} carbine was loaded and cocked.
+Dialogue: 0,0:09:18.76,0:09:19.28,Cap,,0,0,0,,His {\c&H0030C2F2&}carbine{\c&H00FFFFFF&} was loaded and cocked.
+Dialogue: 0,0:09:19.28,0:09:19.50,Cap,,0,0,0,,His carbine {\c&H0030C2F2&}was{\c&H00FFFFFF&} loaded and cocked.
+Dialogue: 0,0:09:19.50,0:09:19.90,Cap,,0,0,0,,His carbine was {\c&H0030C2F2&}loaded{\c&H00FFFFFF&} and cocked.
+Dialogue: 0,0:09:19.90,0:09:20.30,Cap,,0,0,0,,His carbine was loaded {\c&H0030C2F2&}and{\c&H00FFFFFF&} cocked.
+Dialogue: 0,0:09:20.30,0:09:20.99,Cap,,0,0,0,,His carbine was loaded and {\c&H0030C2F2&}cocked.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:21.56,0:09:21.72,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} report believes he
+Dialogue: 0,0:09:21.72,0:09:22.02,Cap,,0,0,0,,The {\c&H0030C2F2&}report{\c&H00FFFFFF&} believes he
+Dialogue: 0,0:09:22.02,0:09:22.46,Cap,,0,0,0,,The report {\c&H0030C2F2&}believes{\c&H00FFFFFF&} he
+Dialogue: 0,0:09:22.46,0:09:22.70,Cap,,0,0,0,,The report believes {\c&H0030C2F2&}he{\c&H00FFFFFF&}
+Dialogue: 0,0:09:22.70,0:09:22.88,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} trying to sound the alarm
+Dialogue: 0,0:09:22.88,0:09:23.14,Cap,,0,0,0,,was {\c&H0030C2F2&}trying{\c&H00FFFFFF&} to sound the alarm
+Dialogue: 0,0:09:23.14,0:09:23.34,Cap,,0,0,0,,was trying {\c&H0030C2F2&}to{\c&H00FFFFFF&} sound the alarm
+Dialogue: 0,0:09:23.34,0:09:23.60,Cap,,0,0,0,,was trying to {\c&H0030C2F2&}sound{\c&H00FFFFFF&} the alarm
+Dialogue: 0,0:09:23.60,0:09:23.76,Cap,,0,0,0,,was trying to sound {\c&H0030C2F2&}the{\c&H00FFFFFF&} alarm
+Dialogue: 0,0:09:23.76,0:09:24.14,Cap,,0,0,0,,was trying to sound the {\c&H0030C2F2&}alarm{\c&H00FFFFFF&}
+Dialogue: 0,0:09:24.14,0:09:24.34,Cap,,0,0,0,,{\c&H0030C2F2&}when{\c&H00FFFFFF&} he was shot, and that it
+Dialogue: 0,0:09:24.34,0:09:24.46,Cap,,0,0,0,,when {\c&H0030C2F2&}he{\c&H00FFFFFF&} was shot, and that it
+Dialogue: 0,0:09:24.46,0:09:24.64,Cap,,0,0,0,,when he {\c&H0030C2F2&}was{\c&H00FFFFFF&} shot, and that it
+Dialogue: 0,0:09:24.64,0:09:24.98,Cap,,0,0,0,,when he was {\c&H0030C2F2&}shot,{\c&H00FFFFFF&} and that it
+Dialogue: 0,0:09:24.98,0:09:25.40,Cap,,0,0,0,,when he was shot, {\c&H0030C2F2&}and{\c&H00FFFFFF&} that it
+Dialogue: 0,0:09:25.40,0:09:25.52,Cap,,0,0,0,,when he was shot, and {\c&H0030C2F2&}that{\c&H00FFFFFF&} it
+Dialogue: 0,0:09:25.52,0:09:25.66,Cap,,0,0,0,,when he was shot, and that {\c&H0030C2F2&}it{\c&H00FFFFFF&}
+Dialogue: 0,0:09:25.66,0:09:25.90,Cap,,0,0,0,,{\c&H0030C2F2&}set{\c&H00FFFFFF&} the attack off early.
+Dialogue: 0,0:09:25.90,0:09:26.10,Cap,,0,0,0,,set {\c&H0030C2F2&}the{\c&H00FFFFFF&} attack off early.
+Dialogue: 0,0:09:26.10,0:09:26.46,Cap,,0,0,0,,set the {\c&H0030C2F2&}attack{\c&H00FFFFFF&} off early.
+Dialogue: 0,0:09:26.46,0:09:26.80,Cap,,0,0,0,,set the attack {\c&H0030C2F2&}off{\c&H00FFFFFF&} early.
+Dialogue: 0,0:09:26.80,0:09:27.26,Cap,,0,0,0,,set the attack off {\c&H0030C2F2&}early.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:27.26,0:09:28.56,Cap,,0,0,0,,{\c&H0030C2F2&}Afterwards,{\c&H00FFFFFF&} the Air Force's
+Dialogue: 0,0:09:28.56,0:09:28.64,Cap,,0,0,0,,Afterwards, {\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force's
+Dialogue: 0,0:09:28.64,0:09:28.82,Cap,,0,0,0,,Afterwards, the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force's
+Dialogue: 0,0:09:28.82,0:09:29.44,Cap,,0,0,0,,Afterwards, the Air {\c&H0030C2F2&}Force's{\c&H00FFFFFF&}
+Dialogue: 0,0:09:29.44,0:09:29.76,Cap,,0,0,0,,{\c&H0030C2F2&}security{\c&H00FFFFFF&} police chief
+Dialogue: 0,0:09:29.76,0:09:30.22,Cap,,0,0,0,,security {\c&H0030C2F2&}police{\c&H00FFFFFF&} chief
+Dialogue: 0,0:09:30.22,0:09:30.56,Cap,,0,0,0,,security police {\c&H0030C2F2&}chief{\c&H00FFFFFF&}
+Dialogue: 0,0:09:30.56,0:09:30.78,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} asked whether the Thai
+Dialogue: 0,0:09:30.78,0:09:31.18,Cap,,0,0,0,,was {\c&H0030C2F2&}asked{\c&H00FFFFFF&} whether the Thai
+Dialogue: 0,0:09:31.18,0:09:31.48,Cap,,0,0,0,,was asked {\c&H0030C2F2&}whether{\c&H00FFFFFF&} the Thai
+Dialogue: 0,0:09:31.48,0:09:31.78,Cap,,0,0,0,,was asked whether {\c&H0030C2F2&}the{\c&H00FFFFFF&} Thai
+Dialogue: 0,0:09:31.78,0:09:31.98,Cap,,0,0,0,,was asked whether the {\c&H0030C2F2&}Thai{\c&H00FFFFFF&}
+Dialogue: 0,0:09:31.98,0:09:32.42,Cap,,0,0,0,,{\c&H0030C2F2&}guards{\c&H00FFFFFF&} could be trusted.
+Dialogue: 0,0:09:32.42,0:09:32.64,Cap,,0,0,0,,guards {\c&H0030C2F2&}could{\c&H00FFFFFF&} be trusted.
+Dialogue: 0,0:09:32.64,0:09:32.82,Cap,,0,0,0,,guards could {\c&H0030C2F2&}be{\c&H00FFFFFF&} trusted.
+Dialogue: 0,0:09:32.82,0:09:33.61,Cap,,0,0,0,,guards could be {\c&H0030C2F2&}trusted.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:34.18,0:09:34.30,Cap,,0,0,0,,{\c&H0030C2F2&}He{\c&H00FFFFFF&} said there was "no reason
+Dialogue: 0,0:09:34.30,0:09:34.56,Cap,,0,0,0,,He {\c&H0030C2F2&}said{\c&H00FFFFFF&} there was "no reason
+Dialogue: 0,0:09:34.56,0:09:34.74,Cap,,0,0,0,,He said {\c&H0030C2F2&}there{\c&H00FFFFFF&} was "no reason
+Dialogue: 0,0:09:34.74,0:09:34.96,Cap,,0,0,0,,He said there {\c&H0030C2F2&}was{\c&H00FFFFFF&} "no reason
+Dialogue: 0,0:09:34.96,0:09:35.28,Cap,,0,0,0,,He said there was {\c&H0030C2F2&}"no{\c&H00FFFFFF&} reason
+Dialogue: 0,0:09:35.28,0:09:35.66,Cap,,0,0,0,,He said there was "no {\c&H0030C2F2&}reason{\c&H00FFFFFF&}
+Dialogue: 0,0:09:35.66,0:09:35.94,Cap,,0,0,0,,{\c&H0030C2F2&}to{\c&H00FFFFFF&} question the loyalty
+Dialogue: 0,0:09:35.94,0:09:36.28,Cap,,0,0,0,,to {\c&H0030C2F2&}question{\c&H00FFFFFF&} the loyalty
+Dialogue: 0,0:09:36.28,0:09:36.54,Cap,,0,0,0,,to question {\c&H0030C2F2&}the{\c&H00FFFFFF&} loyalty
+Dialogue: 0,0:09:36.54,0:09:36.90,Cap,,0,0,0,,to question the {\c&H0030C2F2&}loyalty{\c&H00FFFFFF&}
+Dialogue: 0,0:09:36.90,0:09:37.14,Cap,,0,0,0,,{\c&H0030C2F2&}of{\c&H00FFFFFF&} the Thai guards,"
+Dialogue: 0,0:09:37.14,0:09:37.28,Cap,,0,0,0,,of {\c&H0030C2F2&}the{\c&H00FFFFFF&} Thai guards,"
+Dialogue: 0,0:09:37.28,0:09:37.56,Cap,,0,0,0,,of the {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} guards,"
+Dialogue: 0,0:09:37.56,0:09:38.02,Cap,,0,0,0,,of the Thai {\c&H0030C2F2&}guards,"{\c&H00FFFFFF&}
+Dialogue: 0,0:09:38.02,0:09:38.48,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} that their performance
+Dialogue: 0,0:09:38.48,0:09:38.64,Cap,,0,0,0,,and {\c&H0030C2F2&}that{\c&H00FFFFFF&} their performance
+Dialogue: 0,0:09:38.64,0:09:38.82,Cap,,0,0,0,,and that {\c&H0030C2F2&}their{\c&H00FFFFFF&} performance
+Dialogue: 0,0:09:38.82,0:09:39.32,Cap,,0,0,0,,and that their {\c&H0030C2F2&}performance{\c&H00FFFFFF&}
+Dialogue: 0,0:09:39.32,0:09:39.62,Cap,,0,0,0,,{\c&H0030C2F2&}that{\c&H00FFFFFF&} night was "outstanding."
+Dialogue: 0,0:09:39.62,0:09:39.88,Cap,,0,0,0,,that {\c&H0030C2F2&}night{\c&H00FFFFFF&} was "outstanding."
+Dialogue: 0,0:09:39.88,0:09:40.16,Cap,,0,0,0,,that night {\c&H0030C2F2&}was{\c&H00FFFFFF&} "outstanding."
+Dialogue: 0,0:09:40.16,0:09:41.11,Cap,,0,0,0,,that night was {\c&H0030C2F2&}"outstanding."{\c&H00FFFFFF&}
+Dialogue: 0,0:09:42.63,0:09:43.09,Cap,,0,0,0,,{\c&H0030C2F2&}By{\c&H00FFFFFF&} the report's count,
+Dialogue: 0,0:09:43.09,0:09:43.29,Cap,,0,0,0,,By {\c&H0030C2F2&}the{\c&H00FFFFFF&} report's count,
+Dialogue: 0,0:09:43.29,0:09:43.93,Cap,,0,0,0,,By the {\c&H0030C2F2&}report's{\c&H00FFFFFF&} count,
+Dialogue: 0,0:09:43.93,0:09:44.48,Cap,,0,0,0,,By the report's {\c&H0030C2F2&}count,{\c&H00FFFFFF&}
+Dialogue: 0,0:09:44.63,0:09:44.75,Cap,,0,0,0,,{\c&H0030C2F2&}two{\c&H00FFFFFF&} of the defenders died:
+Dialogue: 0,0:09:44.75,0:09:44.93,Cap,,0,0,0,,two {\c&H0030C2F2&}of{\c&H00FFFFFF&} the defenders died:
+Dialogue: 0,0:09:44.93,0:09:45.07,Cap,,0,0,0,,two of {\c&H0030C2F2&}the{\c&H00FFFFFF&} defenders died:
+Dialogue: 0,0:09:45.07,0:09:45.47,Cap,,0,0,0,,two of the {\c&H0030C2F2&}defenders{\c&H00FFFFFF&} died:
+Dialogue: 0,0:09:45.47,0:09:46.36,Cap,,0,0,0,,two of the defenders {\c&H0030C2F2&}died:{\c&H00FFFFFF&}
+Dialogue: 0,0:09:46.41,0:09:46.71,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} Thai guard,
+Dialogue: 0,0:09:46.71,0:09:46.93,Cap,,0,0,0,,the {\c&H0030C2F2&}Thai{\c&H00FFFFFF&} guard,
+Dialogue: 0,0:09:46.93,0:09:47.35,Cap,,0,0,0,,the Thai {\c&H0030C2F2&}guard,{\c&H00FFFFFF&}
+Dialogue: 0,0:09:47.35,0:09:47.77,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} one American airman.
+Dialogue: 0,0:09:47.77,0:09:47.99,Cap,,0,0,0,,and {\c&H0030C2F2&}one{\c&H00FFFFFF&} American airman.
+Dialogue: 0,0:09:47.99,0:09:48.49,Cap,,0,0,0,,and one {\c&H0030C2F2&}American{\c&H00FFFFFF&} airman.
+Dialogue: 0,0:09:48.49,0:09:49.26,Cap,,0,0,0,,and one American {\c&H0030C2F2&}airman.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:49.47,0:09:49.67,Cap,,0,0,0,,{\c&H0030C2F2&}Five{\c&H00FFFFFF&} Americans were wounded.
+Dialogue: 0,0:09:49.67,0:09:50.23,Cap,,0,0,0,,Five {\c&H0030C2F2&}Americans{\c&H00FFFFFF&} were wounded.
+Dialogue: 0,0:09:50.23,0:09:50.53,Cap,,0,0,0,,Five Americans {\c&H0030C2F2&}were{\c&H00FFFFFF&} wounded.
+Dialogue: 0,0:09:50.53,0:09:51.30,Cap,,0,0,0,,Five Americans were {\c&H0030C2F2&}wounded.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:51.51,0:09:51.65,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} C-141 was heavily damaged,
+Dialogue: 0,0:09:51.65,0:09:52.31,Cap,,0,0,0,,The {\c&H0030C2F2&}C-141{\c&H00FFFFFF&} was heavily damaged,
+Dialogue: 0,0:09:52.31,0:09:52.95,Cap,,0,0,0,,The C-141 {\c&H0030C2F2&}was{\c&H00FFFFFF&} heavily damaged,
+Dialogue: 0,0:09:52.95,0:09:53.33,Cap,,0,0,0,,The C-141 was {\c&H0030C2F2&}heavily{\c&H00FFFFFF&} damaged,
+Dialogue: 0,0:09:53.33,0:09:54.21,Cap,,0,0,0,,The C-141 was heavily {\c&H0030C2F2&}damaged,{\c&H00FFFFFF&}
+Dialogue: 0,0:09:54.21,0:09:54.37,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} Phantom moderately,
+Dialogue: 0,0:09:54.37,0:09:54.67,Cap,,0,0,0,,the {\c&H0030C2F2&}Phantom{\c&H00FFFFFF&} moderately,
+Dialogue: 0,0:09:54.67,0:09:55.66,Cap,,0,0,0,,the Phantom {\c&H0030C2F2&}moderately,{\c&H00FFFFFF&}
+Dialogue: 0,0:09:55.81,0:09:55.89,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} helicopter lightly.
+Dialogue: 0,0:09:55.89,0:09:56.43,Cap,,0,0,0,,the {\c&H0030C2F2&}helicopter{\c&H00FFFFFF&} lightly.
+Dialogue: 0,0:09:56.43,0:09:57.26,Cap,,0,0,0,,the helicopter {\c&H0030C2F2&}lightly.{\c&H00FFFFFF&}
+Dialogue: 0,0:09:57.43,0:09:57.63,Cap,,0,0,0,,{\c&H0030C2F2&}Two{\c&H00FFFFFF&} attackers were known
+Dialogue: 0,0:09:57.63,0:09:58.15,Cap,,0,0,0,,Two {\c&H0030C2F2&}attackers{\c&H00FFFFFF&} were known
+Dialogue: 0,0:09:58.15,0:09:58.47,Cap,,0,0,0,,Two attackers {\c&H0030C2F2&}were{\c&H00FFFFFF&} known
+Dialogue: 0,0:09:58.47,0:09:58.77,Cap,,0,0,0,,Two attackers were {\c&H0030C2F2&}known{\c&H00FFFFFF&}
+Dialogue: 0,0:09:58.77,0:09:58.99,Cap,,0,0,0,,{\c&H0030C2F2&}to{\c&H00FFFFFF&} have been killed.
+Dialogue: 0,0:09:58.99,0:09:59.13,Cap,,0,0,0,,to {\c&H0030C2F2&}have{\c&H00FFFFFF&} been killed.
+Dialogue: 0,0:09:59.13,0:09:59.31,Cap,,0,0,0,,to have {\c&H0030C2F2&}been{\c&H00FFFFFF&} killed.
+Dialogue: 0,0:09:59.31,0:10:00.08,Cap,,0,0,0,,to have been {\c&H0030C2F2&}killed.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:00.09,0:10:00.13,Cap,,0,0,0,,{\c&H0030C2F2&}They{\c&H00FFFFFF&} left behind two rifles,
+Dialogue: 0,0:10:00.13,0:10:00.37,Cap,,0,0,0,,They {\c&H0030C2F2&}left{\c&H00FFFFFF&} behind two rifles,
+Dialogue: 0,0:10:00.37,0:10:00.83,Cap,,0,0,0,,They left {\c&H0030C2F2&}behind{\c&H00FFFFFF&} two rifles,
+Dialogue: 0,0:10:00.83,0:10:01.21,Cap,,0,0,0,,They left behind {\c&H0030C2F2&}two{\c&H00FFFFFF&} rifles,
+Dialogue: 0,0:10:01.21,0:10:02.12,Cap,,0,0,0,,They left behind two {\c&H0030C2F2&}rifles,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:02.25,0:10:02.47,Cap,,0,0,0,,{\c&H0030C2F2&}nine{\c&H00FFFFFF&} magazines,
+Dialogue: 0,0:10:02.47,0:10:03.50,Cap,,0,0,0,,nine {\c&H0030C2F2&}magazines,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:03.71,0:10:03.89,Cap,,0,0,0,,{\c&H0030C2F2&}six{\c&H00FFFFFF&} satchel charges,
+Dialogue: 0,0:10:03.89,0:10:04.35,Cap,,0,0,0,,six {\c&H0030C2F2&}satchel{\c&H00FFFFFF&} charges,
+Dialogue: 0,0:10:04.35,0:10:04.85,Cap,,0,0,0,,six satchel {\c&H0030C2F2&}charges,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:04.85,0:10:05.53,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} three Soviet-made grenades.
+Dialogue: 0,0:10:05.53,0:10:05.87,Cap,,0,0,0,,and {\c&H0030C2F2&}three{\c&H00FFFFFF&} Soviet-made grenades.
+Dialogue: 0,0:10:05.87,0:10:06.73,Cap,,0,0,0,,and three {\c&H0030C2F2&}Soviet-made{\c&H00FFFFFF&} grenades.
+Dialogue: 0,0:10:06.73,0:10:07.35,Cap,,0,0,0,,and three Soviet-made {\c&H0030C2F2&}grenades.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:07.35,0:10:07.89,Cap,,0,0,0,,{\c&H0030C2F2&}Who{\c&H00FFFFFF&} they were, and what
+Dialogue: 0,0:10:07.89,0:10:08.13,Cap,,0,0,0,,Who {\c&H0030C2F2&}they{\c&H00FFFFFF&} were, and what
+Dialogue: 0,0:10:08.13,0:10:08.59,Cap,,0,0,0,,Who they {\c&H0030C2F2&}were,{\c&H00FFFFFF&} and what
+Dialogue: 0,0:10:08.59,0:10:09.11,Cap,,0,0,0,,Who they were, {\c&H0030C2F2&}and{\c&H00FFFFFF&} what
+Dialogue: 0,0:10:09.11,0:10:09.29,Cap,,0,0,0,,Who they were, and {\c&H0030C2F2&}what{\c&H00FFFFFF&}
+Dialogue: 0,0:10:09.29,0:10:09.85,Cap,,0,0,0,,{\c&H0030C2F2&}exactly{\c&H00FFFFFF&} they had come for,
+Dialogue: 0,0:10:09.85,0:10:10.13,Cap,,0,0,0,,exactly {\c&H0030C2F2&}they{\c&H00FFFFFF&} had come for,
+Dialogue: 0,0:10:10.13,0:10:10.27,Cap,,0,0,0,,exactly they {\c&H0030C2F2&}had{\c&H00FFFFFF&} come for,
+Dialogue: 0,0:10:10.27,0:10:10.51,Cap,,0,0,0,,exactly they had {\c&H0030C2F2&}come{\c&H00FFFFFF&} for,
+Dialogue: 0,0:10:10.51,0:10:11.29,Cap,,0,0,0,,exactly they had come {\c&H0030C2F2&}for,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:11.29,0:10:11.43,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} investigators never agreed.
+Dialogue: 0,0:10:11.43,0:10:12.15,Cap,,0,0,0,,the {\c&H0030C2F2&}investigators{\c&H00FFFFFF&} never agreed.
+Dialogue: 0,0:10:12.15,0:10:12.61,Cap,,0,0,0,,the investigators {\c&H0030C2F2&}never{\c&H00FFFFFF&} agreed.
+Dialogue: 0,0:10:12.61,0:10:13.38,Cap,,0,0,0,,the investigators never {\c&H0030C2F2&}agreed.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:14.86,0:10:15.52,Cap,,0,0,0,,{\c&H0030C2F2&}Udorn{\c&H00FFFFFF&} was the first.
+Dialogue: 0,0:10:15.52,0:10:15.76,Cap,,0,0,0,,Udorn {\c&H0030C2F2&}was{\c&H00FFFFFF&} the first.
+Dialogue: 0,0:10:15.76,0:10:15.94,Cap,,0,0,0,,Udorn was {\c&H0030C2F2&}the{\c&H00FFFFFF&} first.
+Dialogue: 0,0:10:15.94,0:10:16.71,Cap,,0,0,0,,Udorn was the {\c&H0030C2F2&}first.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:16.88,0:10:17.02,Cap,,0,0,0,,{\c&H0030C2F2&}Through{\c&H00FFFFFF&} June 1972,
+Dialogue: 0,0:10:17.02,0:10:17.38,Cap,,0,0,0,,Through {\c&H0030C2F2&}June{\c&H00FFFFFF&} 1972,
+Dialogue: 0,0:10:17.38,0:10:18.70,Cap,,0,0,0,,Through June {\c&H0030C2F2&}1972,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:18.70,0:10:18.80,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force counted five
+Dialogue: 0,0:10:18.80,0:10:19.00,Cap,,0,0,0,,the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force counted five
+Dialogue: 0,0:10:19.00,0:10:19.28,Cap,,0,0,0,,the Air {\c&H0030C2F2&}Force{\c&H00FFFFFF&} counted five
+Dialogue: 0,0:10:19.28,0:10:19.68,Cap,,0,0,0,,the Air Force {\c&H0030C2F2&}counted{\c&H00FFFFFF&} five
+Dialogue: 0,0:10:19.68,0:10:20.08,Cap,,0,0,0,,the Air Force counted {\c&H0030C2F2&}five{\c&H00FFFFFF&}
+Dialogue: 0,0:10:20.08,0:10:20.58,Cap,,0,0,0,,{\c&H0030C2F2&}attacks{\c&H00FFFFFF&} on its people and aircraft
+Dialogue: 0,0:10:20.58,0:10:20.78,Cap,,0,0,0,,attacks {\c&H0030C2F2&}on{\c&H00FFFFFF&} its people and aircraft
+Dialogue: 0,0:10:20.78,0:10:20.94,Cap,,0,0,0,,attacks on {\c&H0030C2F2&}its{\c&H00FFFFFF&} people and aircraft
+Dialogue: 0,0:10:20.94,0:10:21.26,Cap,,0,0,0,,attacks on its {\c&H0030C2F2&}people{\c&H00FFFFFF&} and aircraft
+Dialogue: 0,0:10:21.26,0:10:21.48,Cap,,0,0,0,,attacks on its people {\c&H0030C2F2&}and{\c&H00FFFFFF&} aircraft
+Dialogue: 0,0:10:21.48,0:10:21.90,Cap,,0,0,0,,attacks on its people and {\c&H0030C2F2&}aircraft{\c&H00FFFFFF&}
+Dialogue: 0,0:10:21.90,0:10:22.20,Cap,,0,0,0,,{\c&H0030C2F2&}at{\c&H00FFFFFF&} three bases in Thailand:
+Dialogue: 0,0:10:22.20,0:10:22.46,Cap,,0,0,0,,at {\c&H0030C2F2&}three{\c&H00FFFFFF&} bases in Thailand:
+Dialogue: 0,0:10:22.46,0:10:22.84,Cap,,0,0,0,,at three {\c&H0030C2F2&}bases{\c&H00FFFFFF&} in Thailand:
+Dialogue: 0,0:10:22.84,0:10:23.18,Cap,,0,0,0,,at three bases {\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand:
+Dialogue: 0,0:10:23.18,0:10:23.97,Cap,,0,0,0,,at three bases in {\c&H0030C2F2&}Thailand:{\c&H00FFFFFF&}
+Dialogue: 0,0:10:24.26,0:10:25.14,Cap,,0,0,0,,{\c&H0030C2F2&}Udorn,{\c&H00FFFFFF&} then Ubon in July 1969,
+Dialogue: 0,0:10:25.14,0:10:25.24,Cap,,0,0,0,,Udorn, {\c&H0030C2F2&}then{\c&H00FFFFFF&} Ubon in July 1969,
+Dialogue: 0,0:10:25.24,0:10:25.72,Cap,,0,0,0,,Udorn, then {\c&H0030C2F2&}Ubon{\c&H00FFFFFF&} in July 1969,
+Dialogue: 0,0:10:25.72,0:10:26.38,Cap,,0,0,0,,Udorn, then Ubon {\c&H0030C2F2&}in{\c&H00FFFFFF&} July 1969,
+Dialogue: 0,0:10:26.38,0:10:26.76,Cap,,0,0,0,,Udorn, then Ubon in {\c&H0030C2F2&}July{\c&H00FFFFFF&} 1969,
+Dialogue: 0,0:10:26.76,0:10:28.17,Cap,,0,0,0,,Udorn, then Ubon in July {\c&H0030C2F2&}1969,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:28.32,0:10:28.80,Cap,,0,0,0,,{\c&H0030C2F2&}Ubon{\c&H00FFFFFF&} again in January 1970,
+Dialogue: 0,0:10:28.80,0:10:29.14,Cap,,0,0,0,,Ubon {\c&H0030C2F2&}again{\c&H00FFFFFF&} in January 1970,
+Dialogue: 0,0:10:29.14,0:10:29.38,Cap,,0,0,0,,Ubon again {\c&H0030C2F2&}in{\c&H00FFFFFF&} January 1970,
+Dialogue: 0,0:10:29.38,0:10:29.82,Cap,,0,0,0,,Ubon again in {\c&H0030C2F2&}January{\c&H00FFFFFF&} 1970,
+Dialogue: 0,0:10:29.82,0:10:31.13,Cap,,0,0,0,,Ubon again in January {\c&H0030C2F2&}1970,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:31.32,0:10:31.76,Cap,,0,0,0,,{\c&H0030C2F2&}U-Tapao{\c&H00FFFFFF&} in January 1972, and Ubon
+Dialogue: 0,0:10:31.76,0:10:32.00,Cap,,0,0,0,,U-Tapao {\c&H0030C2F2&}in{\c&H00FFFFFF&} January 1972, and Ubon
+Dialogue: 0,0:10:32.00,0:10:32.54,Cap,,0,0,0,,U-Tapao in {\c&H0030C2F2&}January{\c&H00FFFFFF&} 1972, and Ubon
+Dialogue: 0,0:10:32.54,0:10:33.56,Cap,,0,0,0,,U-Tapao in January {\c&H0030C2F2&}1972,{\c&H00FFFFFF&} and Ubon
+Dialogue: 0,0:10:33.56,0:10:34.30,Cap,,0,0,0,,U-Tapao in January 1972, {\c&H0030C2F2&}and{\c&H00FFFFFF&} Ubon
+Dialogue: 0,0:10:34.30,0:10:34.66,Cap,,0,0,0,,U-Tapao in January 1972, and {\c&H0030C2F2&}Ubon{\c&H00FFFFFF&}
+Dialogue: 0,0:10:34.66,0:10:34.88,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} third time in June 1972.
+Dialogue: 0,0:10:34.88,0:10:35.08,Cap,,0,0,0,,a {\c&H0030C2F2&}third{\c&H00FFFFFF&} time in June 1972.
+Dialogue: 0,0:10:35.08,0:10:35.44,Cap,,0,0,0,,a third {\c&H0030C2F2&}time{\c&H00FFFFFF&} in June 1972.
+Dialogue: 0,0:10:35.44,0:10:35.68,Cap,,0,0,0,,a third time {\c&H0030C2F2&}in{\c&H00FFFFFF&} June 1972.
+Dialogue: 0,0:10:35.68,0:10:35.94,Cap,,0,0,0,,a third time in {\c&H0030C2F2&}June{\c&H00FFFFFF&} 1972.
+Dialogue: 0,0:10:35.94,0:10:37.00,Cap,,0,0,0,,a third time in June {\c&H0030C2F2&}1972.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:37.00,0:10:38.42,Cap,,0,0,0,,Every {\c&H0030C2F2&}one{\c&H00FFFFFF&} came in the dark.
+Dialogue: 0,0:10:38.42,0:10:39.00,Cap,,0,0,0,,Every one {\c&H0030C2F2&}came{\c&H00FFFFFF&} in the dark.
+Dialogue: 0,0:10:39.00,0:10:39.20,Cap,,0,0,0,,Every one came {\c&H0030C2F2&}in{\c&H00FFFFFF&} the dark.
+Dialogue: 0,0:10:39.20,0:10:39.38,Cap,,0,0,0,,Every one came in {\c&H0030C2F2&}the{\c&H00FFFFFF&} dark.
+Dialogue: 0,0:10:39.38,0:10:40.01,Cap,,0,0,0,,Every one came in the {\c&H0030C2F2&}dark.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:40.06,0:10:40.12,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} report's list of what
+Dialogue: 0,0:10:40.12,0:10:40.70,Cap,,0,0,0,,The {\c&H0030C2F2&}report's{\c&H00FFFFFF&} list of what
+Dialogue: 0,0:10:40.70,0:10:40.88,Cap,,0,0,0,,The report's {\c&H0030C2F2&}list{\c&H00FFFFFF&} of what
+Dialogue: 0,0:10:40.88,0:10:41.08,Cap,,0,0,0,,The report's list {\c&H0030C2F2&}of{\c&H00FFFFFF&} what
+Dialogue: 0,0:10:41.08,0:10:41.24,Cap,,0,0,0,,The report's list of {\c&H0030C2F2&}what{\c&H00FFFFFF&}
+Dialogue: 0,0:10:41.24,0:10:41.46,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} needed reads like
+Dialogue: 0,0:10:41.46,0:10:41.80,Cap,,0,0,0,,was {\c&H0030C2F2&}needed{\c&H00FFFFFF&} reads like
+Dialogue: 0,0:10:41.80,0:10:42.18,Cap,,0,0,0,,was needed {\c&H0030C2F2&}reads{\c&H00FFFFFF&} like
+Dialogue: 0,0:10:42.18,0:10:42.46,Cap,,0,0,0,,was needed reads {\c&H0030C2F2&}like{\c&H00FFFFFF&}
+Dialogue: 0,0:10:42.46,0:10:42.64,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} description of that dark
+Dialogue: 0,0:10:42.64,0:10:43.12,Cap,,0,0,0,,a {\c&H0030C2F2&}description{\c&H00FFFFFF&} of that dark
+Dialogue: 0,0:10:43.12,0:10:43.40,Cap,,0,0,0,,a description {\c&H0030C2F2&}of{\c&H00FFFFFF&} that dark
+Dialogue: 0,0:10:43.40,0:10:43.60,Cap,,0,0,0,,a description of {\c&H0030C2F2&}that{\c&H00FFFFFF&} dark
+Dialogue: 0,0:10:43.60,0:10:43.94,Cap,,0,0,0,,a description of that {\c&H0030C2F2&}dark{\c&H00FFFFFF&}
+Dialogue: 0,0:10:43.94,0:10:44.78,Cap,,0,0,0,,{\c&H0030C2F2&}corner:{\c&H00FFFFFF&} fencing,
+Dialogue: 0,0:10:44.78,0:10:45.53,Cap,,0,0,0,,corner: {\c&H0030C2F2&}fencing,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:45.64,0:10:46.25,Cap,,0,0,0,,{\c&H0030C2F2&}lighting,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:46.52,0:10:46.66,Cap,,0,0,0,,{\c&H0030C2F2&}trip{\c&H00FFFFFF&} flares,
+Dialogue: 0,0:10:46.66,0:10:47.49,Cap,,0,0,0,,trip {\c&H0030C2F2&}flares,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:47.62,0:10:47.78,Cap,,0,0,0,,{\c&H0030C2F2&}more{\c&H00FFFFFF&} security police,
+Dialogue: 0,0:10:47.78,0:10:48.30,Cap,,0,0,0,,more {\c&H0030C2F2&}security{\c&H00FFFFFF&} police,
+Dialogue: 0,0:10:48.30,0:10:49.17,Cap,,0,0,0,,more security {\c&H0030C2F2&}police,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:49.44,0:10:49.78,Cap,,0,0,0,,{\c&H0030C2F2&}sentry{\c&H00FFFFFF&} dogs and their handlers,
+Dialogue: 0,0:10:49.78,0:10:50.14,Cap,,0,0,0,,sentry {\c&H0030C2F2&}dogs{\c&H00FFFFFF&} and their handlers,
+Dialogue: 0,0:10:50.14,0:10:50.36,Cap,,0,0,0,,sentry dogs {\c&H0030C2F2&}and{\c&H00FFFFFF&} their handlers,
+Dialogue: 0,0:10:50.36,0:10:50.56,Cap,,0,0,0,,sentry dogs and {\c&H0030C2F2&}their{\c&H00FFFFFF&} handlers,
+Dialogue: 0,0:10:50.56,0:10:51.37,Cap,,0,0,0,,sentry dogs and their {\c&H0030C2F2&}handlers,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:51.62,0:10:52.02,Cap,,0,0,0,,{\c&H0030C2F2&}stronger{\c&H00FFFFFF&} bunkers, roads,
+Dialogue: 0,0:10:52.02,0:10:52.90,Cap,,0,0,0,,stronger {\c&H0030C2F2&}bunkers,{\c&H00FFFFFF&} roads,
+Dialogue: 0,0:10:52.90,0:10:53.67,Cap,,0,0,0,,stronger bunkers, {\c&H0030C2F2&}roads,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:53.82,0:10:54.04,Cap,,0,0,0,,{\c&H0030C2F2&}cleared{\c&H00FFFFFF&} ground,
+Dialogue: 0,0:10:54.04,0:10:54.93,Cap,,0,0,0,,cleared {\c&H0030C2F2&}ground,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:55.08,0:10:55.66,Cap,,0,0,0,,{\c&H0030C2F2&}free-fire{\c&H00FFFFFF&} zones,
+Dialogue: 0,0:10:55.66,0:10:56.51,Cap,,0,0,0,,free-fire {\c&H0030C2F2&}zones,{\c&H00FFFFFF&}
+Dialogue: 0,0:10:56.66,0:10:56.96,Cap,,0,0,0,,{\c&H0030C2F2&}radios{\c&H00FFFFFF&} and vehicles.
+Dialogue: 0,0:10:56.96,0:10:57.36,Cap,,0,0,0,,radios {\c&H0030C2F2&}and{\c&H00FFFFFF&} vehicles.
+Dialogue: 0,0:10:57.36,0:10:58.25,Cap,,0,0,0,,radios and {\c&H0030C2F2&}vehicles.{\c&H00FFFFFF&}
+Dialogue: 0,0:10:58.70,0:10:59.02,Cap,,0,0,0,,{\c&H0030C2F2&}After{\c&H00FFFFFF&} Udorn,
+Dialogue: 0,0:10:59.02,0:10:59.85,Cap,,0,0,0,,After {\c&H0030C2F2&}Udorn,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:00.04,0:11:00.28,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} long-delayed fences
+Dialogue: 0,0:11:00.28,0:11:00.96,Cap,,0,0,0,,the {\c&H0030C2F2&}long-delayed{\c&H00FFFFFF&} fences
+Dialogue: 0,0:11:00.96,0:11:01.46,Cap,,0,0,0,,the long-delayed {\c&H0030C2F2&}fences{\c&H00FFFFFF&}
+Dialogue: 0,0:11:01.46,0:11:01.88,Cap,,0,0,0,,{\c&H0030C2F2&}began{\c&H00FFFFFF&} to go up at many bases.
+Dialogue: 0,0:11:01.88,0:11:02.12,Cap,,0,0,0,,began {\c&H0030C2F2&}to{\c&H00FFFFFF&} go up at many bases.
+Dialogue: 0,0:11:02.12,0:11:02.26,Cap,,0,0,0,,began to {\c&H0030C2F2&}go{\c&H00FFFFFF&} up at many bases.
+Dialogue: 0,0:11:02.26,0:11:02.46,Cap,,0,0,0,,began to go {\c&H0030C2F2&}up{\c&H00FFFFFF&} at many bases.
+Dialogue: 0,0:11:02.46,0:11:02.70,Cap,,0,0,0,,began to go up {\c&H0030C2F2&}at{\c&H00FFFFFF&} many bases.
+Dialogue: 0,0:11:02.70,0:11:02.90,Cap,,0,0,0,,began to go up at {\c&H0030C2F2&}many{\c&H00FFFFFF&} bases.
+Dialogue: 0,0:11:02.90,0:11:03.42,Cap,,0,0,0,,began to go up at many {\c&H0030C2F2&}bases.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:03.42,0:11:04.28,Cap,,0,0,0,,{\c&H0030C2F2&}The{\c&H00FFFFFF&} warnings got better too.
+Dialogue: 0,0:11:04.28,0:11:04.68,Cap,,0,0,0,,The {\c&H0030C2F2&}warnings{\c&H00FFFFFF&} got better too.
+Dialogue: 0,0:11:04.68,0:11:05.04,Cap,,0,0,0,,The warnings {\c&H0030C2F2&}got{\c&H00FFFFFF&} better too.
+Dialogue: 0,0:11:05.04,0:11:05.32,Cap,,0,0,0,,The warnings got {\c&H0030C2F2&}better{\c&H00FFFFFF&} too.
+Dialogue: 0,0:11:05.32,0:11:06.17,Cap,,0,0,0,,The warnings got better {\c&H0030C2F2&}too.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:06.32,0:11:06.50,Cap,,0,0,0,,{\c&H0030C2F2&}At{\c&H00FFFFFF&} Ubon in January 1970,
+Dialogue: 0,0:11:06.50,0:11:06.94,Cap,,0,0,0,,At {\c&H0030C2F2&}Ubon{\c&H00FFFFFF&} in January 1970,
+Dialogue: 0,0:11:06.94,0:11:07.28,Cap,,0,0,0,,At Ubon {\c&H0030C2F2&}in{\c&H00FFFFFF&} January 1970,
+Dialogue: 0,0:11:07.28,0:11:07.86,Cap,,0,0,0,,At Ubon in {\c&H0030C2F2&}January{\c&H00FFFFFF&} 1970,
+Dialogue: 0,0:11:07.86,0:11:09.17,Cap,,0,0,0,,At Ubon in January {\c&H0030C2F2&}1970,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:09.42,0:11:09.48,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} villager told the police
+Dialogue: 0,0:11:09.48,0:11:09.96,Cap,,0,0,0,,a {\c&H0030C2F2&}villager{\c&H00FFFFFF&} told the police
+Dialogue: 0,0:11:09.96,0:11:10.24,Cap,,0,0,0,,a villager {\c&H0030C2F2&}told{\c&H00FFFFFF&} the police
+Dialogue: 0,0:11:10.24,0:11:10.44,Cap,,0,0,0,,a villager told {\c&H0030C2F2&}the{\c&H00FFFFFF&} police
+Dialogue: 0,0:11:10.44,0:11:10.76,Cap,,0,0,0,,a villager told the {\c&H0030C2F2&}police{\c&H00FFFFFF&}
+Dialogue: 0,0:11:10.76,0:11:11.16,Cap,,0,0,0,,{\c&H0030C2F2&}about{\c&H00FFFFFF&} armed strangers,
+Dialogue: 0,0:11:11.16,0:11:11.58,Cap,,0,0,0,,about {\c&H0030C2F2&}armed{\c&H00FFFFFF&} strangers,
+Dialogue: 0,0:11:11.58,0:11:12.18,Cap,,0,0,0,,about armed {\c&H0030C2F2&}strangers,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:12.18,0:11:12.98,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} the base was on alert
+Dialogue: 0,0:11:12.98,0:11:13.12,Cap,,0,0,0,,and {\c&H0030C2F2&}the{\c&H00FFFFFF&} base was on alert
+Dialogue: 0,0:11:13.12,0:11:13.46,Cap,,0,0,0,,and the {\c&H0030C2F2&}base{\c&H00FFFFFF&} was on alert
+Dialogue: 0,0:11:13.46,0:11:13.72,Cap,,0,0,0,,and the base {\c&H0030C2F2&}was{\c&H00FFFFFF&} on alert
+Dialogue: 0,0:11:13.72,0:11:13.90,Cap,,0,0,0,,and the base was {\c&H0030C2F2&}on{\c&H00FFFFFF&} alert
+Dialogue: 0,0:11:13.90,0:11:14.30,Cap,,0,0,0,,and the base was on {\c&H0030C2F2&}alert{\c&H00FFFFFF&}
+Dialogue: 0,0:11:14.30,0:11:14.80,Cap,,0,0,0,,{\c&H0030C2F2&}hours{\c&H00FFFFFF&} before the sappers came.
+Dialogue: 0,0:11:14.80,0:11:15.24,Cap,,0,0,0,,hours {\c&H0030C2F2&}before{\c&H00FFFFFF&} the sappers came.
+Dialogue: 0,0:11:15.24,0:11:15.52,Cap,,0,0,0,,hours before {\c&H0030C2F2&}the{\c&H00FFFFFF&} sappers came.
+Dialogue: 0,0:11:15.52,0:11:15.86,Cap,,0,0,0,,hours before the {\c&H0030C2F2&}sappers{\c&H00FFFFFF&} came.
+Dialogue: 0,0:11:15.86,0:11:16.28,Cap,,0,0,0,,hours before the sappers {\c&H0030C2F2&}came.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:16.28,0:11:16.98,Cap,,0,0,0,,{\c&H0030C2F2&}And{\c&H00FFFFFF&} at Ubon in 1969,
+Dialogue: 0,0:11:16.98,0:11:17.16,Cap,,0,0,0,,And {\c&H0030C2F2&}at{\c&H00FFFFFF&} Ubon in 1969,
+Dialogue: 0,0:11:17.16,0:11:17.72,Cap,,0,0,0,,And at {\c&H0030C2F2&}Ubon{\c&H00FFFFFF&} in 1969,
+Dialogue: 0,0:11:17.72,0:11:17.98,Cap,,0,0,0,,And at Ubon {\c&H0030C2F2&}in{\c&H00FFFFFF&} 1969,
+Dialogue: 0,0:11:17.98,0:11:19.39,Cap,,0,0,0,,And at Ubon in {\c&H0030C2F2&}1969,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:19.74,0:11:19.84,Cap,,0,0,0,,{\c&H0030C2F2&}the{\c&H00FFFFFF&} sappers were detected
+Dialogue: 0,0:11:19.84,0:11:20.26,Cap,,0,0,0,,the {\c&H0030C2F2&}sappers{\c&H00FFFFFF&} were detected
+Dialogue: 0,0:11:20.26,0:11:20.48,Cap,,0,0,0,,the sappers {\c&H0030C2F2&}were{\c&H00FFFFFF&} detected
+Dialogue: 0,0:11:20.48,0:11:21.00,Cap,,0,0,0,,the sappers were {\c&H0030C2F2&}detected{\c&H00FFFFFF&}
+Dialogue: 0,0:11:21.00,0:11:21.30,Cap,,0,0,0,,{\c&H0030C2F2&}by{\c&H00FFFFFF&} a security policeman
+Dialogue: 0,0:11:21.30,0:11:21.50,Cap,,0,0,0,,by {\c&H0030C2F2&}a{\c&H00FFFFFF&} security policeman
+Dialogue: 0,0:11:21.50,0:11:21.96,Cap,,0,0,0,,by a {\c&H0030C2F2&}security{\c&H00FFFFFF&} policeman
+Dialogue: 0,0:11:21.96,0:11:22.50,Cap,,0,0,0,,by a security {\c&H0030C2F2&}policeman{\c&H00FFFFFF&}
+Dialogue: 0,0:11:22.50,0:11:22.78,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} his sentry dog,
+Dialogue: 0,0:11:22.78,0:11:22.96,Cap,,0,0,0,,and {\c&H0030C2F2&}his{\c&H00FFFFFF&} sentry dog,
+Dialogue: 0,0:11:22.96,0:11:23.38,Cap,,0,0,0,,and his {\c&H0030C2F2&}sentry{\c&H00FFFFFF&} dog,
+Dialogue: 0,0:11:23.38,0:11:24.04,Cap,,0,0,0,,and his sentry {\c&H0030C2F2&}dog,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:24.04,0:11:24.34,Cap,,0,0,0,,{\c&H0030C2F2&}as{\c&H00FFFFFF&} the sappers were leaving.
+Dialogue: 0,0:11:24.34,0:11:24.50,Cap,,0,0,0,,as {\c&H0030C2F2&}the{\c&H00FFFFFF&} sappers were leaving.
+Dialogue: 0,0:11:24.50,0:11:24.92,Cap,,0,0,0,,as the {\c&H0030C2F2&}sappers{\c&H00FFFFFF&} were leaving.
+Dialogue: 0,0:11:24.92,0:11:25.16,Cap,,0,0,0,,as the sappers {\c&H0030C2F2&}were{\c&H00FFFFFF&} leaving.
+Dialogue: 0,0:11:25.16,0:11:25.83,Cap,,0,0,0,,as the sappers were {\c&H0030C2F2&}leaving.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:26.12,0:11:26.30,Cap,,0,0,0,,{\c&H0030C2F2&}Both{\c&H00FFFFFF&} the man and the dog
+Dialogue: 0,0:11:26.30,0:11:26.54,Cap,,0,0,0,,Both {\c&H0030C2F2&}the{\c&H00FFFFFF&} man and the dog
+Dialogue: 0,0:11:26.54,0:11:26.90,Cap,,0,0,0,,Both the {\c&H0030C2F2&}man{\c&H00FFFFFF&} and the dog
+Dialogue: 0,0:11:26.90,0:11:27.36,Cap,,0,0,0,,Both the man {\c&H0030C2F2&}and{\c&H00FFFFFF&} the dog
+Dialogue: 0,0:11:27.36,0:11:27.54,Cap,,0,0,0,,Both the man and {\c&H0030C2F2&}the{\c&H00FFFFFF&} dog
+Dialogue: 0,0:11:27.54,0:11:27.86,Cap,,0,0,0,,Both the man and the {\c&H0030C2F2&}dog{\c&H00FFFFFF&}
+Dialogue: 0,0:11:27.86,0:11:28.10,Cap,,0,0,0,,{\c&H0030C2F2&}were{\c&H00FFFFFF&} wounded.
+Dialogue: 0,0:11:28.10,0:11:28.87,Cap,,0,0,0,,were {\c&H0030C2F2&}wounded.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:30.42,0:11:30.80,Cap,,0,0,0,,{\c&H0030C2F2&}So{\c&H00FFFFFF&} that was one night at Udorn,
+Dialogue: 0,0:11:30.80,0:11:30.96,Cap,,0,0,0,,So {\c&H0030C2F2&}that{\c&H00FFFFFF&} was one night at Udorn,
+Dialogue: 0,0:11:30.96,0:11:31.18,Cap,,0,0,0,,So that {\c&H0030C2F2&}was{\c&H00FFFFFF&} one night at Udorn,
+Dialogue: 0,0:11:31.18,0:11:31.44,Cap,,0,0,0,,So that was {\c&H0030C2F2&}one{\c&H00FFFFFF&} night at Udorn,
+Dialogue: 0,0:11:31.44,0:11:31.74,Cap,,0,0,0,,So that was one {\c&H0030C2F2&}night{\c&H00FFFFFF&} at Udorn,
+Dialogue: 0,0:11:31.74,0:11:31.98,Cap,,0,0,0,,So that was one night {\c&H0030C2F2&}at{\c&H00FFFFFF&} Udorn,
+Dialogue: 0,0:11:31.98,0:11:32.81,Cap,,0,0,0,,So that was one night at {\c&H0030C2F2&}Udorn,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:32.84,0:11:32.98,Cap,,0,0,0,,{\c&H0030C2F2&}from{\c&H00FFFFFF&} the Air Force's own report:
+Dialogue: 0,0:11:32.98,0:11:33.18,Cap,,0,0,0,,from {\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force's own report:
+Dialogue: 0,0:11:33.18,0:11:33.38,Cap,,0,0,0,,from the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force's own report:
+Dialogue: 0,0:11:33.38,0:11:33.92,Cap,,0,0,0,,from the Air {\c&H0030C2F2&}Force's{\c&H00FFFFFF&} own report:
+Dialogue: 0,0:11:33.92,0:11:34.14,Cap,,0,0,0,,from the Air Force's {\c&H0030C2F2&}own{\c&H00FFFFFF&} report:
+Dialogue: 0,0:11:34.14,0:11:35.01,Cap,,0,0,0,,from the Air Force's own {\c&H0030C2F2&}report:{\c&H00FFFFFF&}
+Dialogue: 0,0:11:35.20,0:11:35.46,Cap,,0,0,0,,{\c&H0030C2F2&}twenty{\c&H00FFFFFF&} minutes of fighting
+Dialogue: 0,0:11:35.46,0:11:35.72,Cap,,0,0,0,,twenty {\c&H0030C2F2&}minutes{\c&H00FFFFFF&} of fighting
+Dialogue: 0,0:11:35.72,0:11:36.00,Cap,,0,0,0,,twenty minutes {\c&H0030C2F2&}of{\c&H00FFFFFF&} fighting
+Dialogue: 0,0:11:36.00,0:11:36.32,Cap,,0,0,0,,twenty minutes of {\c&H0030C2F2&}fighting{\c&H00FFFFFF&}
+Dialogue: 0,0:11:36.32,0:11:36.64,Cap,,0,0,0,,{\c&H0030C2F2&}around{\c&H00FFFFFF&} one plane, and a long
+Dialogue: 0,0:11:36.64,0:11:37.02,Cap,,0,0,0,,around {\c&H0030C2F2&}one{\c&H00FFFFFF&} plane, and a long
+Dialogue: 0,0:11:37.02,0:11:37.48,Cap,,0,0,0,,around one {\c&H0030C2F2&}plane,{\c&H00FFFFFF&} and a long
+Dialogue: 0,0:11:37.48,0:11:38.10,Cap,,0,0,0,,around one plane, {\c&H0030C2F2&}and{\c&H00FFFFFF&} a long
+Dialogue: 0,0:11:38.10,0:11:38.36,Cap,,0,0,0,,around one plane, and {\c&H0030C2F2&}a{\c&H00FFFFFF&} long
+Dialogue: 0,0:11:38.36,0:11:38.60,Cap,,0,0,0,,around one plane, and a {\c&H0030C2F2&}long{\c&H00FFFFFF&}
+Dialogue: 0,0:11:38.60,0:11:38.90,Cap,,0,0,0,,{\c&H0030C2F2&}night{\c&H00FFFFFF&} of waiting after it.
+Dialogue: 0,0:11:38.90,0:11:39.14,Cap,,0,0,0,,night {\c&H0030C2F2&}of{\c&H00FFFFFF&} waiting after it.
+Dialogue: 0,0:11:39.14,0:11:39.38,Cap,,0,0,0,,night of {\c&H0030C2F2&}waiting{\c&H00FFFFFF&} after it.
+Dialogue: 0,0:11:39.38,0:11:39.76,Cap,,0,0,0,,night of waiting {\c&H0030C2F2&}after{\c&H00FFFFFF&} it.
+Dialogue: 0,0:11:39.76,0:11:40.43,Cap,,0,0,0,,night of waiting after {\c&H0030C2F2&}it.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:40.48,0:11:40.72,Cap,,0,0,0,,{\c&H0030C2F2&}Here's{\c&H00FFFFFF&} our question.
+Dialogue: 0,0:11:40.72,0:11:40.90,Cap,,0,0,0,,Here's {\c&H0030C2F2&}our{\c&H00FFFFFF&} question.
+Dialogue: 0,0:11:40.90,0:11:41.67,Cap,,0,0,0,,Here's our {\c&H0030C2F2&}question.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:41.78,0:11:41.90,Cap,,0,0,0,,{\c&H0030C2F2&}Were{\c&H00FFFFFF&} you stationed in Thailand?
+Dialogue: 0,0:11:41.90,0:11:42.10,Cap,,0,0,0,,Were {\c&H0030C2F2&}you{\c&H00FFFFFF&} stationed in Thailand?
+Dialogue: 0,0:11:42.10,0:11:42.50,Cap,,0,0,0,,Were you {\c&H0030C2F2&}stationed{\c&H00FFFFFF&} in Thailand?
+Dialogue: 0,0:11:42.50,0:11:42.78,Cap,,0,0,0,,Were you stationed {\c&H0030C2F2&}in{\c&H00FFFFFF&} Thailand?
+Dialogue: 0,0:11:42.78,0:11:43.53,Cap,,0,0,0,,Were you stationed in {\c&H0030C2F2&}Thailand?{\c&H00FFFFFF&}
+Dialogue: 0,0:11:43.68,0:11:43.80,Cap,,0,0,0,,{\c&H0030C2F2&}Tell{\c&H00FFFFFF&} us the number, and the year.
+Dialogue: 0,0:11:43.80,0:11:44.00,Cap,,0,0,0,,Tell {\c&H0030C2F2&}us{\c&H00FFFFFF&} the number, and the year.
+Dialogue: 0,0:11:44.00,0:11:44.18,Cap,,0,0,0,,Tell us {\c&H0030C2F2&}the{\c&H00FFFFFF&} number, and the year.
+Dialogue: 0,0:11:44.18,0:11:44.50,Cap,,0,0,0,,Tell us the {\c&H0030C2F2&}number,{\c&H00FFFFFF&} and the year.
+Dialogue: 0,0:11:44.50,0:11:45.00,Cap,,0,0,0,,Tell us the number, {\c&H0030C2F2&}and{\c&H00FFFFFF&} the year.
+Dialogue: 0,0:11:45.00,0:11:45.24,Cap,,0,0,0,,Tell us the number, and {\c&H0030C2F2&}the{\c&H00FFFFFF&} year.
+Dialogue: 0,0:11:45.24,0:11:45.95,Cap,,0,0,0,,Tell us the number, and the {\c&H0030C2F2&}year.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:46.16,0:11:46.79,Cap,,0,0,0,,{\c&H0030C2F2&}One,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:46.92,0:11:47.44,Cap,,0,0,0,,{\c&H0030C2F2&}Udorn.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:47.44,0:11:48.61,Cap,,0,0,0,,{\c&H0030C2F2&}Two,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:48.82,0:11:49.24,Cap,,0,0,0,,{\c&H0030C2F2&}Ubon.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:49.24,0:11:50.60,Cap,,0,0,0,,{\c&H0030C2F2&}Three,{\c&H00FFFFFF&} Korat.
+Dialogue: 0,0:11:50.60,0:11:50.98,Cap,,0,0,0,,Three, {\c&H0030C2F2&}Korat.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:50.98,0:11:52.13,Cap,,0,0,0,,{\c&H0030C2F2&}Four,{\c&H00FFFFFF&}
+Dialogue: 0,0:11:52.26,0:11:52.60,Cap,,0,0,0,,{\c&H0030C2F2&}Takhli.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:52.60,0:11:53.94,Cap,,0,0,0,,{\c&H0030C2F2&}Five,{\c&H00FFFFFF&} Nakhon Phanom.
+Dialogue: 0,0:11:53.94,0:11:54.40,Cap,,0,0,0,,Five, {\c&H0030C2F2&}Nakhon{\c&H00FFFFFF&} Phanom.
+Dialogue: 0,0:11:54.40,0:11:54.90,Cap,,0,0,0,,Five, Nakhon {\c&H0030C2F2&}Phanom.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:54.90,0:11:55.96,Cap,,0,0,0,,{\c&H0030C2F2&}Six,{\c&H00FFFFFF&} U-Tapao.
+Dialogue: 0,0:11:55.96,0:11:56.64,Cap,,0,0,0,,Six, {\c&H0030C2F2&}U-Tapao.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:56.64,0:11:57.36,Cap,,0,0,0,,{\c&H0030C2F2&}Or{\c&H00FFFFFF&} tell us if it
+Dialogue: 0,0:11:57.36,0:11:57.74,Cap,,0,0,0,,Or {\c&H0030C2F2&}tell{\c&H00FFFFFF&} us if it
+Dialogue: 0,0:11:57.74,0:11:57.94,Cap,,0,0,0,,Or tell {\c&H0030C2F2&}us{\c&H00FFFFFF&} if it
+Dialogue: 0,0:11:57.94,0:11:58.06,Cap,,0,0,0,,Or tell us {\c&H0030C2F2&}if{\c&H00FFFFFF&} it
+Dialogue: 0,0:11:58.06,0:11:58.16,Cap,,0,0,0,,Or tell us if {\c&H0030C2F2&}it{\c&H00FFFFFF&}
+Dialogue: 0,0:11:58.16,0:11:58.34,Cap,,0,0,0,,{\c&H0030C2F2&}was{\c&H00FFFFFF&} somewhere else.
+Dialogue: 0,0:11:58.34,0:11:58.64,Cap,,0,0,0,,was {\c&H0030C2F2&}somewhere{\c&H00FFFFFF&} else.
+Dialogue: 0,0:11:58.64,0:11:59.06,Cap,,0,0,0,,was somewhere {\c&H0030C2F2&}else.{\c&H00FFFFFF&}
+Dialogue: 0,0:11:59.06,0:11:59.62,Cap,,0,0,0,,{\c&H0030C2F2&}We{\c&H00FFFFFF&} read every comment,
+Dialogue: 0,0:11:59.62,0:11:59.84,Cap,,0,0,0,,We {\c&H0030C2F2&}read{\c&H00FFFFFF&} every comment,
+Dialogue: 0,0:11:59.84,0:12:00.12,Cap,,0,0,0,,We read {\c&H0030C2F2&}every{\c&H00FFFFFF&} comment,
+Dialogue: 0,0:12:00.12,0:12:00.58,Cap,,0,0,0,,We read every {\c&H0030C2F2&}comment,{\c&H00FFFFFF&}
+Dialogue: 0,0:12:00.58,0:12:01.00,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} if the record got something
+Dialogue: 0,0:12:01.00,0:12:01.12,Cap,,0,0,0,,and {\c&H0030C2F2&}if{\c&H00FFFFFF&} the record got something
+Dialogue: 0,0:12:01.12,0:12:01.30,Cap,,0,0,0,,and if {\c&H0030C2F2&}the{\c&H00FFFFFF&} record got something
+Dialogue: 0,0:12:01.30,0:12:01.52,Cap,,0,0,0,,and if the {\c&H0030C2F2&}record{\c&H00FFFFFF&} got something
+Dialogue: 0,0:12:01.52,0:12:01.76,Cap,,0,0,0,,and if the record {\c&H0030C2F2&}got{\c&H00FFFFFF&} something
+Dialogue: 0,0:12:01.76,0:12:02.10,Cap,,0,0,0,,and if the record got {\c&H0030C2F2&}something{\c&H00FFFFFF&}
+Dialogue: 0,0:12:02.10,0:12:02.76,Cap,,0,0,0,,{\c&H0030C2F2&}wrong,{\c&H00FFFFFF&} tell us that too.
+Dialogue: 0,0:12:02.76,0:12:03.00,Cap,,0,0,0,,wrong, {\c&H0030C2F2&}tell{\c&H00FFFFFF&} us that too.
+Dialogue: 0,0:12:03.00,0:12:03.20,Cap,,0,0,0,,wrong, tell {\c&H0030C2F2&}us{\c&H00FFFFFF&} that too.
+Dialogue: 0,0:12:03.20,0:12:03.42,Cap,,0,0,0,,wrong, tell us {\c&H0030C2F2&}that{\c&H00FFFFFF&} too.
+Dialogue: 0,0:12:03.42,0:12:04.13,Cap,,0,0,0,,wrong, tell us that {\c&H0030C2F2&}too.{\c&H00FFFFFF&}
+Dialogue: 0,0:12:04.22,0:12:04.30,Cap,,0,0,0,,{\c&H0030C2F2&}We{\c&H00FFFFFF&} post corrections.
+Dialogue: 0,0:12:04.30,0:12:04.66,Cap,,0,0,0,,We {\c&H0030C2F2&}post{\c&H00FFFFFF&} corrections.
+Dialogue: 0,0:12:04.66,0:12:05.61,Cap,,0,0,0,,We post {\c&H0030C2F2&}corrections.{\c&H00FFFFFF&}
+Dialogue: 0,0:12:05.96,0:12:06.04,Cap,,0,0,0,,{\c&H0030C2F2&}If{\c&H00FFFFFF&} you've watched
+Dialogue: 0,0:12:06.04,0:12:06.34,Cap,,0,0,0,,If {\c&H0030C2F2&}you've{\c&H00FFFFFF&} watched
+Dialogue: 0,0:12:06.34,0:12:06.58,Cap,,0,0,0,,If you've {\c&H0030C2F2&}watched{\c&H00FFFFFF&}
+Dialogue: 0,0:12:06.58,0:12:06.80,Cap,,0,0,0,,{\c&H0030C2F2&}all{\c&H00FFFFFF&} the way to here,
+Dialogue: 0,0:12:06.80,0:12:06.94,Cap,,0,0,0,,all {\c&H0030C2F2&}the{\c&H00FFFFFF&} way to here,
+Dialogue: 0,0:12:06.94,0:12:07.06,Cap,,0,0,0,,all the {\c&H0030C2F2&}way{\c&H00FFFFFF&} to here,
+Dialogue: 0,0:12:07.06,0:12:07.24,Cap,,0,0,0,,all the way {\c&H0030C2F2&}to{\c&H00FFFFFF&} here,
+Dialogue: 0,0:12:07.24,0:12:07.84,Cap,,0,0,0,,all the way to {\c&H0030C2F2&}here,{\c&H00FFFFFF&}
+Dialogue: 0,0:12:07.84,0:12:08.00,Cap,,0,0,0,,{\c&H0030C2F2&}this{\c&H00FFFFFF&} channel is made for you.
+Dialogue: 0,0:12:08.00,0:12:08.34,Cap,,0,0,0,,this {\c&H0030C2F2&}channel{\c&H00FFFFFF&} is made for you.
+Dialogue: 0,0:12:08.34,0:12:08.58,Cap,,0,0,0,,this channel {\c&H0030C2F2&}is{\c&H00FFFFFF&} made for you.
+Dialogue: 0,0:12:08.58,0:12:08.84,Cap,,0,0,0,,this channel is {\c&H0030C2F2&}made{\c&H00FFFFFF&} for you.
+Dialogue: 0,0:12:08.84,0:12:09.10,Cap,,0,0,0,,this channel is made {\c&H0030C2F2&}for{\c&H00FFFFFF&} you.
+Dialogue: 0,0:12:09.10,0:12:09.81,Cap,,0,0,0,,this channel is made for {\c&H0030C2F2&}you.{\c&H00FFFFFF&}
+Dialogue: 0,0:12:10.04,0:12:10.46,Cap,,0,0,0,,{\c&H0030C2F2&}Subscribe,{\c&H00FFFFFF&} and tap the bell.
+Dialogue: 0,0:12:10.46,0:12:11.12,Cap,,0,0,0,,Subscribe, {\c&H0030C2F2&}and{\c&H00FFFFFF&} tap the bell.
+Dialogue: 0,0:12:11.12,0:12:11.38,Cap,,0,0,0,,Subscribe, and {\c&H0030C2F2&}tap{\c&H00FFFFFF&} the bell.
+Dialogue: 0,0:12:11.38,0:12:11.60,Cap,,0,0,0,,Subscribe, and tap {\c&H0030C2F2&}the{\c&H00FFFFFF&} bell.
+Dialogue: 0,0:12:11.60,0:12:11.92,Cap,,0,0,0,,Subscribe, and tap the {\c&H0030C2F2&}bell.{\c&H00FFFFFF&}
+Dialogue: 0,0:12:11.92,0:12:12.40,Cap,,0,0,0,,{\c&H0030C2F2&}And{\c&H00FFFFFF&} if this record told you
+Dialogue: 0,0:12:12.40,0:12:12.56,Cap,,0,0,0,,And {\c&H0030C2F2&}if{\c&H00FFFFFF&} this record told you
+Dialogue: 0,0:12:12.56,0:12:12.80,Cap,,0,0,0,,And if {\c&H0030C2F2&}this{\c&H00FFFFFF&} record told you
+Dialogue: 0,0:12:12.80,0:12:13.10,Cap,,0,0,0,,And if this {\c&H0030C2F2&}record{\c&H00FFFFFF&} told you
+Dialogue: 0,0:12:13.10,0:12:13.36,Cap,,0,0,0,,And if this record {\c&H0030C2F2&}told{\c&H00FFFFFF&} you
+Dialogue: 0,0:12:13.36,0:12:13.56,Cap,,0,0,0,,And if this record told {\c&H0030C2F2&}you{\c&H00FFFFFF&}
+Dialogue: 0,0:12:13.56,0:12:13.90,Cap,,0,0,0,,{\c&H0030C2F2&}something{\c&H00FFFFFF&} you didn't know,
+Dialogue: 0,0:12:13.90,0:12:14.12,Cap,,0,0,0,,something {\c&H0030C2F2&}you{\c&H00FFFFFF&} didn't know,
+Dialogue: 0,0:12:14.12,0:12:14.42,Cap,,0,0,0,,something you {\c&H0030C2F2&}didn't{\c&H00FFFFFF&} know,
+Dialogue: 0,0:12:14.42,0:12:15.13,Cap,,0,0,0,,something you didn't {\c&H0030C2F2&}know,{\c&H00FFFFFF&}
+Dialogue: 0,0:12:15.18,0:12:15.32,Cap,,0,0,0,,{\c&H0030C2F2&}a{\c&H00FFFFFF&} like helps it reach
+Dialogue: 0,0:12:15.32,0:12:15.52,Cap,,0,0,0,,a {\c&H0030C2F2&}like{\c&H00FFFFFF&} helps it reach
+Dialogue: 0,0:12:15.52,0:12:15.82,Cap,,0,0,0,,a like {\c&H0030C2F2&}helps{\c&H00FFFFFF&} it reach
+Dialogue: 0,0:12:15.82,0:12:16.04,Cap,,0,0,0,,a like helps {\c&H0030C2F2&}it{\c&H00FFFFFF&} reach
+Dialogue: 0,0:12:16.04,0:12:16.24,Cap,,0,0,0,,a like helps it {\c&H0030C2F2&}reach{\c&H00FFFFFF&}
+Dialogue: 0,0:12:16.24,0:12:16.52,Cap,,0,0,0,,{\c&H0030C2F2&}more{\c&H00FFFFFF&} people who served.
+Dialogue: 0,0:12:16.52,0:12:16.86,Cap,,0,0,0,,more {\c&H0030C2F2&}people{\c&H00FFFFFF&} who served.
+Dialogue: 0,0:12:16.86,0:12:17.06,Cap,,0,0,0,,more people {\c&H0030C2F2&}who{\c&H00FFFFFF&} served.
+Dialogue: 0,0:12:17.06,0:12:17.87,Cap,,0,0,0,,more people who {\c&H0030C2F2&}served.{\c&H00FFFFFF&}
+Dialogue: 0,0:12:18.18,0:12:18.78,Cap,,0,0,0,,{\c&H0030C2F2&}Next,{\c&H00FFFFFF&} the sentry dogs
+Dialogue: 0,0:12:18.78,0:12:18.94,Cap,,0,0,0,,Next, {\c&H0030C2F2&}the{\c&H00FFFFFF&} sentry dogs
+Dialogue: 0,0:12:18.94,0:12:19.34,Cap,,0,0,0,,Next, the {\c&H0030C2F2&}sentry{\c&H00FFFFFF&} dogs
+Dialogue: 0,0:12:19.34,0:12:19.62,Cap,,0,0,0,,Next, the sentry {\c&H0030C2F2&}dogs{\c&H00FFFFFF&}
+Dialogue: 0,0:12:19.62,0:12:19.88,Cap,,0,0,0,,{\c&H0030C2F2&}that{\c&H00FFFFFF&} guarded these bases,
+Dialogue: 0,0:12:19.88,0:12:20.22,Cap,,0,0,0,,that {\c&H0030C2F2&}guarded{\c&H00FFFFFF&} these bases,
+Dialogue: 0,0:12:20.22,0:12:20.54,Cap,,0,0,0,,that guarded {\c&H0030C2F2&}these{\c&H00FFFFFF&} bases,
+Dialogue: 0,0:12:20.54,0:12:21.00,Cap,,0,0,0,,that guarded these {\c&H0030C2F2&}bases,{\c&H00FFFFFF&}
+Dialogue: 0,0:12:21.00,0:12:21.52,Cap,,0,0,0,,{\c&H0030C2F2&}and{\c&H00FFFFFF&} what the Air Force's
+Dialogue: 0,0:12:21.52,0:12:21.68,Cap,,0,0,0,,and {\c&H0030C2F2&}what{\c&H00FFFFFF&} the Air Force's
+Dialogue: 0,0:12:21.68,0:12:21.88,Cap,,0,0,0,,and what {\c&H0030C2F2&}the{\c&H00FFFFFF&} Air Force's
+Dialogue: 0,0:12:21.88,0:12:22.06,Cap,,0,0,0,,and what the {\c&H0030C2F2&}Air{\c&H00FFFFFF&} Force's
+Dialogue: 0,0:12:22.06,0:12:22.66,Cap,,0,0,0,,and what the Air {\c&H0030C2F2&}Force's{\c&H00FFFFFF&}
+Dialogue: 0,0:12:22.66,0:12:22.86,Cap,,0,0,0,,{\c&H0030C2F2&}own{\c&H00FFFFFF&} records say they did.
+Dialogue: 0,0:12:22.86,0:12:23.34,Cap,,0,0,0,,own {\c&H0030C2F2&}records{\c&H00FFFFFF&} say they did.
+Dialogue: 0,0:12:23.34,0:12:23.60,Cap,,0,0,0,,own records {\c&H0030C2F2&}say{\c&H00FFFFFF&} they did.
+Dialogue: 0,0:12:23.60,0:12:23.82,Cap,,0,0,0,,own records say {\c&H0030C2F2&}they{\c&H00FFFFFF&} did.
+Dialogue: 0,0:12:23.82,0:12:24.59,Cap,,0,0,0,,own records say they {\c&H0030C2F2&}did.{\c&H00FFFFFF&}
+Dialogue: 0,0:12:24.72,0:12:24.90,Cap,,0,0,0,,{\c&H0030C2F2&}Thanks{\c&H00FFFFFF&} for watching.
+Dialogue: 0,0:12:24.90,0:12:25.14,Cap,,0,0,0,,Thanks {\c&H0030C2F2&}for{\c&H00FFFFFF&} watching.
+Dialogue: 0,0:12:25.14,0:12:25.85,Cap,,0,0,0,,Thanks for {\c&H0030C2F2&}watching.{\c&H00FFFFFF&}

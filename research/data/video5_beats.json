@@ -1,0 +1,1886 @@
+[
+{
+"beat": 1,
+"sec": 1,
+"start": 0.0,
+"text": "At twenty-five past ten on the night of 26 July 1968,",
+"words": [
+0,
+10
+],
+"end": 5.26,
+"length": 5.26
+},
+{
+"beat": 2,
+"sec": 1,
+"start": 5.26,
+"text": "gunfire opened on the darkest corner of an American air base in Thailand.",
+"words": [
+11,
+23
+],
+"end": 10.26,
+"length": 5.0
+},
+{
+"beat": 3,
+"sec": 1,
+"start": 10.26,
+"text": "Until that night, no American air base in Thailand had ever been attacked.",
+"words": [
+24,
+36
+],
+"end": 15.3,
+"length": 5.04
+},
+{
+"beat": 4,
+"sec": 1,
+"start": 15.3,
+"text": "Parked in that corner was a C-141 medical evacuation plane.",
+"words": [
+37,
+46
+],
+"end": 20.38,
+"length": 5.08
+},
+{
+"beat": 5,
+"sec": 1,
+"start": 20.38,
+"text": "It was waiting for three American pilots that North Vietnam had promised to set free.",
+"words": [
+47,
+61
+],
+"end": 25.76,
+"length": 5.38
+},
+{
+"beat": 6,
+"sec": 1,
+"start": 25.76,
+"text": "They weren't coming that night. But because that plane was there, so were the guards who stopped the attack.",
+"words": [
+62,
+80
+],
+"end": 32.78,
+"length": 7.02
+},
+{
+"beat": 7,
+"sec": 1,
+"start": 32.78,
+"text": "This is Olive Drab Years.",
+"words": [
+81,
+85
+],
+"end": 34.44,
+"length": 1.66
+},
+{
+"beat": 8,
+"sec": 1,
+"start": 34.44,
+"text": "We tell what service in the 1960s was really like, from the record.",
+"words": [
+86,
+98
+],
+"end": 39.96,
+"length": 5.52
+},
+{
+"beat": 9,
+"sec": 1,
+"start": 39.96,
+"text": "Most people who watch this channel haven't subscribed yet.",
+"words": [
+99,
+107
+],
+"end": 43.56,
+"length": 3.6
+},
+{
+"beat": 10,
+"sec": 1,
+"start": 43.56,
+"text": "If this is your kind of story, tap subscribe.",
+"words": [
+108,
+116
+],
+"end": 46.56,
+"length": 3.0
+},
+{
+"beat": 11,
+"sec": 1,
+"start": 46.56,
+"text": "It's free, and it's how this record keeps growing.",
+"words": [
+117,
+125
+],
+"end": 49.88,
+"length": 3.32
+},
+{
+"beat": 12,
+"sec": 1,
+"start": 49.88,
+"text": "Tonight: one night at Udorn, hour by hour, from the Air Force's own report.",
+"words": [
+126,
+139
+],
+"end": 57.08,
+"length": 7.2
+},
+{
+"beat": 13,
+"sec": 1,
+"start": 57.08,
+"text": "It was written in 1968, and marked secret.",
+"words": [
+140,
+147
+],
+"end": 62.478,
+"length": 5.4
+},
+{
+"beat": 14,
+"sec": 2,
+"start": 62.478,
+"text": "From bases in Thailand, the Air Force flew against North Vietnam and Laos.",
+"words": [
+148,
+160
+],
+"end": 68.178,
+"length": 5.7
+},
+{
+"beat": 15,
+"sec": 2,
+"start": 68.178,
+"text": "The Thai bases were closer to the targets than most bases in South Vietnam.",
+"words": [
+161,
+174
+],
+"end": 72.558,
+"length": 4.38
+},
+{
+"beat": 16,
+"sec": 2,
+"start": 72.558,
+"text": "And the Americans there, in the report's words, \"enjoyed relative immunity from enemy attacks.\"",
+"words": [
+175,
+188
+],
+"end": 79.598,
+"length": 7.04
+},
+{
+"beat": 17,
+"sec": 2,
+"start": 79.598,
+"text": "But the bases were not theirs to defend.",
+"words": [
+189,
+196
+],
+"end": 82.398,
+"length": 2.8
+},
+{
+"beat": 18,
+"sec": 2,
+"start": 82.398,
+"text": "Under the agreements between the two countries, defending them belonged to Thailand.",
+"words": [
+197,
+208
+],
+"end": 88.258,
+"length": 5.86
+},
+{
+"beat": 19,
+"sec": 2,
+"start": 88.258,
+"text": "The report gives the reason: \"no foreign force could bear arms on Thai soil.\"",
+"words": [
+209,
+222
+],
+"end": 93.978,
+"length": 5.72
+},
+{
+"beat": 20,
+"sec": 2,
+"start": 93.978,
+"text": "American security police guarded the most important American aircraft and equipment, inside the fence.",
+"words": [
+223,
+236
+],
+"end": 100.438,
+"length": 6.46
+},
+{
+"beat": 21,
+"sec": 2,
+"start": 100.438,
+"text": "Outside it, they were not allowed to patrol.",
+"words": [
+237,
+244
+],
+"end": 103.478,
+"length": 3.04
+},
+{
+"beat": 22,
+"sec": 2,
+"start": 103.478,
+"text": "In 1966 alone, American resources in Thailand grew by three hundred percent.",
+"words": [
+245,
+256
+],
+"end": 109.838,
+"length": 6.36
+},
+{
+"beat": 23,
+"sec": 2,
+"start": 109.838,
+"text": "Plans for fences, watch towers, bunkers and lights waited on money.",
+"words": [
+257,
+267
+],
+"end": 115.358,
+"length": 5.52
+},
+{
+"beat": 24,
+"sec": 2,
+"start": 115.358,
+"text": "The latest request for that money, the report found, had already been turned down.",
+"words": [
+268,
+281
+],
+"end": 120.978,
+"length": 5.62
+},
+{
+"beat": 25,
+"sec": 2,
+"start": 120.978,
+"text": "The threat was growing. The report counted about two thousand five hundred hard-core communist insurgents in Thailand,",
+"words": [
+282,
+298
+],
+"end": 128.078,
+"length": 7.1
+},
+{
+"beat": 26,
+"sec": 2,
+"start": 128.078,
+"text": "and thirteen thousand sympathizers.",
+"words": [
+299,
+302
+],
+"end": 131.418,
+"length": 3.34
+},
+{
+"beat": 27,
+"sec": 2,
+"start": 131.418,
+"text": "Armed clashes inside the country rose from a hundred and fifty-four in 1966 to five hundred and five in 1967,",
+"words": [
+303,
+322
+],
+"end": 140.178,
+"length": 8.76
+},
+{
+"beat": 28,
+"sec": 2,
+"start": 140.178,
+"text": "and four hundred and twenty-eight in just the first half of 1968.",
+"words": [
+323,
+334
+],
+"end": 145.198,
+"length": 5.02
+},
+{
+"beat": 29,
+"sec": 2,
+"start": 145.198,
+"text": "And in late July 1968, the report says,",
+"words": [
+335,
+342
+],
+"end": 149.458,
+"length": 4.26
+},
+{
+"beat": 30,
+"sec": 2,
+"start": 149.458,
+"text": "\"there were no indications of an imminent attack on any of the bases.\"",
+"words": [
+343,
+355
+],
+"end": 155.512,
+"length": 6.05
+},
+{
+"beat": 31,
+"sec": 3,
+"start": 155.512,
+"text": "What you're seeing now is Air Force film shot at Udorn in August 1967,",
+"words": [
+356,
+369
+],
+"end": 161.912,
+"length": 6.4
+},
+{
+"beat": 32,
+"sec": 3,
+"start": 161.912,
+"text": "eleven months before the attack.",
+"words": [
+370,
+374
+],
+"end": 164.432,
+"length": 2.52
+},
+{
+"beat": 33,
+"sec": 3,
+"start": 164.432,
+"text": "Reconnaissance crews ride out to their jets in the dark, in a flight-line van.",
+"words": [
+375,
+388
+],
+"end": 169.312,
+"length": 4.88
+},
+{
+"beat": 34,
+"sec": 3,
+"start": 169.312,
+"text": "A crew chief waves a jet out with lighted wands.",
+"words": [
+389,
+398
+],
+"end": 172.892,
+"length": 3.58
+},
+{
+"beat": 35,
+"sec": 3,
+"start": 172.892,
+"text": "RF-4 and RF-101 reconnaissance jets take off, and land with their drag chutes out.",
+"words": [
+399,
+412
+],
+"end": 179.372,
+"length": 6.48
+},
+{
+"beat": 36,
+"sec": 3,
+"start": 179.372,
+"text": "Udorn was home to the Air Force's 432nd Wing.",
+"words": [
+413,
+421
+],
+"end": 183.712,
+"length": 4.34
+},
+{
+"beat": 37,
+"sec": 3,
+"start": 183.712,
+"text": "It also kept a small rescue helicopter, an HH-43, ready on the base.",
+"words": [
+422,
+434
+],
+"end": 189.612,
+"length": 5.9
+},
+{
+"beat": 38,
+"sec": 3,
+"start": 189.612,
+"text": "That helicopter will matter later in this story.",
+"words": [
+435,
+442
+],
+"end": 192.672,
+"length": 3.06
+},
+{
+"beat": 39,
+"sec": 3,
+"start": 192.672,
+"text": "None of this film shows the attack.",
+"words": [
+443,
+449
+],
+"end": 195.012,
+"length": 2.34
+},
+{
+"beat": 40,
+"sec": 3,
+"start": 195.012,
+"text": "No film of that night is known.",
+"words": [
+450,
+456
+],
+"end": 197.412,
+"length": 2.4
+},
+{
+"beat": 41,
+"sec": 3,
+"start": 197.412,
+"text": "For the night itself, we have the report.",
+"words": [
+457,
+464
+],
+"end": 200.951,
+"length": 3.54
+},
+{
+"beat": 42,
+"sec": 4,
+"start": 200.951,
+"text": "On the night of 26 July, one corner of Udorn mattered more than usual.",
+"words": [
+465,
+478
+],
+"end": 207.591,
+"length": 6.64
+},
+{
+"beat": 43,
+"sec": 4,
+"start": 207.591,
+"text": "The north-northwest corner of the base was, in the report's words, \"unfenced, unrevetted, and darkened.\"",
+"words": [
+479,
+493
+],
+"end": 216.031,
+"length": 8.44
+},
+{
+"beat": 44,
+"sec": 4,
+"start": 216.031,
+"text": "On most nights it had a few sentries with radios, and a patrol on the perimeter road.",
+"words": [
+494,
+510
+],
+"end": 221.791,
+"length": 5.76
+},
+{
+"beat": 45,
+"sec": 4,
+"start": 221.791,
+"text": "That night, a C-141 Starlifter was parked there, on a special mission called Sentinel Echo.",
+"words": [
+511,
+525
+],
+"end": 228.451,
+"length": 6.66
+},
+{
+"beat": 46,
+"sec": 4,
+"start": 228.451,
+"text": "North Vietnam had been promising to release three captured American pilots.",
+"words": [
+526,
+536
+],
+"end": 234.451,
+"length": 6.0
+},
+{
+"beat": 47,
+"sec": 4,
+"start": 234.451,
+"text": "If they chose to fly home with the Air Force, they would reach Udorn at about half past ten that night.",
+"words": [
+537,
+557
+],
+"end": 240.971,
+"length": 6.52
+},
+{
+"beat": 48,
+"sec": 4,
+"start": 240.971,
+"text": "They never left Hanoi that night.",
+"words": [
+558,
+563
+],
+"end": 243.591,
+"length": 2.62
+},
+{
+"beat": 49,
+"sec": 4,
+"start": 243.591,
+"text": "The report says they were not released until several days later.",
+"words": [
+564,
+574
+],
+"end": 247.131,
+"length": 3.54
+},
+{
+"beat": 50,
+"sec": 4,
+"start": 247.131,
+"text": "But the mission brought extra guards: a sentry right at the aircraft,",
+"words": [
+575,
+586
+],
+"end": 251.931,
+"length": 4.8
+},
+{
+"beat": 51,
+"sec": 4,
+"start": 251.931,
+"text": "more sentries between the taxiway and the fence line, and a quick reaction team close by.",
+"words": [
+587,
+602
+],
+"end": 258.111,
+"length": 6.18
+},
+{
+"beat": 52,
+"sec": 4,
+"start": 258.111,
+"text": "The sentry at the plane, and half of the Americans on that team, were the only armed Americans nearby.",
+"words": [
+603,
+621
+],
+"end": 265.011,
+"length": 6.9
+},
+{
+"beat": 53,
+"sec": 4,
+"start": 265.011,
+"text": "Every other sentry was a Thai Security Guard.",
+"words": [
+622,
+629
+],
+"end": 267.971,
+"length": 2.96
+},
+{
+"beat": 54,
+"sec": 4,
+"start": 267.971,
+"text": "The Thai Security Guards were contract guards: Thais armed,",
+"words": [
+630,
+638
+],
+"end": 272.871,
+"length": 4.9
+},
+{
+"beat": 55,
+"sec": 4,
+"start": 272.871,
+"text": "trained and paid for by the Americans, and under the American base commander.",
+"words": [
+639,
+651
+],
+"end": 278.291,
+"length": 5.42
+},
+{
+"beat": 56,
+"sec": 4,
+"start": 278.291,
+"text": "In a country where the number of Americans was strictly limited, they freed Air Force men for other jobs.",
+"words": [
+652,
+670
+],
+"end": 285.771,
+"length": 7.48
+},
+{
+"beat": 57,
+"sec": 4,
+"start": 285.771,
+"text": "Close by, on a pad beside the taxiway, sat two F-4 Phantoms, down for maintenance.",
+"words": [
+671,
+685
+],
+"end": 294.975,
+"length": 9.2
+},
+{
+"beat": 58,
+"sec": 5,
+"start": 294.975,
+"text": "At twenty-five past ten, the shooting started.",
+"words": [
+686,
+692
+],
+"end": 298.375,
+"length": 3.4
+},
+{
+"beat": 59,
+"sec": 5,
+"start": 298.375,
+"text": "Automatic fire came from just outside the perimeter.",
+"words": [
+693,
+700
+],
+"end": 301.895,
+"length": 3.52
+},
+{
+"beat": 60,
+"sec": 5,
+"start": 301.895,
+"text": "Then it came from two or more positions along the taxiway, and from the far side of the runway.",
+"words": [
+701,
+719
+],
+"end": 307.955,
+"length": 6.06
+},
+{
+"beat": 61,
+"sec": 5,
+"start": 307.955,
+"text": "Intelligence officers later estimated the attackers at eight to ten.",
+"words": [
+720,
+729
+],
+"end": 311.995,
+"length": 4.04
+},
+{
+"beat": 62,
+"sec": 5,
+"start": 311.995,
+"text": "The security police and the local Thai police thought there were up to twenty-five.",
+"words": [
+730,
+743
+],
+"end": 317.535,
+"length": 5.54
+},
+{
+"beat": 63,
+"sec": 5,
+"start": 317.535,
+"text": "Five men were standing by a maintenance truck off the C-141's left wing:",
+"words": [
+744,
+756
+],
+"end": 322.575,
+"length": 5.04
+},
+{
+"beat": 64,
+"sec": 5,
+"start": 322.575,
+"text": "the sentry, three maintenance men, and a member of the medical crew.",
+"words": [
+757,
+768
+],
+"end": 327.775,
+"length": 5.2
+},
+{
+"beat": 65,
+"sec": 5,
+"start": 327.775,
+"text": "They knew they were under attack when tracer bullets passed overhead.",
+"words": [
+769,
+779
+],
+"end": 332.055,
+"length": 4.28
+},
+{
+"beat": 66,
+"sec": 5,
+"start": 332.055,
+"text": "Then, the report says, \"tracers were flying through air from several directions.\"",
+"words": [
+780,
+791
+],
+"end": 338.115,
+"length": 6.06
+},
+{
+"beat": 67,
+"sec": 5,
+"start": 338.115,
+"text": "They switched off the truck's headlights, and tried to swing a floodlight toward the attackers.",
+"words": [
+792,
+806
+],
+"end": 343.875,
+"length": 5.76
+},
+{
+"beat": 68,
+"sec": 5,
+"start": 343.875,
+"text": "The bulbs were shot out. They radioed the maintenance shop.",
+"words": [
+807,
+816
+],
+"end": 347.995,
+"length": 4.12
+},
+{
+"beat": 69,
+"sec": 5,
+"start": 347.995,
+"text": "No one answered.",
+"words": [
+817,
+819
+],
+"end": 350.312,
+"length": 2.32
+},
+{
+"beat": 70,
+"sec": 6,
+"start": 350.312,
+"text": "For about twenty minutes, the attackers were among the aircraft.",
+"words": [
+820,
+829
+],
+"end": 354.752,
+"length": 4.44
+},
+{
+"beat": 71,
+"sec": 6,
+"start": 354.752,
+"text": "Eyewitnesses counted three within grenade-throwing distance of the C-141.",
+"words": [
+830,
+838
+],
+"end": 360.032,
+"length": 5.28
+},
+{
+"beat": 72,
+"sec": 6,
+"start": 360.032,
+"text": "Other evidence put three more within thirty yards.",
+"words": [
+839,
+846
+],
+"end": 363.672,
+"length": 3.64
+},
+{
+"beat": 73,
+"sec": 6,
+"start": 363.672,
+"text": "The sentry fired at one area, then the other.",
+"words": [
+847,
+855
+],
+"end": 366.872,
+"length": 3.2
+},
+{
+"beat": 74,
+"sec": 6,
+"start": 366.872,
+"text": "One attacker reached the plane, and was killed just under its tail.",
+"words": [
+856,
+867
+],
+"end": 371.252,
+"length": 4.38
+},
+{
+"beat": 75,
+"sec": 6,
+"start": 371.252,
+"text": "A second was killed about twenty yards away.",
+"words": [
+868,
+875
+],
+"end": 374.032,
+"length": 2.78
+},
+{
+"beat": 76,
+"sec": 6,
+"start": 374.032,
+"text": "Both by the same Air Force sentry.",
+"words": [
+876,
+882
+],
+"end": 376.412,
+"length": 2.38
+},
+{
+"beat": 77,
+"sec": 6,
+"start": 376.412,
+"text": "A third came across the runway.",
+"words": [
+883,
+888
+],
+"end": 378.272,
+"length": 1.86
+},
+{
+"beat": 78,
+"sec": 6,
+"start": 378.272,
+"text": "He fired into two vehicles by the wing.",
+"words": [
+889,
+896
+],
+"end": 381.492,
+"length": 3.22
+},
+{
+"beat": 79,
+"sec": 6,
+"start": 381.492,
+"text": "He threw a charge under the C-141, and another onto a power unit.",
+"words": [
+897,
+909
+],
+"end": 386.652,
+"length": 5.16
+},
+{
+"beat": 80,
+"sec": 6,
+"start": 386.652,
+"text": "Fuel was pouring from the plane's damaged number two engine, and the first blast set it alight.",
+"words": [
+910,
+926
+],
+"end": 393.072,
+"length": 6.42
+},
+{
+"beat": 81,
+"sec": 6,
+"start": 393.072,
+"text": "He threw a charge into the back of a security truck.",
+"words": [
+927,
+937
+],
+"end": 396.272,
+"length": 3.2
+},
+{
+"beat": 82,
+"sec": 6,
+"start": 396.272,
+"text": "Then he ran to the Phantoms, and threw something into one's tailpipe.",
+"words": [
+938,
+949
+],
+"end": 400.832,
+"length": 4.56
+},
+{
+"beat": 83,
+"sec": 6,
+"start": 400.832,
+"text": "Then again. On the second try, flames shot from the exhaust.",
+"words": [
+950,
+960
+],
+"end": 405.512,
+"length": 4.68
+},
+{
+"beat": 84,
+"sec": 6,
+"start": 405.512,
+"text": "He ran into the grass, and was gone.",
+"words": [
+961,
+968
+],
+"end": 409.985,
+"length": 4.47
+},
+{
+"beat": 85,
+"sec": 7,
+"start": 409.985,
+"text": "The C-141's medical and flight crews were still aboard.",
+"words": [
+969,
+977
+],
+"end": 414.405,
+"length": 4.42
+},
+{
+"beat": 86,
+"sec": 7,
+"start": 414.405,
+"text": "The medic made his way to the plane, and called them out.",
+"words": [
+978,
+989
+],
+"end": 417.825,
+"length": 3.42
+},
+{
+"beat": 87,
+"sec": 7,
+"start": 417.825,
+"text": "They ran for the cover of the grass.",
+"words": [
+990,
+997
+],
+"end": 419.985,
+"length": 2.16
+},
+{
+"beat": 88,
+"sec": 7,
+"start": 419.985,
+"text": "On the way, two were hit.",
+"words": [
+998,
+1003
+],
+"end": 422.325,
+"length": 2.34
+},
+{
+"beat": 89,
+"sec": 7,
+"start": 422.325,
+"text": "The pilot was badly wounded in both hands.",
+"words": [
+1004,
+1011
+],
+"end": 425.205,
+"length": 2.88
+},
+{
+"beat": 90,
+"sec": 7,
+"start": 425.205,
+"text": "Another airman was wounded, and died several days later.",
+"words": [
+1012,
+1020
+],
+"end": 428.885,
+"length": 3.68
+},
+{
+"beat": 91,
+"sec": 7,
+"start": 428.885,
+"text": "The number two engine was burning.",
+"words": [
+1021,
+1026
+],
+"end": 431.365,
+"length": 2.48
+},
+{
+"beat": 92,
+"sec": 7,
+"start": 431.365,
+"text": "A rescue helicopter, an HH-43 the crews called \"Pedro,\" flew straight to the scene with a fire kit.",
+"words": [
+1027,
+1044
+],
+"end": 439.405,
+"length": 8.04
+},
+{
+"beat": 93,
+"sec": 7,
+"start": 439.405,
+"text": "The helicopter was hit, and gunfire tore its hose.",
+"words": [
+1045,
+1053
+],
+"end": 443.985,
+"length": 4.58
+},
+{
+"beat": 94,
+"sec": 7,
+"start": 443.985,
+"text": "The crew stayed. They held the fire down with the blast of the rotor and a trickle of foam, until the fire trucks arrived.",
+"words": [
+1054,
+1077
+],
+"end": 453.074,
+"length": 9.09
+},
+{
+"beat": 95,
+"sec": 8,
+"start": 453.074,
+"text": "Within two minutes of the first shots, a joint American and Thai alert team,",
+"words": [
+1078,
+1091
+],
+"end": 458.514,
+"length": 5.44
+},
+{
+"beat": 96,
+"sec": 8,
+"start": 458.514,
+"text": "posted for the C-141, came off the taxiway and returned fire.",
+"words": [
+1092,
+1102
+],
+"end": 463.394,
+"length": 4.88
+},
+{
+"beat": 97,
+"sec": 8,
+"start": 463.394,
+"text": "Within ten minutes, more teams had blocked off the north end of the base, and every off-duty security policeman was called in.",
+"words": [
+1103,
+1124
+],
+"end": 471.834,
+"length": 8.44
+},
+{
+"beat": 98,
+"sec": 8,
+"start": 471.834,
+"text": "Central Security Control radioed the attack to every team.",
+"words": [
+1125,
+1133
+],
+"end": 475.894,
+"length": 4.06
+},
+{
+"beat": 99,
+"sec": 8,
+"start": 475.894,
+"text": "But it did not call the guards at their posts on the perimeter.",
+"words": [
+1134,
+1146
+],
+"end": 479.074,
+"length": 3.18
+},
+{
+"beat": 100,
+"sec": 8,
+"start": 479.074,
+"text": "A call, it judged, could give their positions away, and cost them their lives.",
+"words": [
+1147,
+1160
+],
+"end": 485.234,
+"length": 6.16
+},
+{
+"beat": 101,
+"sec": 8,
+"start": 485.234,
+"text": "The base hospital's staff came for the wounded.",
+"words": [
+1161,
+1168
+],
+"end": 488.234,
+"length": 3.0
+},
+{
+"beat": 102,
+"sec": 8,
+"start": 488.234,
+"text": "As the attackers fell back toward the perimeter, some of them turned and fired one last volley,",
+"words": [
+1169,
+1185
+],
+"end": 494.454,
+"length": 6.22
+},
+{
+"beat": 103,
+"sec": 8,
+"start": 494.454,
+"text": "pinning down a team that was chasing them.",
+"words": [
+1186,
+1193
+],
+"end": 497.134,
+"length": 2.68
+},
+{
+"beat": 104,
+"sec": 8,
+"start": 497.134,
+"text": "Then another team arrived, and they kept withdrawing.",
+"words": [
+1194,
+1201
+],
+"end": 500.634,
+"length": 3.5
+},
+{
+"beat": 105,
+"sec": 8,
+"start": 500.634,
+"text": "An hour after the first shots, a C-130 flareship arrived from Korat, and began dropping flares.",
+"words": [
+1202,
+1217
+],
+"end": 507.674,
+"length": 7.04
+},
+{
+"beat": 106,
+"sec": 8,
+"start": 507.674,
+"text": "It kept dropping them until dawn.",
+"words": [
+1218,
+1223
+],
+"end": 511.739,
+"length": 4.06
+},
+{
+"beat": 107,
+"sec": 9,
+"start": 511.739,
+"text": "The rest of the night was waiting.",
+"words": [
+1224,
+1230
+],
+"end": 514.399,
+"length": 2.66
+},
+{
+"beat": 108,
+"sec": 9,
+"start": 514.399,
+"text": "Teams answered reports of sniper fire, and of men trying to get in.",
+"words": [
+1231,
+1243
+],
+"end": 519.619,
+"length": 5.22
+},
+{
+"beat": 109,
+"sec": 9,
+"start": 519.619,
+"text": "At five past two, and again at half past two,",
+"words": [
+1244,
+1253
+],
+"end": 523.819,
+"length": 4.2
+},
+{
+"beat": 110,
+"sec": 9,
+"start": 523.819,
+"text": "shots were reported near the road to the napalm and munitions storage area.",
+"words": [
+1254,
+1266
+],
+"end": 529.179,
+"length": 5.36
+},
+{
+"beat": 111,
+"sec": 9,
+"start": 529.179,
+"text": "Flares lit the dump while teams searched it.",
+"words": [
+1267,
+1274
+],
+"end": 532.139,
+"length": 2.96
+},
+{
+"beat": 112,
+"sec": 9,
+"start": 532.139,
+"text": "They found nothing. At seven in the morning on 27 July, the base was declared clear.",
+"words": [
+1275,
+1290
+],
+"end": 540.826,
+"length": 8.69
+},
+{
+"beat": 113,
+"sec": 10,
+"start": 540.826,
+"text": "In the daylight sweep, the searchers reached the base's northernmost corner.",
+"words": [
+1291,
+1301
+],
+"end": 546.646,
+"length": 5.82
+},
+{
+"beat": 114,
+"sec": 10,
+"start": 546.646,
+"text": "There they found one of the Thai Security Guards.",
+"words": [
+1302,
+1310
+],
+"end": 550.306,
+"length": 3.66
+},
+{
+"beat": 115,
+"sec": 10,
+"start": 550.306,
+"text": "He had been killed by rifle fire at the very start.",
+"words": [
+1311,
+1321
+],
+"end": 554.326,
+"length": 4.02
+},
+{
+"beat": 116,
+"sec": 10,
+"start": 554.326,
+"text": "His radio was switched on, and set to transmit.",
+"words": [
+1322,
+1330
+],
+"end": 558.346,
+"length": 4.02
+},
+{
+"beat": 117,
+"sec": 10,
+"start": 558.346,
+"text": "His carbine was loaded and cocked.",
+"words": [
+1331,
+1336
+],
+"end": 561.406,
+"length": 3.06
+},
+{
+"beat": 118,
+"sec": 10,
+"start": 561.406,
+"text": "The report believes he was trying to sound the alarm when he was shot, and that it set the attack off early.",
+"words": [
+1337,
+1358
+],
+"end": 567.106,
+"length": 5.7
+},
+{
+"beat": 119,
+"sec": 10,
+"start": 567.106,
+"text": "Afterwards, the Air Force's security police chief was asked whether the Thai guards could be trusted.",
+"words": [
+1359,
+1374
+],
+"end": 574.026,
+"length": 6.92
+},
+{
+"beat": 120,
+"sec": 10,
+"start": 574.026,
+"text": "He said there was \"no reason to question the loyalty of the Thai guards,\" and that their performance that night was \"outstanding.\"",
+"words": [
+1375,
+1396
+],
+"end": 582.482,
+"length": 8.46
+},
+{
+"beat": 121,
+"sec": 11,
+"start": 582.482,
+"text": "By the report's count, two of the defenders died: the Thai guard, and one American airman.",
+"words": [
+1397,
+1412
+],
+"end": 589.322,
+"length": 6.84
+},
+{
+"beat": 122,
+"sec": 11,
+"start": 589.322,
+"text": "Five Americans were wounded. The C-141 was heavily damaged, the Phantom moderately, the helicopter lightly.",
+"words": [
+1413,
+1427
+],
+"end": 597.282,
+"length": 7.96
+},
+{
+"beat": 123,
+"sec": 11,
+"start": 597.282,
+"text": "Two attackers were known to have been killed.",
+"words": [
+1428,
+1435
+],
+"end": 599.942,
+"length": 2.66
+},
+{
+"beat": 124,
+"sec": 11,
+"start": 599.942,
+"text": "They left behind two rifles, nine magazines, six satchel charges, and three Soviet-made grenades.",
+"words": [
+1436,
+1449
+],
+"end": 607.202,
+"length": 7.26
+},
+{
+"beat": 125,
+"sec": 11,
+"start": 607.202,
+"text": "Who they were, and what exactly they had come for, the investigators never agreed.",
+"words": [
+1450,
+1463
+],
+"end": 614.706,
+"length": 7.5
+},
+{
+"beat": 126,
+"sec": 12,
+"start": 614.706,
+"text": "Udorn was the first. Through June 1972, the Air Force counted five attacks on its people and aircraft at three bases in Thailand:",
+"words": [
+1464,
+1486
+],
+"end": 624.106,
+"length": 9.4
+},
+{
+"beat": 127,
+"sec": 12,
+"start": 624.106,
+"text": "Udorn, then Ubon in July 1969,",
+"words": [
+1487,
+1492
+],
+"end": 628.166,
+"length": 4.06
+},
+{
+"beat": 128,
+"sec": 12,
+"start": 628.166,
+"text": "Ubon again in January 1970, U-Tapao in January 1972,",
+"words": [
+1493,
+1501
+],
+"end": 633.406,
+"length": 5.24
+},
+{
+"beat": 129,
+"sec": 12,
+"start": 633.406,
+"text": "and Ubon a third time in June 1972.",
+"words": [
+1502,
+1509
+],
+"end": 636.846,
+"length": 3.44
+},
+{
+"beat": 130,
+"sec": 12,
+"start": 636.846,
+"text": "Every one came in the dark.",
+"words": [
+1510,
+1515
+],
+"end": 639.906,
+"length": 3.06
+},
+{
+"beat": 131,
+"sec": 12,
+"start": 639.906,
+"text": "The report's list of what was needed reads like a description of that dark corner:",
+"words": [
+1516,
+1530
+],
+"end": 644.626,
+"length": 4.72
+},
+{
+"beat": 132,
+"sec": 12,
+"start": 644.626,
+"text": "fencing, lighting, trip flares, more security police,",
+"words": [
+1531,
+1537
+],
+"end": 649.286,
+"length": 4.66
+},
+{
+"beat": 133,
+"sec": 12,
+"start": 649.286,
+"text": "sentry dogs and their handlers, stronger bunkers, roads,",
+"words": [
+1538,
+1545
+],
+"end": 653.666,
+"length": 4.38
+},
+{
+"beat": 134,
+"sec": 12,
+"start": 653.666,
+"text": "cleared ground, free-fire zones, radios and vehicles.",
+"words": [
+1546,
+1552
+],
+"end": 658.546,
+"length": 4.88
+},
+{
+"beat": 135,
+"sec": 12,
+"start": 658.546,
+"text": "After Udorn, the long-delayed fences began to go up at many bases.",
+"words": [
+1553,
+1564
+],
+"end": 663.266,
+"length": 4.72
+},
+{
+"beat": 136,
+"sec": 12,
+"start": 663.266,
+"text": "The warnings got better too.",
+"words": [
+1565,
+1569
+],
+"end": 666.166,
+"length": 2.9
+},
+{
+"beat": 137,
+"sec": 12,
+"start": 666.166,
+"text": "At Ubon in January 1970, a villager told the police about armed strangers,",
+"words": [
+1570,
+1582
+],
+"end": 672.026,
+"length": 5.86
+},
+{
+"beat": 138,
+"sec": 12,
+"start": 672.026,
+"text": "and the base was on alert hours before the sappers came.",
+"words": [
+1583,
+1593
+],
+"end": 676.126,
+"length": 4.1
+},
+{
+"beat": 139,
+"sec": 12,
+"start": 676.126,
+"text": "And at Ubon in 1969,",
+"words": [
+1594,
+1598
+],
+"end": 679.586,
+"length": 3.46
+},
+{
+"beat": 140,
+"sec": 12,
+"start": 679.586,
+"text": "the sappers were detected by a security policeman and his sentry dog, as the sappers were leaving.",
+"words": [
+1599,
+1615
+],
+"end": 685.966,
+"length": 6.38
+},
+{
+"beat": 141,
+"sec": 12,
+"start": 685.966,
+"text": "Both the man and the dog were wounded.",
+"words": [
+1616,
+1623
+],
+"end": 690.273,
+"length": 4.31
+},
+{
+"beat": 142,
+"sec": 13,
+"start": 690.273,
+"text": "So that was one night at Udorn, from the Air Force's own report:",
+"words": [
+1624,
+1636
+],
+"end": 695.053,
+"length": 4.78
+},
+{
+"beat": 143,
+"sec": 13,
+"start": 695.053,
+"text": "twenty minutes of fighting around one plane, and a long night of waiting after it.",
+"words": [
+1637,
+1651
+],
+"end": 700.333,
+"length": 5.28
+},
+{
+"beat": 144,
+"sec": 13,
+"start": 700.333,
+"text": "Here's our question. Were you stationed in Thailand?",
+"words": [
+1652,
+1659
+],
+"end": 703.533,
+"length": 3.2
+},
+{
+"beat": 145,
+"sec": 13,
+"start": 703.533,
+"text": "Tell us the number, and the year.",
+"words": [
+1660,
+1666
+],
+"end": 706.013,
+"length": 2.48
+},
+{
+"beat": 146,
+"sec": 13,
+"start": 706.013,
+"text": "One, Udorn. Two, Ubon.",
+"words": [
+1667,
+1670
+],
+"end": 709.093,
+"length": 3.08
+},
+{
+"beat": 147,
+"sec": 13,
+"start": 709.093,
+"text": "Three, Korat.",
+"words": [
+1671,
+1672
+],
+"end": 710.833,
+"length": 1.74
+},
+{
+"beat": 148,
+"sec": 13,
+"start": 710.833,
+"text": "Four, Takhli.",
+"words": [
+1673,
+1674
+],
+"end": 712.453,
+"length": 1.62
+},
+{
+"beat": 149,
+"sec": 13,
+"start": 712.453,
+"text": "Five, Nakhon Phanom.",
+"words": [
+1675,
+1677
+],
+"end": 714.753,
+"length": 2.3
+},
+{
+"beat": 150,
+"sec": 13,
+"start": 714.753,
+"text": "Six, U-Tapao.",
+"words": [
+1678,
+1679
+],
+"end": 716.493,
+"length": 1.74
+},
+{
+"beat": 151,
+"sec": 13,
+"start": 716.493,
+"text": "Or tell us if it was somewhere else.",
+"words": [
+1680,
+1687
+],
+"end": 718.913,
+"length": 2.42
+},
+{
+"beat": 152,
+"sec": 13,
+"start": 718.913,
+"text": "We read every comment, and if the record got something wrong, tell us that too.",
+"words": [
+1688,
+1702
+],
+"end": 724.073,
+"length": 5.16
+},
+{
+"beat": 153,
+"sec": 13,
+"start": 724.073,
+"text": "We post corrections. If you've watched all the way to here, this channel is made for you.",
+"words": [
+1703,
+1719
+],
+"end": 729.893,
+"length": 5.82
+},
+{
+"beat": 154,
+"sec": 13,
+"start": 729.893,
+"text": "Subscribe, and tap the bell.",
+"words": [
+1720,
+1724
+],
+"end": 731.773,
+"length": 1.88
+},
+{
+"beat": 155,
+"sec": 13,
+"start": 731.773,
+"text": "And if this record told you something you didn't know, a like helps it reach more people who served.",
+"words": [
+1725,
+1743
+],
+"end": 738.033,
+"length": 6.26
+},
+{
+"beat": 156,
+"sec": 13,
+"start": 738.033,
+"text": "Next, the sentry dogs that guarded these bases, and what the Air Force's own records say they did.",
+"words": [
+1744,
+1761
+],
+"end": 744.573,
+"length": 6.54
+},
+{
+"beat": 157,
+"sec": 13,
+"start": 744.573,
+"text": "Thanks for watching.",
+"words": [
+1762,
+1764
+],
+"end": 745.58,
+"length": 1.01
+}
+]
