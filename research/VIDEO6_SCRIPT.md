@@ -142,13 +142,13 @@ We read every comment, and if the record got something wrong, tell us that too. 
 
 If you've watched all the way to here, this channel is made for you. Subscribe, and tap the bell. And if this record told you something you didn't know, a like helps it reach more people who served.
 
-Next, what daily life on the Thai bases was really like, from the Air Force's own records.
+Next, Ubon: the base in Thailand the enemy attacked three times, and what the Air Force's own records say happened each time.
 
 Thanks for watching.
 
 ---
 
 *Notes for production:*
-- *The next-video line commits Video 7 to daily life on the Thai bases, the subject viewers keep raising in Video 2's comments. Change it before recording if Video 7 changes.*
+- *The next-video line commits Video 7 to Ubon and its three attacks (1969, 1970, 1972), all told in "Base Defense in Thailand". It first promised daily life on the Thai bases, but the Air Force's Thailand reports hold almost nothing on daily life, so it was changed before recording.*
 - *Udorn: the 1973 report's "every base attack except one" is not repeated. The 1968 Udorn report mentions no dog that night, so section 7 says so.*
 - *Leptospirosis is pronounced "lep-toe-spy-ROW-sis".*

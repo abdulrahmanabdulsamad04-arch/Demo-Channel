@@ -163,7 +163,7 @@ The veterinary records at Lackland show a hundred and ninety sentry dogs came ho
 The records we have don't say what happened to the dogs that were not judged sound. And they don't follow the dogs in Thailand to the very end. So we won't guess. If you know, tell us, and point us to the record.
 ```
 
-## 13. Your turn (154 words)
+## 13. Your turn (159 words)
 
 ```
 The history's verdict is short. Most of the men who defended the bases agreed that of all the ways they had to detect an attacking enemy, "the sentry dog has provided the most sure, all inclusive means."
@@ -174,7 +174,7 @@ We read every comment, and if the record got something wrong, tell us that too. 
 
 If you've watched all the way to here, this channel is made for you. Subscribe, and tap the bell. And if this record told you something you didn't know, a like helps it reach more people who served.
 
-Next, what daily life on the Thai bases was really like, from the Air Force's own records.
+Next, Ubon: the base in Thailand the enemy attacked three times, and what the Air Force's own records say happened each time.
 
 Thanks for watching.
 ```
