@@ -50,3 +50,18 @@ The within-channel scores are close enough to be noise. The held-up words and th
 
 - **"You've never heard of":** a fair claim to a general viewer. Almost every dog video is about Army scout dogs, and the search found no video on the Air Force's sentry dogs.
 - **"What they really did":** the video tells it only from the two records (the 1973 Thailand report and the Air Force's official base-defense history).
+
+## Thumbnail
+
+**Use B: `production/VIDEO6_THUMBNAIL_B.jpg`** (tool `production/video6/tools/thumbnail_v6.py`). Backup: A.
+
+- **The picture:** a handler in his helmet with his German Shepherd, from the Air Force's training film "Air Force Veterinary Support for Military Dog Program in SEA" (TF 6195, 1968; DoD PIN 27893), filmed in South Vietnam.
+  - The label reads "U.S. AIR FORCE FILM · SENTRY DOG, 1968".
+- **The words:**
+  - "IT SAW THEM FIRST."
+  - The report's own line, "…sentry dog first alerted defense personnel of an enemy presence", cut from "Base Defense in Thailand", PDF p. 47, in a red box.
+  - The pill "AIR FORCE · THAILAND" carries the two words the title gave up.
+- **Accuracy:** in the three attacks after Udorn whose first alert the records describe, a dog found the attackers first (`research/VIDEO6_FACTS.md`).
+- **Sharpness:** the film survives only at 640×480, so the frame is enlarged just 1.5 times. It is as sharp as the source allows. Nothing is drawn or generated.
+- **The time label:** the words clear it at the home-page and sidebar sizes.
+- **Backup A:** the same words over an alert dog looking up, from 0:44 of the same film. It is darker, with a smaller face.
