@@ -72,11 +72,11 @@ Data: `research/data/demand_2027-01-01_video6.json` (73 unique videos).
 - **The Thai base films from Videos 2 and 5:** Takhli 1967, Udorn 1967, Korat 1968, U-Tapao 1970.
 - **Honest gap:** no known film shows dogs at the Thai bases themselves.
 
-## Title (recommended)
+## Title (locked)
 
-What Air Force Sentry Dogs Really Did in Vietnam and Thailand (Real Records)
+The Vietnam Sentry Dogs You've NEVER Heard Of, and What They Really Did (Real Records)
 
-(77 characters.)
+(86 characters. Changed after a reconfirmation; see `research/VIDEO6_TITLE.md`.) The notes below are on the first pick, "What Air Force Sentry Dogs Really Did in Vietnam and Thailand (Real Records)":
 - It carries "Vietnam", which is where the searches are.
 - It carries "Really", the strongest word in the Video 5 backtest within channels, and the channel's "(Real Records)".
 - It keeps Video 5's promise.
