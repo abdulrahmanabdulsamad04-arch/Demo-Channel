@@ -9,7 +9,7 @@ Numbers and names are spelled the way the voice should say them. The script itse
 - **Words:** leptospirosis (lep-toe-spy-ROH-sis), sapper, antivenom, revetments, Nemo (NEE-mo).
 - **The quotes** should sound read out, not acted. Keep section 12, "What happened to them", slow and plain.
 
-## 1. Opening (170 words)
+## 1. Opening (164 words)
 
 ```
 At twenty-two minutes past two in the morning on the tenth of January, nineteen seventy-two, a sentry dog handler was walking his dog in the dark at Oo-Tapao, in Thailand. A few hundred yards away stood the B fifty-two bombers.
@@ -20,9 +20,9 @@ Fifteen feet ahead were three men. They had already come through the fence, and 
 
 It wasn't the first time. When attackers came for the Air Force's bases in Thailand, the first to know was often a dog.
 
-This is Olive Drab Years. We tell what service in the nineteen-sixties was really like, from the record.
+But what this dog did next is in the Air Force's own report. And it changed how the dogs were trained.
 
-Most people who watch this channel haven't subscribed yet. If this is your kind of story, tap subscribe. It's free, and it's how this record keeps growing.
+This is Olive Drab Years. We tell what service in the nineteen-sixties was really like, from the record.
 
 Today: the Air Force's sentry dogs. Where they came from, how they lived, what the enemy was told about them, and what happened to them in the end. All of it from the Air Force's own records.
 ```
@@ -125,12 +125,16 @@ This time the base had been warned, and a dog found them almost at once. The rep
 A twenty-three minute fight followed. One security policeman and one dog were wounded. And a sentry dog was killed. No American aircraft was damaged, though thirty-five satchel charges were found.
 ```
 
-## 10. U-Tapao, 1972 (187 words)
+## 10. U-Tapao, 1972 (276 words)
 
 ```
 That brings us back to Oo-Tapao, on the tenth of January, nineteen seventy-two.
 
 The dog had alerted, fifteen feet from the sappers. They fired at the handler. He took cover, and ordered his dog to attack.
+
+Before we tell you what that dog did, one quick thing. We're a small channel, and our first goal is a thousand subscribers. We're not there yet. Some of the men who served on these bases watch this channel, and tell us in the comments what the records leave out. Every new subscriber helps these stories reach more of the people who served. If you want the next one, tap subscribe. It takes one second, and it's free. Thank you.
+
+Now. The handler had ordered his dog to attack.
 
 It didn't.
 

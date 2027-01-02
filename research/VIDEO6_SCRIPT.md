@@ -12,9 +12,9 @@ Fifteen feet ahead were three men. They had already come through the fence, and 
 
 It wasn't the first time. When attackers came for the Air Force's bases in Thailand, the first to know was often a dog.
 
-This is Olive Drab Years. We tell what service in the 1960s was really like, from the record.
+But what this dog did next is in the Air Force's own report. And it changed how the dogs were trained.
 
-Most people who watch this channel haven't subscribed yet. If this is your kind of story, tap subscribe. It's free, and it's how this record keeps growing.
+This is Olive Drab Years. We tell what service in the 1960s was really like, from the record.
 
 Today: the Air Force's sentry dogs. Where they came from, how they lived, what the enemy was told about them, and what happened to them in the end. All of it from the Air Force's own records.
 
@@ -106,6 +106,10 @@ That brings us back to U-Tapao, on 10 January 1972.
 
 The dog had alerted, fifteen feet from the sappers. They fired at the handler. He took cover, and ordered his dog to attack.
 
+Before we tell you what that dog did, one quick thing. We're a small channel, and our first goal is a thousand subscribers. We're not there yet. Some of the men who served on these bases watch this channel, and tell us in the comments what the records leave out. Every new subscriber helps these stories reach more of the people who served. If you want the next one, tap subscribe. It takes one second, and it's free. Thank you.
+
+Now. The handler had ordered his dog to attack.
+
 It didn't.
 
 Two of the sappers ran on, toward the B-52s. A Thai guard saw them but held his fire, "because there were B-52 aircraft in a line behind the infiltrators." Another guard's rifle jammed. The sappers threw charges into three of the bombers' revetments. Four went off. Two B-52s were slightly damaged, and a third more badly, about twenty-six thousand dollars in all. No American or Thai was hurt.
@@ -151,4 +155,5 @@ Thanks for watching.
 *Notes for production:*
 - *The next-video line commits Video 7 to Ubon and its three attacks (1969, 1970, 1972), all told in "Base Defense in Thailand". It first promised daily life on the Thai bases, but the Air Force's Thailand reports hold almost nothing on daily life, so it was changed before recording.*
 - *Udorn: the 1973 report's "every base attack except one" is not repeated. The 1968 Udorn report mentions no dog that night, so section 7 says so.*
+- *The subscribe ask moved from the opening to section 10, just before the U-Tapao payoff, with an open loop set up in the opening. Viewers who reach minute 8 are the engaged ones, and the opening stays tight.*
 - *Leptospirosis is pronounced "lep-toe-spy-ROW-sis".*
