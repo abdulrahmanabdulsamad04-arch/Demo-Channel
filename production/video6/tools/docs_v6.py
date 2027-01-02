@@ -10,7 +10,7 @@ OUT = '/home/user/Demo-Channel/production/video6/documents/'; os.makedirs(OUT, e
 W, H = 1920, 1080; BG = (23, 25, 26); GOLD = (217, 167, 66)
 FM = ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf', 24)
 FILE = {'U': 'DTIC_ADA486980', 'B': 'DTIC_ADA586193', 'F': 'DTIC_ADA081453'}
-NAME = {'F': 'Roger P. Fox, "Air Base Defense in the Republic of Vietnam, 1961-1973" (Office of Air Force History, 1979), DTIC ADA081453',
+NAME = {'F': 'Fox, "Air Base Defense in the Republic of Vietnam" (Office of Air Force History, 1979), DTIC ADA081453',   # short enough that the page number fits
         'U': 'Project CHECO, "Attack on Udorn" (HQ PACAF, 27 Dec 1968), DTIC ADA486980',
         'B': 'Project CHECO, "Base Defense in Thailand" (HQ PACAF, 1973), DTIC ADA586193'}
 PG = {}
@@ -141,4 +141,4 @@ if __name__ == '__main__':
     if not only:   # whole pages: the 1973 report's frontispiece photo, and the two title pages
         page_canvas(render('B', 21), NAME['B'] + ', frontispiece, PDF page 22').save(OUT + 'V6DOC_front_page.png')
         page_canvas(render('B', 0), NAME['B'] + ', title page').save(OUT + 'V6DOC_bdtcover_page.png')
-        page_canvas(render('F', 0), NAME['F'] + ', title page').save(OUT + 'V6DOC_foxcover_page.png')
+        page_canvas(render('F', 3), NAME['F'] + ', PDF page 4').save(OUT + 'V6DOC_foxcover_page.png')   # PDF pages 1-3 are the library's form and blanks

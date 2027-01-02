@@ -23,8 +23,8 @@ A = {
  4: [F('DOG', 98.9, ov=['V6_ov_15ft']), F('DOG', 83.1, ov=['V6_ov_15ft'])], 5: F('DOG', 92.1), 6: F('DOG', 102.7),
  7: DP('front'), 8: DP('bdtcover'), 9: F('GR', 51.1), 10: G('V6_brand'), 11: G('V6_promise'),
  12: [F('DOG', 241.5), F('DOG', 484.9), F('DOG', 1291.1)], 13: G('V6_promise'),
- # 2. The only service
- 14: G('V6_two_dogs'), 15: [F('GR', 55.8), DP('foxcover')], 16: DZ('single'), 17: F('GR', 35.1), 18: G('V6_n_1965'), 19: DZ('forty'), 20: G('V6_map_1965'),
+ # 2. The only service (17: the Grissom sign shot opens on a third of a second of blank grass, a cut the detector missed)
+ 14: G('V6_two_dogs'), 15: [F('GR', 55.8), DP('foxcover')], 16: DZ('single'), 17: F('GR', 34.1, True), 18: G('V6_n_1965'), 19: DZ('forty'), 20: G('V6_map_1965'),
  21: DZ('handlers'), 22: F('DOG', 120.4), 23: F('DOG', 159.6), 24: F('DOG', 146.7),
  # 3. Trained to find
  25: F('DOG', 583.0), 26: DZ('shepherd'), 27: F('DOG', 1248.0, True), 28: F('DOG', 792.7), 29: DZ('types'), 30: G('V6_types'), 31: G('V6_n_476'), 32: DZ('peak'),

@@ -32,6 +32,23 @@ Upload `VIDEO6_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 12:30, voice at −14 L
   - **Document pages:** the official history is printed in two columns. Its highlights now stay inside the quote's own column.
 - **Facts on screen:** every number, quote and label was re-read against `research/VIDEO6_FACTS.md`.
 
+## Second full check (2 January 2027, on request)
+
+Done on the upload copy itself: the sound transcribed again, one frame for every second looked at (750 frames), every document page read for graphic wording, and the package proofread.
+
+- **Sound and words:** the whole file was transcribed again and compared with the script. Every word is there, in order. The same 21 differences are the transcriber's spellings.
+- **Chapters:** all 13 start in the pause just before their section's first word.
+- **Fixed:**
+  - **1:12, "the Air Force's official history":** the page shown was the library's report form, not the book. It is now the history's title page (PDF page 4), library stamps and all.
+  - **1:24, the Grissom "SENTRY DOGS" sign:** the shot opened on a third of a second of blank grass, a cut inside the old reel that the shot detector missed. It now starts on the sign.
+  - **Every page from the official history (20 close-ups and 3 full pages):** the source line was too long for the screen, so the page number was cut off. The source name is shorter now, and every page number shows.
+  - **The description:** the line "the video says which, every time" claimed more than the narration does. It now says which record covers which country.
+- **Checked and left as is:**
+  - **12:00:** a handler cleaning his dog's teeth on the clinic table. No blood.
+  - **Document pages:** a few show the report's plain statements of enemy killed, next to the quoted lines ("five enemy were killed", "who then shot him"). None is graphic.
+- **Package:** title 86 characters; description 3,199 characters; 13 chapters; 28 tags, 407 characters by YouTube's count.
+- **Re-checked after the fixes:** 22,500 frames, −14.0 LUFS, peak −3.0 dB, no frozen picture. The fixed spots were checked by eye in the new file.
+
 ## Title
 
 The Vietnam Sentry Dogs You've NEVER Heard Of, and What They Really Did (Real Records)
@@ -51,7 +68,7 @@ At 2:22 in the morning on 10 January 1972, an Air Force sentry dog at U-Tapao, T
 
 This video tells the story of the Air Force's sentry dogs from the Air Force's own records: the official history of base defense in Vietnam, and two Project CHECO reports on the bases in Thailand. Where the dogs came from and how they were trained, how they lived (the shipping crates, the heat, the spoiled food, the snakes), what the enemy told its sappers to do if they met one, the dog named Nemo, and the attacks at Ubon and U-Tapao where a dog found the attackers first. And the question everyone asks: what happened to them at the end. We say only what the records say.
 
-Some facts here are from South Vietnam and some from Thailand; the video says which, every time.
+The official history's facts are from South Vietnam, and the 1973 report's are from Thailand. The video names the record it is quoting.
 
 Were you a sentry dog handler, in Thailand or in Vietnam? Tell us your dog's name, your base and your year in the comments. If you weren't a handler, tell us if you remember the dogs on your base.
 
