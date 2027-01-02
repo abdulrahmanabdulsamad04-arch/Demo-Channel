@@ -19,7 +19,7 @@ LABEL = {'DOG': G('LABEL_dogs'), 'DOGT': G('LABEL_tsnterm'), 'DOGM': G('LABEL_do
          'B52': G('LABEL_b52'), 'UTAIR': G('LABEL_utair'), 'TK': G('LABEL_takhli'), 'UDN': G('LABEL_udorn_not')}
 A = {
  # 1. Opening
- 1: [F('DOG', 64.9, ov=['V6_ov_time']), F('DOG', 75.8, ov=['V6_ov_time'])], 2: [F('DOG', 34.6), F('DOG', 41.5)], 3: F('B52', 68.5),
+ 1: [F('DOG', 64.9, ov=['V6_ov_time']), F('DOG', 75.8, ov=['V6_ov_time'])], 2: [F('DOG', 34.6), F('DOG', 41.8, True)], 3: F('B52', 68.5),
  4: [F('DOG', 98.9, ov=['V6_ov_15ft']), F('DOG', 83.1, ov=['V6_ov_15ft'])], 5: F('DOG', 92.1), 6: F('DOG', 102.7),
  7: DP('front'), 8: DP('bdtcover'), 9: F('GR', 51.1), 10: G('V6_brand'), 11: G('V6_promise'),
  12: [F('DOG', 241.5), F('DOG', 484.9), F('DOG', 1291.1)], 13: G('V6_promise'),
@@ -27,11 +27,11 @@ A = {
  14: G('V6_two_dogs'), 15: [F('GR', 55.8), DP('foxcover')], 16: DZ('single'), 17: F('GR', 35.1), 18: G('V6_n_1965'), 19: DZ('forty'), 20: G('V6_map_1965'),
  21: DZ('handlers'), 22: F('DOG', 120.4), 23: F('DOG', 159.6), 24: F('DOG', 146.7),
  # 3. Trained to find
- 25: F('DOG', 246.1), 26: DZ('shepherd'), 27: F('DOG', 1248.0, True), 28: F('DOG', 792.7), 29: DZ('types'), 30: G('V6_types'), 31: G('V6_n_476'), 32: DZ('peak'),
+ 25: F('DOG', 583.0), 26: DZ('shepherd'), 27: F('DOG', 1248.0, True), 28: F('DOG', 792.7), 29: DZ('types'), 30: G('V6_types'), 31: G('V6_n_476'), 32: DZ('peak'),
  33: G('V6_map_dogs_0'), 34: G('V6_map_dogs_1'), 35: G('V6_map_dogs_2'), 36: [G('V6_n_4in10'), DZ('takhli22')],
  # 4. A dog's life
  37: F('DOG', 784.0), 38: [F('DOG', 1251.5, True), DZ('crates')], 39: F('DOG', 476.5), 40: DZ('excelled'), 41: F('DOG', 947.4), 42: [F('DOG', 965.9), DZ('food')],
- 43: F('DOG', 974.5), 44: F('DOG', 984.1), 45: F('DOG', 221.7), 46: DZ('snake'), 47: DZ('snake'), 48: F('DOG', 233.5), 49: DP('lepto'), 50: DZ('lepto'),
+ 43: F('DOG', 974.5), 44: F('DOG', 984.1), 45: F('DOG', 221.7), 46: DZ('snake'), 47: DZ('snake'), 48: F('DOG', 229.8, True), 49: DP('lepto'), 50: DZ('lepto'),
  51: G('V6_n_5nkp'), 52: F('TK', 301.2), 53: [F('TK', 529.9), DZ('flightline')], 54: [F('DOG', 48.3), F('DOG', 196.9)], 55: [F('DOG', 821.3), F('DOG', 829.4)],
  # 5. What the enemy was told
  56: [F('DOGM', 346.4), DZ('liedown')], 57: DZ('liedown'), 58: G('V6_q_respected'), 59: G('V6_q_lie_0'), 60: G('V6_q_lie_1'), 61: F('DOG', 57.1), 62: DZ('garlic'),
@@ -47,17 +47,17 @@ A = {
  94: G('V6_map_ubon70'), 95: V2D('ubon1970_alert_zoom'), 96: DZ('ubon70'), 97: G('V6_n_23min'), 98: G('V6_ubon70_0'), 99: G('V6_ubon70_1'), 100: DZ('ubon70_dmg'),
  # 10. U-Tapao, 1972
  101: F('UTAIR', 111.9, ov=['V6_ov_ut']), 102: DZ('ut_spot'), 103: DZ('ut_spot'), 104: G('V6_cta_0'), 105: G('V6_cta_goal'), 106: G('V6_cta_bases'),
- 107: F('DOG', 1300.8), 108: F('DOG', 1314.7, ov=['V6_sub_1']), 109: F('DOG', 1322.8, ov=['V6_sub_2']), 110: F('DOG', 206.6), 111: G('V6_didnt'),
+ 107: F('DOG', 1300.8), 108: F('DOG', 1317.0, True, ov=['V6_sub_1']), 109: F('DOG', 1322.8, ov=['V6_sub_2']), 110: F('DOG', 202.0, True), 111: G('V6_didnt'),
  112: F('B52', 61.0), 113: DZ('ut_line'), 114: DZ('ut_line'), 115: DZ('ut_dmg'), 116: [DZ('ut_dmg'), G('V6_ut_dmg')], 117: F('B52', 75.7),
- 118: DP('ut_fail'), 119: DZ('ut_fail'), 120: [F('DOG', 1105.5), F('DOG', 1117.0)], 121: DZ('retrain'), 122: [DZ('retrain'), G('V6_n_3trainers')],
+ 118: DP('ut_fail'), 119: DZ('ut_fail'), 120: [F('DOG', 1108.5, True), F('DOG', 1117.0)], 121: DZ('retrain'), 122: [DZ('retrain'), G('V6_n_3trainers')],
  # 11. Ubon, 1972
  123: G('V6_map_ubon72'), 124: DZ('first'), 125: DZ('ubon72'), 126: DZ('ubon72_alerts'), 127: DZ('credit'),
  # 12. What happened to them
  128: F('DOG', 1363.4), 129: G('V6_q_end'), 130: DP('sound'), 131: [F('DOG', 1045.3), F('DOG', 1089.4)], 132: DZ('sound'), 133: [G('V6_n_190'), DZ('n190')],
- 134: G('V6_unknown_0'), 135: G('V6_unknown_1'), 136: F('DOG', 1066.2, ov=['V6_ov_tellus']),
+ 134: G('V6_unknown_0'), 135: G('V6_unknown_1'), 136: F('DOG', 1128.5, ov=['V6_ov_tellus']),
  # 13. Your turn
  137: F('DOG', 154.4), 138: DZ('allinc'), 139: G('V6_q_allinc'), 140: G('V6_ask_0'), 141: G('V6_ask_1'), 142: G('V6_ask_2'),
- 143: F('DOG', 837.2, ov=['V6_ov_corrections']), 144: F('DOG', 1373.2, ov=['V6_ov_corrections']),
+ 143: F('DOG', 1332.4, ov=['V6_ov_corrections']), 144: F('DOG', 1373.2, ov=['V6_ov_corrections']),
  145: E('DOG', 1267.0, ['V6_end_sub']), 146: E('DOG', 1269.0, ['V6_end_like']), 147: E('DOG', 1271.0, ['V6_end_next']), 148: E('DOG', 1273.0, ['V6_end_next']),
  149: E('DOG', 1275.0, ['V6_end_next']),
 }

@@ -199,7 +199,7 @@ fig, ax = canvas(); T(ax, W / 2, 900, 'OUR LAST VIDEO', size=36, font=MONO, colo
 th = plt.imread('/home/user/Demo-Channel/production/VIDEO5_THUMBNAIL_B.jpg'); ax.imshow(th, extent=(W / 2 - 480, W / 2 + 480, 290, 830), zorder=3)
 ax.add_patch(Rectangle((W / 2 - 480, 290), 960, 540, fill=False, ec=PAPER, lw=3, zorder=4))
 T(ax, W / 2, 200, 'The attack on Udorn, 26 July 1968', size=44, ha='center', color=PAPER); save5(fig, 'V6_lastvideo')
-bigtwo('V6_405_50', '405', 'more men asked for', '50', 'came, most of them sentry dog handlers', 'UDORN, BEFORE THE ATTACK', 'Attack on Udorn (1968), PDF p. 23', cb=GOLD)
+bigtwo('V6_405_50', '405', 'more men asked for', '50', 'came, most of them sentry dog handlers', 'UDORN · THE MANNING PROBLEM, 1968', 'Attack on Udorn (1968), PDF p. 23', cb=GOLD)
 fig, ax = canvas(); T(ax, W / 2, 540, 'What the records show', size=120, font=HEAD, weight='bold', ha='center'); rule(ax, W / 2 - 110, 460, 220); save5(fig, 'V6_show')
 ATT = [('Ubon', '28 Jul 1969', 1969 + 208 / 365, 'a sentry dog'), ('Ubon', 'Jan 1970', 1970 + 12 / 365, 'a sentry dog'),
        ('U-Tapao', '10 Jan 1972', 1972 + 9 / 365, 'a dog patrol'), ('Ubon', '4 Jun 1972', 1972 + 155 / 365, 'Thai police')]

@@ -6,9 +6,31 @@ Upload `VIDEO6_SEND_1080p_HEVC.mp4`: 1920×1080, 30 fps, 12:30, voice at −14 L
 - The printed captions are part of the picture.
 - It is the copy sent in chat. YouTube re-encodes everything.
 
-## Final checks
+## Final checks (2 January 2027)
 
-(filled in after the checks)
+- **Picture:** 1920×1080, 30 fps, 22,500 frames in both the master and the upload copy. That is the edit list's 22,501, less the last frame of the fade-out, trimmed to the voice's length.
+  - All 170 shots were checked by eye (first, middle and last frame) in the assembled file.
+  - The film picks were checked against the source film before rendering.
+- **Sound:** the approved voiceover master, unchanged except for the wider pauses in section 11.
+  - The upload copy measures −14.0 LUFS, true peak −3.0 dB. No film soundtrack is in the file.
+  - The whole file's sound was transcribed and compared with the script. Every word is there, in order. The 21 differences are the transcriber's spellings ("Utapau", "century dogs", "1960s").
+- **Gaps:**
+  - No frozen picture of 2.5 seconds or more.
+  - The "black" the detector flags at 8:07 and 10:05 is two dark number cards in a pause; at 12:29 it is the planned fade-out.
+  - The longest silence is 2.1 seconds.
+- **Captions:** the caption file has 203 captions holding all 1,838 script words in order, with no overlaps and no line over 42 characters. The printed captions are 401 short lines with the spoken word in yellow.
+- **Film:** every film shot carries a label naming the film, the place and the year.
+  - **The dog film:** "Sentry dogs in South Vietnam, 1968". Its surgery scenes are not used.
+  - **Tan Son Nhut, 1966:** "Air police sweep after the attack". Its shots of the dead are not used.
+  - **The B-52s:** "U-Tapao, 1970 · not the night of the attack".
+  - **Udorn:** "August 1967 · not film of the attack".
+  - **Grissom, 1968:** shown in black and white, because the reel has faded to magenta.
+- **Fixed during the check:**
+  - **Shots:** eight film picks ran into a hidden cut or dissolve inside the film. One showed a bunker before the dog; another showed a rat-bait tray after the grass. Each was moved to a clean stretch, checked second by second. At 2:00, "Nearly all of them were German Shepherds" now shows a German Shepherd standing on the clinic table.
+  - **A card:** the "405 / 50" card at 6:58 said "before the attack". The report gives it as an example of Udorn's manning problem in July 1968, without saying when the request came, so it now says "The manning problem, 1968".
+  - **Graphics:** the dog-count maps' heading overlapped the number. A year label on the attacks timeline sat under a line. And one source line ran past its box.
+  - **Document pages:** the official history is printed in two columns. Its highlights now stay inside the quote's own column.
+- **Facts on screen:** every number, quote and label was re-read against `research/VIDEO6_FACTS.md`.
 
 ## Title
 
