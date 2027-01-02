@@ -5,7 +5,7 @@ Generate each section separately with the channel voice and the same settings as
 Numbers and names are spelled the way the voice should say them. The script itself (VIDEO6_SCRIPT.md) keeps the normal spellings.
 
 **Listen once for these before approving:**
-- **Places:** U-Tapao (oo-tah-POW), Ubon (OO-bon), Udorn (YOU-dorn), Korat (koh-RAHT), Takhli (TAHK-lee), Nakhon Phanom (NAH-kon pah-NOM), Tan Son Nhut (tan son NYOOT), Bien Hoa (bee-en HWAH), Da Nang (dah NANG), Phu Cat (foo KAHT), Phan Rang (fahn RAHNG), Okinawa, Lackland.
+- **Places:** U-Tapao (oo-tah-POW), Ubon (OO-bon), Udorn (YOU-dorn), Korat (koh-RAHT), Takhli (TAHK-lee), Nakhon Phanom (NAH-kon pah-NOM), Tan Son Nhut (spelled "Tan Son Noot" for the voice; the first takes said "Tan Son Hoot"), Bien Hoa (bee-en HWAH), Da Nang (dah NANG), Phu Cat (foo KAHT), Phan Rang (fahn RAHNG), Okinawa, Lackland.
 - **Words:** leptospirosis (lep-toe-spy-ROH-sis), sapper, antivenom, revetments, Nemo (NEE-mo).
 - **The quotes** should sound read out, not acted. Keep section 12, "What happened to them", slow and plain.
 
@@ -34,7 +34,7 @@ Most stories about dogs in the Vietnam War are about the Army's scout dogs, out 
 
 The Air Force's official history of base defense in Vietnam says that in the mid-nineteen-fifties, sentry dogs became part of how the Air Force guarded its own bases, and "the Air Force became the single Service to procure and train them."
 
-So when the war came, the dogs were ready. In July, nineteen sixty-five, forty handlers and forty sentry dogs left Lackland Air Force Base in Texas for South Vietnam, for a hundred and twenty days: Tan Son Nhut, Bien Hoa and Da Nang.
+So when the war came, the dogs were ready. In July, nineteen sixty-five, forty handlers and forty sentry dogs left Lackland Air Force Base in Texas for South Vietnam, for a hundred and twenty days: Tan Son Noot, Bien Hoa and Da Nang.
 
 When the hundred and twenty days were up, the history says, "only the handlers returned." The dogs stayed. New handlers, already in Vietnam on one-year tours, took them over.
 
@@ -84,7 +84,7 @@ To hide their scent from the dogs, the history says, sappers smeared their bodie
 ```
 For almost a year and a half after the first teams arrived, the history says, no known enemy got through an area the dogs patrolled.
 
-Then, on the fourth of December, nineteen sixty-six, at Tan Son Nhut, sappers slipped past one sentry dog post. At the second post, they were spotted, and that handler's alarm woke the base. The defenders stopped the attack before it could do major damage.
+Then, on the fourth of December, nineteen sixty-six, at Tan Son Noot, sappers slipped past one sentry dog post. At the second post, they were spotted, and that handler's alarm woke the base. The defenders stopped the attack before it could do major damage.
 
 That night the sentry dog force lost its first men and dogs: one handler and three dogs were killed.
 
